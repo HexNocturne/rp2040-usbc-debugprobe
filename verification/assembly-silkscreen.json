@@ -1,8 +1,8 @@
 {
   "status": "passed",
   "documentUuid": "937692c7cd3d7cfb",
-  "gerberSha256": "c050f7d9854c648b6d77268b973de6893c5b89024c33e327050148a2a609725c",
-  "nativeCplSha256": "00c5ca92d276180e118ee4fab1b4229adc4a7f1b25991336206c031707e7114b",
+  "gerberSha256": "1ee64a859f65f3bb4c4aa82ebdcd0374c3a727f1426330b7babc0fce30234ffb",
+  "nativeCplSha256": "160e8c75d9f71c891c066b0585d9acba96afabadf12a295cdba2e22bc3f8198f",
   "placements": {
     "C1": {
       "side": "top",
@@ -312,7 +312,7 @@
       ],
       "rotationDeg": 0,
       "footprint": "PinHeader_2x05_P1.27mm_Vertical",
-      "bodySource": "9-contact keyed footprint approximation · J2"
+      "bodySource": "C55213909 · 首韩规格图 6.35 × 3.40 mm · 10 针模型近似"
     },
     "J3": {
       "side": "top",
@@ -332,7 +332,7 @@
       ],
       "rotationDeg": 0,
       "footprint": "PinHeader_1x03_P2.54mm_Vertical",
-      "bodySource": "KiCad footprint-associated STEP approximation · PinHeader_1x03_P2.54mm_Vertical · SHA-256 b91b4ac5acf1a0d28a676703db972d17b8f11ef26a85b58d60786a69246b921b"
+      "bodySource": "C2937625 · 嘉立创商城模型配准 · 3 针"
     },
     "Q1": {
       "side": "top",
@@ -1826,7 +1826,7 @@
   "productionSilkscreen": {
     "status": "passed",
     "documentUuid": "937692c7cd3d7cfb",
-    "gerberSha256": "c050f7d9854c648b6d77268b973de6893c5b89024c33e327050148a2a609725c",
+    "gerberSha256": "1ee64a859f65f3bb4c4aa82ebdcd0374c3a727f1426330b7babc0fce30234ffb",
     "limits": {
       "heightMm": 1.0,
       "strokeMm": 0.15,

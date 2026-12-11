@@ -1549,10 +1549,10 @@
   ],
   "cam": {
     "sha256": {
-      "board.zip": "ba2cd7d1d2f3cd24b0c9a41a862f05d0126aa7d9dde53d7e766c0935ba8e9455",
-      "board.356": "07b96150c311c2ee1edcee78ae84a917af195e4890192ad5fa02e60129e73d54"
+      "board.zip": "a0bee47cbaaeed7c03ca8b07a8ae49aabce97c675289f8f6a4469f86c86e3849",
+      "board.356": "9d9c72e6a704460fbec848ec8f426ce8e3989464bc03282bd5ba818db498632a"
     },
-    "ipcElectricalPoints": 391,
+    "ipcElectricalPoints": 392,
     "layerOrder": [
       ".gtl",
       ".g1",
@@ -1562,7 +1562,7 @@
     "parserNotes": [
       "<unknown>:11 \"G90\": G90 header statement found after end of header",
       "<unknown>:13 \"G90\": G90 header statement found after end of header",
-      "<unknown>:19 \"G90\": G90 header statement found after end of header"
+      "<unknown>:21 \"G90\": G90 header statement found after end of header"
     ]
   },
   "hasLimitViolations": true,

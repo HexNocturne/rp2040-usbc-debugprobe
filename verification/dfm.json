@@ -16,23 +16,23 @@
       "excludedConflictingHits": 0,
       "minRequiredGapMm": 0.2,
       "ipcMatchToleranceMm": 0.003,
-      "uniqueRoundDrills": 154,
+      "uniqueRoundDrills": 155,
       "viaSubsetHoles": 133
     },
-    "testPoints": 391,
+    "testPoints": 392,
     "verifiedViaInPadProbes": 60,
     "ipcMechanicalHoles": 2,
-    "drillShapes": 291,
+    "drillShapes": 292,
     "testedNets": 46,
-    "copperIslands": 530
+    "copperIslands": 534
   },
   "inputsSha256": {
-    "gerber.zip": "c050f7d9854c648b6d77268b973de6893c5b89024c33e327050148a2a609725c",
-    "board.356": "b83a7a26f658b37353a556a01b6e4925e665b8f6501a9026cdf199c67193c289"
+    "gerber.zip": "1ee64a859f65f3bb4c4aa82ebdcd0374c3a727f1426330b7babc0fce30234ffb",
+    "board.356": "3e256ac84b4adc32e224d724401d11c8e6cefb73e230d9c44b5c73972e054e6f"
   },
   "parserNotes": [
     "<unknown>:11 \"G90\": G90 header statement found after end of header",
     "<unknown>:13 \"G90\": G90 header statement found after end of header",
-    "<unknown>:19 \"G90\": G90 header statement found after end of header"
+    "<unknown>:21 \"G90\": G90 header statement found after end of header"
   ]
 }

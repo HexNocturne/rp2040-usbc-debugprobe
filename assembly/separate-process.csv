@@ -1,5 +1,5 @@
 ﻿Designator,Mount,MPN,嘉立创元件编号,Footprint,Notes
 J1,mixedMount,TYPE-C-31-M-12,C165948,USB_C_Receptacle_HRO_TYPE-C-31-M-12,
-J2,throughHole,FTSH-105-01-L-D-007,C7279805,PinHeader_2x05_P1.27mm_Vertical,
+J2,throughHole,PZ1.27-2x5PZZ-L7.2,C55213909,PinHeader_2x05_P1.27mm_Vertical,
 J3,throughHole,PZ254V-11-07P,C492406,PinHeader_1x07_P2.54mm_Vertical,
-J4,throughHole,PZ254V-11-03P,C492402,PinHeader_1x03_P2.54mm_Vertical,
+J4,throughHole,PZ254V-11-03P,C2937625,PinHeader_1x03_P2.54mm_Vertical,

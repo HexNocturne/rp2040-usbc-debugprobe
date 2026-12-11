@@ -3,8 +3,8 @@
     "netlist": "schematic-netlist.json",
     "status": "passed",
     "requiredComponents": 46,
-    "requiredPins": 175,
-    "requiredAbsentPins": 1,
+    "requiredPins": 176,
+    "requiredAbsentPins": 0,
     "exclusiveNets": [
       "CC1",
       "CC2",
@@ -41,8 +41,8 @@
     "netlist": "pcb-netlist.json",
     "status": "passed",
     "requiredComponents": 46,
-    "requiredPins": 175,
-    "requiredAbsentPins": 1,
+    "requiredPins": 176,
+    "requiredAbsentPins": 0,
     "exclusiveNets": [
       "CC1",
       "CC2",

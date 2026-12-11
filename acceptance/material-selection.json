@@ -78,14 +78,14 @@
   },
   {
     "mount": "throughHole",
-    "manufacturer": "SAMTEC",
-    "mpn": "FTSH-105-01-L-D-007",
+    "manufacturer": "SHOU HAN(首韩)",
+    "mpn": "PZ1.27-2x5PZZ-L7.2",
     "boardValue": "Cortex Debug 1.27 mm",
     "boardFootprint": "PinHeader_2x05_P1.27mm_Vertical",
     "references": [
       "J2"
     ],
-    "code": "C7279805"
+    "code": "C55213909"
   },
   {
     "mount": "throughHole",
@@ -107,7 +107,7 @@
     "references": [
       "J4"
     ],
-    "code": "C492402"
+    "code": "C2937625"
   },
   {
     "mount": "smd",

@@ -173,8 +173,8 @@
     "status": "passed",
     "schematicRefs": 66,
     "pcbRefs": 66,
-    "schematicPins": 251,
-    "pcbPins": 251,
+    "schematicPins": 252,
+    "pcbPins": 252,
     "unnumberedNetlessEntries": {
       "schematic": [],
       "pcb": [
@@ -185,10 +185,16 @@
     "differences": []
   },
   "sha256": {
-    "gerber.zip": "c050f7d9854c648b6d77268b973de6893c5b89024c33e327050148a2a609725c",
-    "board.356": "b83a7a26f658b37353a556a01b6e4925e665b8f6501a9026cdf199c67193c289",
-    "pcb-netlist.json": "41da443b1e3ef48269d1683de997109e32793c9b914400ab4b2bcb1d85643a69",
-    "schematic-netlist.json": "d35f8e1de84dc1cd2f23a13fbcd9c9f706eb564ec9a8bb6355c51043ba0e4dfa"
+    "gerber.zip": "1ee64a859f65f3bb4c4aa82ebdcd0374c3a727f1426330b7babc0fce30234ffb",
+    "board.356": "3e256ac84b4adc32e224d724401d11c8e6cefb73e230d9c44b5c73972e054e6f",
+    "pcb-netlist.json": "5eb430a8a57df5d23d8860c00c25e09793e119851f3c12da348f85caf409248a",
+    "schematic-netlist.json": "e6c308dbd29a1e059c1abdca689002f87f266804649e60b1c75c196950bf29a0"
   },
-  "camSource": "Native PCB assembly preflight; geometry and IPC cross-checked against native production export"
+  "camSource": "Native PCB assembly export; Gerber and IPC verified against the approved replacement board.",
+  "additionalNativeExportSha256": {
+    "gerber.zip": "0e13b6093053564600be86fe584b26fd9a816d8327be051d35372ac2ed1c9122",
+    "board.356": "30d398199d07555ff73b1e33bf9dc9835adf053dc50c76296133a7f5e398e2af",
+    "pcb-netlist.json": "5eb430a8a57df5d23d8860c00c25e09793e119851f3c12da348f85caf409248a",
+    "schematic-netlist.json": "e6c308dbd29a1e059c1abdca689002f87f266804649e60b1c75c196950bf29a0"
+  }
 }
