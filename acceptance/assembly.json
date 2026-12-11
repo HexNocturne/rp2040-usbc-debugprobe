@@ -1,0 +1,8 @@
+{
+  "mixedMount": ["J1"],
+  "anchors": {
+    "J1": {"xyMm": [13, 3.85], "rotationDeg": 0, "layerId": 1},
+    "J2": {"xyMm": [44, 19], "rotationDeg": 0, "layerId": 1},
+    "J3": {"xyMm": [50, 25], "rotationDeg": 0, "layerId": 1}
+  }
+}

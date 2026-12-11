@@ -1,0 +1,340 @@
+[
+  {
+    "mount": "smd",
+    "manufacturer": "Raspberry Pi",
+    "mpn": "RP2040",
+    "boardValue": "RP2040",
+    "boardFootprint": "QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm",
+    "code": "C2040",
+    "references": [
+      "U1"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Winbond Elec",
+    "mpn": "W25Q32JVSSIQ",
+    "boardValue": "W25Q32JVSSIQ",
+    "boardFootprint": "SOIC-8_5.3x5.3mm_P1.27mm",
+    "code": "C179173",
+    "references": [
+      "U2"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Diodes Incorporated",
+    "mpn": "AP2112K-3.3TRG1",
+    "boardValue": "AP2112K-3.3TRG1",
+    "boardFootprint": "SOT-23-5",
+    "code": "C51118",
+    "references": [
+      "U3"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "onsemi",
+    "mpn": "NLSX4373MUTAG",
+    "boardValue": "NLSX4373MUTAG",
+    "boardFootprint": "OnSemi_UDFN-8_1.2x1.8mm_P0.4mm",
+    "code": "C604194",
+    "references": [
+      "U4",
+      "U5"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Texas Instruments",
+    "mpn": "SN74LVC1G14DBVR",
+    "boardValue": "SN74LVC1G14DBVR",
+    "boardFootprint": "SOT-23-5",
+    "code": "C7835",
+    "references": [
+      "U6"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Texas Instruments",
+    "mpn": "SN74LVC1G07DBVR",
+    "boardValue": "SN74LVC1G07DBVR",
+    "boardFootprint": "SOT-23-5",
+    "code": "C7829",
+    "references": [
+      "U7"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Alpha & Omega Semicon",
+    "mpn": "AO3400A",
+    "boardValue": "AO3400A",
+    "boardFootprint": "SOT-23",
+    "code": "C20917",
+    "references": [
+      "Q1"
+    ]
+  },
+  {
+    "mount": "mixedMount",
+    "manufacturer": "Korean Hroparts Elec",
+    "mpn": "TYPE-C-31-M-12",
+    "boardValue": "TYPE-C-31-M-12",
+    "boardFootprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "code": "C165948",
+    "references": [
+      "J1"
+    ]
+  },
+  {
+    "mount": "throughHole",
+    "manufacturer": "Samtec",
+    "mpn": "FTSH-105-01-L-D-007",
+    "boardValue": "Cortex Debug 1.27 mm",
+    "boardFootprint": "PinHeader_2x05_P1.27mm_Vertical",
+    "references": [
+      "J2"
+    ]
+  },
+  {
+    "mount": "throughHole",
+    "manufacturer": "Generic",
+    "mpn": "1x07 2.54mm THT male",
+    "boardValue": "Target 2.54 mm",
+    "boardFootprint": "PinHeader_1x07_P2.54mm_Vertical",
+    "references": [
+      "J3"
+    ]
+  },
+  {
+    "mount": "throughHole",
+    "manufacturer": "Generic",
+    "mpn": "1x03 2.54mm THT male",
+    "boardValue": "Probe SWD",
+    "boardFootprint": "PinHeader_1x03_P2.54mm_Vertical",
+    "references": [
+      "J4"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Abracon LLC",
+    "mpn": "ABM8-272-T3",
+    "boardValue": "12MHz 10pF",
+    "boardFootprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+    "code": "C20625731",
+    "references": [
+      "Y1"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Texas Instruments",
+    "mpn": "TPD2E2U06DCKR",
+    "boardValue": "TPD2E2U06DCKR",
+    "boardFootprint": "SOT-323_SC-70",
+    "code": "C1855726",
+    "references": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Hubei KENTO Elec",
+    "mpn": "KT-0603R",
+    "boardValue": "Red LED",
+    "boardFootprint": "LED_0603_1608Metric",
+    "code": "C2286",
+    "references": [
+      "D5"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "ALPSALPINE",
+    "mpn": "SKQGABE010",
+    "boardValue": "BOOTSEL",
+    "boardFootprint": "SW_SPST_SKQG_WithoutStem",
+    "code": "C115351",
+    "references": [
+      "SW1"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "ALPSALPINE",
+    "mpn": "SKQGABE010",
+    "boardValue": "RESET",
+    "boardFootprint": "SW_SPST_SKQG_WithoutStem",
+    "code": "C115351",
+    "references": [
+      "SW2"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "mpn": "CL05B104KO5NNNC",
+    "boardValue": "100nF",
+    "boardFootprint": "C_0402_1005Metric",
+    "code": "C1525",
+    "references": [
+      "C1",
+      "C10",
+      "C22",
+      "C33",
+      "C42",
+      "C48",
+      "C49",
+      "C14",
+      "C15",
+      "C16",
+      "C30",
+      "C31",
+      "C32",
+      "C34",
+      "C35",
+      "C36",
+      "C38"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "mpn": "CL05A475MP5NRNC",
+    "boardValue": "4.7uF",
+    "boardFootprint": "C_0402_1005Metric",
+    "code": "C23733",
+    "references": [
+      "C11",
+      "C12"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "mpn": "CL05A105KA5NQNC",
+    "boardValue": "1uF",
+    "boardFootprint": "C_0402_1005Metric",
+    "code": "C52923",
+    "references": [
+      "C13"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Samsung Electro-Mechanics",
+    "mpn": "CL05C150JB5NNNC",
+    "boardValue": "15pF C0G",
+    "boardFootprint": "C_0402_1005Metric",
+    "code": "C86285",
+    "references": [
+      "C17",
+      "C18"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "mpn": "0402WGF5101TCE",
+    "boardValue": "5.1k 1%",
+    "boardFootprint": "R_0402_1005Metric",
+    "code": "C25905",
+    "references": [
+      "R1",
+      "R2"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "mpn": "0402WGF2700TCE",
+    "boardValue": "27R 1%",
+    "boardFootprint": "R_0402_1005Metric",
+    "code": "C25099",
+    "references": [
+      "R3",
+      "R4"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "mpn": "0402WGF1001TCE",
+    "boardValue": "1k",
+    "boardFootprint": "R_0402_1005Metric",
+    "code": "C11702",
+    "references": [
+      "R5",
+      "R6",
+      "R9"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "mpn": "0402WGF1002TCE",
+    "boardValue": "10k",
+    "boardFootprint": "R_0402_1005Metric",
+    "code": "C25744",
+    "references": [
+      "R7",
+      "R8"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "mpn": "0402WGF100KTCE",
+    "boardValue": "1R",
+    "boardFootprint": "R_0402_1005Metric",
+    "code": "C25086",
+    "references": [
+      "R10"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "mpn": "0402WGF2200TCE",
+    "boardValue": "22R 1%",
+    "boardFootprint": "R_0402_1005Metric",
+    "code": "C25091",
+    "references": [
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "mpn": "0402WGF4702TCE",
+    "boardValue": "47k",
+    "boardFootprint": "R_0402_1005Metric",
+    "code": "C25792",
+    "references": [
+      "R16",
+      "R17",
+      "R18"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "mpn": "0402WGF1003TCE",
+    "boardValue": "100k",
+    "boardFootprint": "R_0402_1005Metric",
+    "code": "C25741",
+    "references": [
+      "R19"
+    ]
+  }
+]

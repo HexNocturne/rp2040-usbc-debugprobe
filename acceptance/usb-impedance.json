@@ -1,0 +1,6 @@
+{
+  "impedance": [
+    {"pair":["USB_DP","USB_DM"],"targetOhm":90,"tolerancePercent":10,"referenceNet":"GND","references":{"1":[15]}},
+    {"pair":["USB_DP_PHY","USB_DM_PHY"],"targetOhm":90,"tolerancePercent":10,"referenceNet":"GND","references":{"1":[15]}}
+  ]
+}

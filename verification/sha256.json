@@ -1,0 +1,16 @@
+{
+  "eda/DebugProbe.eprj3": "e6903551d4a90b8f77e2734403ec3d60e60a3cf2840298de8a132e0b3f705a85",
+  "eda/pcb/DebugProbe.epcb2": "72621d21c5adaf45671812b269de5b10872ca625462f9d5d9c98a95a3a008967",
+  "eda/sch/Control/Control.ecfg": "3bb0992b4bfd59821305d57014b98c80921ccbe54d6fc8e2668b2e91c8d6b4e1",
+  "eda/sch/Control/Control.esch2": "c66295e116d6550fcfc9db72d2b4dec558ef9863eade8539eb8955f037441ddf",
+  "fabrication/board.356": "93cdee004897df10fa049777f312ae57c27c2515ade262ed13500d4e472d9792",
+  "fabrication/gerber.zip": "555b9f4fccff66a81b5e903c37b38ca68110afe2e4b19291ac6d3d60811144d5",
+  "assembly/BOM.csv": "37223da4593024cfb646dc68ac2c88857159130af5bf2a3a7bd41730af422656",
+  "assembly/CPL.csv": "f07d0910e05261257d890a08f68b083ecf77c9cfb910bd2850c8e172bbd545d2",
+  "assembly/native-BOM.tsv": "3ca5de902ecb68306ca76bc4121e193aee40ac64d656af543bd4500f4d1e405f",
+  "assembly/native-CPL.tsv": "e9bcf007f1f157f530697dd8f6d84e9ba49e52a70a34101cf33ee18334384095",
+  "assembly/separate-process.csv": "503568e76aca08a2bb857f770bff1de42587318ce562d19f915f4fee3268e590",
+  "assembly/stock.json": "b2d361fd9e6f30e0a6d3f04ba9d7c29da20b421d2409a333382177fd6e888228",
+  "previews/schematic.svg": "224d526fb4ff86083c71c849b177f60f9ac5a5141ae03c13041b4ddf593bded1",
+  "previews/top.svg": "0fce887a09dd207550d1d962c06e8bfbc3cd3243a3a994fcb8344414f042697a"
+}

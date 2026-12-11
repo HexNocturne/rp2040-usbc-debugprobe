@@ -1,0 +1,56 @@
+{
+  "name": "DebugProbe",
+  "uuid": "4757ff62db67e29d",
+  "format": "folder",
+  "boards": [],
+  "config": {
+    "defaultSheet": "ce02f414f5cd91b0",
+    "settings": {}
+  },
+  "default_sheet": "ce02f414f5cd91b0",
+  "profile": {
+    "boards": {
+      "0d61baa22ac2ca71": {
+        "uuid": "0d61baa22ac2ca71",
+        "title": "DebugProbe",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "dddc75d61f9bfe61": {
+        "uuid": "dddc75d61f9bfe61",
+        "name": "Control",
+        "board": "0d61baa22ac2ca71",
+        "source": "",
+        "version": "1796961142765",
+        "updateTime": 1796961142765
+      }
+    },
+    "sheets": {
+      "ce02f414f5cd91b0": {
+        "uuid": "ce02f414f5cd91b0",
+        "title": "Control",
+        "schematic_uuid": "dddc75d61f9bfe61",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796961142765",
+        "updateTime": 1796961142765
+      }
+    },
+    "pcbs": {
+      "937692c7cd3d7cfb": {
+        "uuid": "937692c7cd3d7cfb",
+        "title": "DebugProbe",
+        "board": "0d61baa22ac2ca71",
+        "source": "",
+        "version": "1796961153181",
+        "updateTime": 1796961153181
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {},
+    "simSchematics": {},
+    "simulations": {}
+  }
+}

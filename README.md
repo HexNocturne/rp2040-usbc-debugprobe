@@ -1,0 +1,50 @@
+# RP2040 USB-C 调试探针
+
+四层板，54 × 32.34 mm。USB 2.0 Full Speed 提供 CMSIS-DAP 和 UART，目标板独立供电。U1 使用 RP2040 QFN-56，外接 32 Mbit QSPI Flash 和 12 MHz 晶振。
+
+## 固件与接口
+
+刷入 `debugprobe_on_pico.uf2`，对应 `PICO_BOARD=pico`。按住 BOOTSEL 插入 USB-C 进入 RP2040 的 UF2 引导。固件版本及逻辑 GPIO 到封装脚号的对照见 [firmware/board.json](firmware/board.json)。[Raspberry Pi 固件配置](https://github.com/raspberrypi/debugprobe/blob/262f9625d75a2bad8d76cc228ee5e21ca3a64d3a/include/board_pico_config.h)
+
+| 功能 | RP2040 GPIO | 物理脚 |
+| --- | ---: | ---: |
+| SWCLK | 2 | 4 |
+| SWDIO | 3 | 5 |
+| UART_TX | 4 | 6 |
+| UART_RX | 5 | 7 |
+| 活动 LED | 25 | 37 |
+| 开漏复位控制 | 1 | 3 |
+
+| J2 Cortex 1.27 mm | 接线 | J3 2.54 mm | 接线 |
+| ---: | --- | ---: | --- |
+| 1 | VTREF | 1 | VTREF |
+| 2 | SWDIO | 2 | GND |
+| 3 | GND | 3 | SWDIO |
+| 4 | SWCLK | 4 | SWCLK |
+| 5 | GND | 5 | 探针 TX → 目标 RX |
+| 6 | NC（SWO） | 6 | 探针 RX ← 目标 TX |
+| 7 | 键位缺针 | 7 | nRESET |
+| 8 | NC | | |
+| 9 | GND | | |
+| 10 | nRESET | | |
+
+J2 与 J3 为同一组信号的两种接法，使用一根目标线缆。J4 是探针 MCU 的调试口，依次为探针自身的 SWCLK、GND、SWDIO。
+
+## 电源与生产要求
+
+- USB VBUS 经 3.3 V 稳压器供探针；VTREF 从目标取样并为转换器的目标侧供电，设计验证范围 1.8–5.0 V。目标电源未接或探针掉电时，转换器受 EN 控制。调试复位使用开漏输出。
+- USB-C CC1 和 CC2 各自使用 5.1 kΩ 下拉；数据线通过低电容 ESD 器件并在 MCU 侧串入 27 Ω。目标端 SWD、UART 和复位串入 22 Ω，在接口侧布置 ESD 防护。
+- L1 信号、L2 地、L3 电源、L4 信号。USB 标称差分阻抗为 90 Ω。叠层、参考面和布线截面以生产导出及阻抗报告为准，投产按厂方最终叠层和阻抗条复核。连接器翻转接点、ESD 扇出及芯片焊盘过渡需要首板实测。
+- U4、U5 为 NLSX4373MUTAG（C604194）。2026-12-11 查询嘉立创国际公开装配库时显示库存为 0。J1 为 USB-C 混合安装，J2–J4 为通孔连接器。
+
+首板测试覆盖双方向 USB-C 枚举、目标与探针的两种上电先后、1.8/3.3/5 V 下的 SWD 写读及 UART 回环。使用短线，由较低 SWD 时钟开始，记录转向以及数据边沿。
+
+## Rev A 交付与核验
+
+- [嘉立创 EDA 原生工程](eda/DebugProbe.eprj3)、[原理图预览](previews/schematic.svg)、[顶层制造图](previews/top.svg)。
+- [Gerber 与钻孔](fabrication/gerber.zip)、[IPC-D-356A](fabrication/board.356)、[贴片 BOM](assembly/BOM.csv)、[贴片 CPL](assembly/CPL.csv)和[另行装配清单](assembly/separate-process.csv)。CPL 坐标单位为 mm，保留 EDA 导出的朝向。J1 单独审核插座外壳镀槽和定位孔，J2–J4 走通孔装配。盘中孔按树脂填孔及铜盖镀询价，检查钢网开口。[嘉立创盘中孔工艺](https://jlcpcb.com/help/article/via-in-pad-pofv-guide)
+- [原生 DRC](verification/drc.json)、[生产 DFM](verification/dfm.json)、[逐脚接口检查](verification/interface.json)、[装配预检](verification/assembly.json)、[商城库存快照](assembly/stock.json)。同版原理图和 PCB 对上 61 个元件及 239 个编号引脚。生产钻孔中另有 2 个 USB-C 定位孔。ERC 有两组自定义库物料匹配提示，实际制造商型号与 C 编号已在原理图、PCB 及原生 BOM 中核对。
+- [叠层参考面检查](verification/plane-copper.json)用生产 Gerber 验证 L2 的 60 个接地过孔和 9 个接地通孔焊盘均连到同一块铜面，L3 的 28 个 3V3 过孔连到同一供电铜面。内层没有信号走线。
+- [USB 截面报告](verification/usb-impedance.json)按成品外层 35 µm 铜、L1 到 L2 介质 0.2104 mm、Dk 4.2 及 10 µm 阻焊计算。十个受控直线截面为 90.0–96.5 Ω。连接器翻转并接区仍有两段各约 0.74 mm 的局部估算超出 ±10%，弯折和换层用例保留为未覆盖。首板复核 USB 枚举和信号质量，阻抗随厂商实际叠层复核。
+
+可用 `jlc-pcb-cli` 重新检查任意同版板。激活 `DebugProbe` PCB 后运行 `export-production.py`，用本目录 `acceptance/interface.json` 和两个原生网表运行 `check-circuit-intent.py`。将导出的 Gerber 和 IPC 同时传给 `production-dfm.py --layers 4`。`acceptance/usb-impedance.json` 可直接传给 `check-integrity.py`。

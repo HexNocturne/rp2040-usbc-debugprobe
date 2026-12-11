@@ -1,0 +1,9 @@
+{
+  "upstream": "https://github.com/raspberrypi/debugprobe",
+  "commit": "262f9625d75a2bad8d76cc228ee5e21ca3a64d3a",
+  "config": "include/board_pico_config.h",
+  "buildBoard": "pico",
+  "uf2": "debugprobe_on_pico.uf2",
+  "gpio": {"SWCLK": 2, "SWDIO": 3, "UART_TX": 4, "UART_RX": 5, "LED": 25, "RESET": 1},
+  "u1PackagePins": {"SWCLK": "4", "SWDIO": "5", "UART_TX": "6", "UART_RX": "7", "LED": "37", "RESET": "3"}
+}

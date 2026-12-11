@@ -1,0 +1,3564 @@
+{
+  "version": "2.0.0",
+  "projectId": "3b60a61b7aa248ffcfa0695b75e6c57c373f6d2d4e1146264e4586f8838cc911",
+  "components": {
+    "probe_R19": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R19",
+        "Value": "100k",
+        "Name": "100k",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R19",
+        "Channel ID": "$1I61",
+        "Manufacturer Part": "0402WGF1003TCE",
+        "Supplier Part": "C25741",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "100k",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "5d4380a7f16bb55a",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "XLAT_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R18": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R18",
+        "Value": "47k",
+        "Name": "47k",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R18",
+        "Channel ID": "$1I60",
+        "Manufacturer Part": "0402WGF4702TCE",
+        "Supplier Part": "C25792",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "47k",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "b836ef5de0b0d44a",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "RESET_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R17": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R17",
+        "Value": "47k",
+        "Name": "47k",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R17",
+        "Channel ID": "$1I59",
+        "Manufacturer Part": "0402WGF4702TCE",
+        "Supplier Part": "C25792",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "47k",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "e0cdedfb3a4b5ec5",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "EN_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R16": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R16",
+        "Value": "47k",
+        "Name": "47k",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R16",
+        "Channel ID": "$1I58",
+        "Manufacturer Part": "0402WGF4702TCE",
+        "Supplier Part": "C25792",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "47k",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "5c2f8eb0d88c655f",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "RESET_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R15": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R15",
+        "Value": "22R 1%",
+        "Name": "22R 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R15",
+        "Channel ID": "$1I57",
+        "Manufacturer Part": "0402WGF2200TCE",
+        "Supplier Part": "C25091",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "22R 1%",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "33ef5e00161521e3",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "RESET_OD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "RESET_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R14": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R14",
+        "Value": "22R 1%",
+        "Name": "22R 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R14",
+        "Channel ID": "$1I56",
+        "Manufacturer Part": "0402WGF2200TCE",
+        "Supplier Part": "C25091",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "22R 1%",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "973b9fd729cae1e7",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "UART_RX_XLAT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "UART_RX_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R13": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R13",
+        "Value": "22R 1%",
+        "Name": "22R 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R13",
+        "Channel ID": "$1I55",
+        "Manufacturer Part": "0402WGF2200TCE",
+        "Supplier Part": "C25091",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "22R 1%",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "c4a9e45ad669a3a3",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "UART_TX_XLAT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "UART_TX_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R12": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R12",
+        "Value": "22R 1%",
+        "Name": "22R 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R12",
+        "Channel ID": "$1I54",
+        "Manufacturer Part": "0402WGF2200TCE",
+        "Supplier Part": "C25091",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "22R 1%",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "bde12140df15a8e1",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SWDIO_XLAT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "SWDIO_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R11": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R11",
+        "Value": "22R 1%",
+        "Name": "22R 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R11",
+        "Channel ID": "$1I53",
+        "Manufacturer Part": "0402WGF2200TCE",
+        "Supplier Part": "C25091",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "22R 1%",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "9f5a1bbf775e90fb",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SWCLK_XLAT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "SWCLK_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R10": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R10",
+        "Value": "1R",
+        "Name": "1R",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R10",
+        "Channel ID": "$1I52",
+        "Manufacturer Part": "0402WGF100KTCE",
+        "Supplier Part": "C25086",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "1R",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "84e9e8ee374ec094",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "ADC_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R9": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R9",
+        "Value": "1k",
+        "Name": "1k",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R9",
+        "Channel ID": "$1I51",
+        "Manufacturer Part": "0402WGF1001TCE",
+        "Supplier Part": "C11702",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "1k",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "2b0d989ab8850acb",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "ACT_LED",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "LED_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R8": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R8",
+        "Value": "10k",
+        "Name": "10k",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R8",
+        "Channel ID": "$1I50",
+        "Manufacturer Part": "0402WGF1002TCE",
+        "Supplier Part": "C25744",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "10k",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "938c37b12e8f372c",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "RUN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R7": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R7",
+        "Value": "10k",
+        "Name": "10k",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R7",
+        "Channel ID": "$1I49",
+        "Manufacturer Part": "0402WGF1002TCE",
+        "Supplier Part": "C25744",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "10k",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "78203834b8d0fc3e",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "QSPI_CS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R6": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R6",
+        "Value": "1k",
+        "Name": "1k",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R6",
+        "Channel ID": "$1I48",
+        "Manufacturer Part": "0402WGF1001TCE",
+        "Supplier Part": "C11702",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "1k",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "8dee7e14d05ebf4a",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "QSPI_CS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "BOOT_SEL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R5": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R5",
+        "Value": "1k",
+        "Name": "1k",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R5",
+        "Channel ID": "$1I47",
+        "Manufacturer Part": "0402WGF1001TCE",
+        "Supplier Part": "C11702",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "1k",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "90aaf0035cb75324",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "XOUT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "XDRV",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R4": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R4",
+        "Value": "27R 1%",
+        "Name": "27R 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R4",
+        "Channel ID": "$1I46",
+        "Manufacturer Part": "0402WGF2700TCE",
+        "Supplier Part": "C25099",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "27R 1%",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "6a8d1b634bb9f5f8",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "USB_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "USB_DP_PHY",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R3": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R3",
+        "Value": "27R 1%",
+        "Name": "27R 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R3",
+        "Channel ID": "$1I45",
+        "Manufacturer Part": "0402WGF2700TCE",
+        "Supplier Part": "C25099",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "27R 1%",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "aa87e88653dbe82f",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "USB_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "USB_DM_PHY",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R2": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R2",
+        "Value": "5.1k 1%",
+        "Name": "5.1k 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R2",
+        "Channel ID": "$1I44",
+        "Manufacturer Part": "0402WGF5101TCE",
+        "Supplier Part": "C25905",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "5.1k 1%",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "d8799ac4b9fdb912",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "CC2",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R1": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R1",
+        "Value": "5.1k 1%",
+        "Name": "5.1k 1%",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R1",
+        "Channel ID": "$1I43",
+        "Manufacturer Part": "0402WGF5101TCE",
+        "Supplier Part": "C25905",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "5.1k 1%",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "736dcfda9bafc75e",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "CC1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C38": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C38",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C38",
+        "Channel ID": "$1I42",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "211b273d6a111d79",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C36": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C36",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C36",
+        "Channel ID": "$1I41",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "0256f27f3269cd16",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C35": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C35",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C35",
+        "Channel ID": "$1I40",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "009e7c753b7128fa",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C34": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C34",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C34",
+        "Channel ID": "$1I39",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "ad4d4bde272213b4",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C32": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C32",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C32",
+        "Channel ID": "$1I38",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "2d88c7a95b71c3f1",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C31": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C31",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C31",
+        "Channel ID": "$1I37",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "8230585dc314ac88",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C30": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C30",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C30",
+        "Channel ID": "$1I36",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "aa561b07d0a02e98",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C18": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C18",
+        "Value": "15pF C0G",
+        "Name": "15pF C0G",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C18",
+        "Channel ID": "$1I35",
+        "Supplier Part": "C86285",
+        "Manufacturer Part": "CL05C150JB5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "15pF C0G",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "4f14f2b46b320a36",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "XDRV",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C17": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C17",
+        "Value": "15pF C0G",
+        "Name": "15pF C0G",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C17",
+        "Channel ID": "$1I34",
+        "Supplier Part": "C86285",
+        "Manufacturer Part": "CL05C150JB5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "15pF C0G",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "09186ba678dea078",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "XIN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C16": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C16",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C16",
+        "Channel ID": "$1I33",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "a3f03b9ccfaffc37",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "ADC_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C15": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C15",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C15",
+        "Channel ID": "$1I32",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "93a2eb15078c3d1c",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "1V1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C14": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C14",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C14",
+        "Channel ID": "$1I31",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "05dcbca9dd8b84a1",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "1V1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C13": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C13",
+        "Value": "1uF",
+        "Name": "1uF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C13",
+        "Channel ID": "$1I30",
+        "Supplier Part": "C52923",
+        "Manufacturer Part": "CL05A105KA5NQNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "1uF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "6dc39ec55492a60a",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "1V1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C12": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C12",
+        "Value": "4.7uF",
+        "Name": "4.7uF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C12",
+        "Channel ID": "$1I29",
+        "Supplier Part": "C23733",
+        "Manufacturer Part": "CL05A475MP5NRNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "4.7uF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "5ab3ed26aa6f9e9b",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C11": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C11",
+        "Value": "4.7uF",
+        "Name": "4.7uF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C11",
+        "Channel ID": "$1I28",
+        "Supplier Part": "C23733",
+        "Manufacturer Part": "CL05A475MP5NRNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "4.7uF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "07923d4287b74824",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C49": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C49",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C49",
+        "Channel ID": "$1I27",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "06af039367fcb0e5",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C48": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C48",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C48",
+        "Channel ID": "$1I26",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "e5d015a3077c91c3",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C42": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C42",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C42",
+        "Channel ID": "$1I25",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "757f67c800247114",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C33": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C33",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C33",
+        "Channel ID": "$1I24",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "2b2bdad5a60687c9",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C22": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C22",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C22",
+        "Channel ID": "$1I23",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "993065bbab60926d",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C10": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C10",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C10",
+        "Channel ID": "$1I22",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "5a7e07d9d7ff7cb9",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C1": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C1",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C1",
+        "Channel ID": "$1I21",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "8bc2a6c42d252d3b",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_SW2": {
+      "props": {
+        "Footprint": "79d69acd63dc08b2",
+        "Designator": "SW2",
+        "Value": "RESET",
+        "Name": "RESET",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_SW2",
+        "Channel ID": "$1I20",
+        "Manufacturer": "ALPSALPINE",
+        "Supplier Part": "C115351",
+        "Supplier": "LCSC",
+        "Manufacturer Part": "SKQGABE010",
+        "DeviceName": "RESET",
+        "FootprintName": "SW_SPST_SKQG_WithoutStem",
+        "Device": "166f6cea394708b3",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "RUN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_SW1": {
+      "props": {
+        "Footprint": "79d69acd63dc08b2",
+        "Designator": "SW1",
+        "Value": "BOOTSEL",
+        "Name": "BOOTSEL",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_SW1",
+        "Channel ID": "$1I19",
+        "Manufacturer": "ALPSALPINE",
+        "Supplier Part": "C115351",
+        "Supplier": "LCSC",
+        "Manufacturer Part": "SKQGABE010",
+        "DeviceName": "BOOTSEL",
+        "FootprintName": "SW_SPST_SKQG_WithoutStem",
+        "Device": "ac9c8124b46a850a",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "BOOT_SEL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_D5": {
+      "props": {
+        "Footprint": "284c467387dbf4fd",
+        "Designator": "D5",
+        "Value": "Red LED",
+        "Name": "Red LED",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_D5",
+        "Channel ID": "$1I18",
+        "Supplier Part": "C2286",
+        "Manufacturer": "Hubei KENTO Elec",
+        "Manufacturer Part": "KT-0603R",
+        "Supplier": "LCSC",
+        "DeviceName": "Red LED",
+        "FootprintName": "LED_0603_1608Metric",
+        "Device": "7e148dc118fa3528",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "LED_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_D4": {
+      "props": {
+        "Footprint": "4ed5293f6ca64115",
+        "Designator": "D4",
+        "Value": "TPD2E2U06DCKR",
+        "Name": "TPD2E2U06DCKR",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_D4",
+        "Channel ID": "$1I17",
+        "Supplier Part": "C1855726",
+        "Supplier": "LCSC",
+        "Manufacturer": "Texas Instruments",
+        "Manufacturer Part": "TPD2E2U06DCKR",
+        "DeviceName": "TPD2E2U06DCKR",
+        "FootprintName": "SOT-323_SC-70",
+        "Device": "5b4d7c57077d2f2e",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "RESET_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_D3": {
+      "props": {
+        "Footprint": "4ed5293f6ca64115",
+        "Designator": "D3",
+        "Value": "TPD2E2U06DCKR",
+        "Name": "TPD2E2U06DCKR",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_D3",
+        "Channel ID": "$1I16",
+        "Supplier Part": "C1855726",
+        "Supplier": "LCSC",
+        "Manufacturer": "Texas Instruments",
+        "Manufacturer Part": "TPD2E2U06DCKR",
+        "DeviceName": "TPD2E2U06DCKR",
+        "FootprintName": "SOT-323_SC-70",
+        "Device": "e6b7108cdaf2960f",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "UART_TX_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "UART_RX_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_D2": {
+      "props": {
+        "Footprint": "4ed5293f6ca64115",
+        "Designator": "D2",
+        "Value": "TPD2E2U06DCKR",
+        "Name": "TPD2E2U06DCKR",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_D2",
+        "Channel ID": "$1I15",
+        "Supplier Part": "C1855726",
+        "Supplier": "LCSC",
+        "Manufacturer": "Texas Instruments",
+        "Manufacturer Part": "TPD2E2U06DCKR",
+        "DeviceName": "TPD2E2U06DCKR",
+        "FootprintName": "SOT-323_SC-70",
+        "Device": "8db343d68a4db6f5",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SWCLK_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "SWDIO_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_D1": {
+      "props": {
+        "Footprint": "4ed5293f6ca64115",
+        "Designator": "D1",
+        "Value": "TPD2E2U06DCKR",
+        "Name": "TPD2E2U06DCKR",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_D1",
+        "Channel ID": "$1I14",
+        "Supplier Part": "C1855726",
+        "Supplier": "LCSC",
+        "Manufacturer": "Texas Instruments",
+        "Manufacturer Part": "TPD2E2U06DCKR",
+        "DeviceName": "TPD2E2U06DCKR",
+        "FootprintName": "SOT-323_SC-70",
+        "Device": "27af02bdd213c417",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "USB_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "USB_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_Y1": {
+      "props": {
+        "Footprint": "079aab9ca29be789",
+        "Designator": "Y1",
+        "Value": "12MHz 10pF",
+        "Name": "12MHz 10pF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_Y1",
+        "Channel ID": "$1I13",
+        "Manufacturer Part": "ABM8-272-T3",
+        "Manufacturer": "Abracon LLC",
+        "Supplier Part": "C20625731",
+        "Supplier": "LCSC",
+        "DeviceName": "12MHz 10pF",
+        "FootprintName": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+        "Device": "c8811cf86b6b426b",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "XIN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "XDRV",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_J4": {
+      "props": {
+        "Footprint": "55820742ca17cb76",
+        "Designator": "J4",
+        "Value": "Probe SWD",
+        "Name": "Probe SWD",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_J4",
+        "Channel ID": "$1I12",
+        "Supplier": "",
+        "Supplier Part": "",
+        "Manufacturer Part": "1x03 2.54mm THT male",
+        "Manufacturer": "Generic",
+        "DeviceName": "Probe SWD",
+        "FootprintName": "PinHeader_1x03_P2.54mm_Vertical",
+        "Device": "59cbd54d8f2bcc03",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "MCU_SWCLK",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "MCU_SWDIO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_J3": {
+      "props": {
+        "Footprint": "9b46b45e8545378e",
+        "Designator": "J3",
+        "Value": "Target 2.54 mm",
+        "Name": "Target 2.54 mm",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_J3",
+        "Channel ID": "$1I11",
+        "Supplier": "",
+        "Supplier Part": "",
+        "Manufacturer Part": "1x07 2.54mm THT male",
+        "Manufacturer": "Generic",
+        "DeviceName": "Target 2.54 mm",
+        "FootprintName": "PinHeader_1x07_P2.54mm_Vertical",
+        "Device": "211573ed511f508c",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "SWDIO_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "SWCLK_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "UART_TX_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "UART_RX_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "RESET_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_J2": {
+      "props": {
+        "Footprint": "1be3c4c94d891494",
+        "Designator": "J2",
+        "Value": "Cortex Debug 1.27 mm",
+        "Name": "Cortex Debug 1.27 mm",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_J2",
+        "Channel ID": "$1I10",
+        "Supplier": "",
+        "Supplier Part": "",
+        "Manufacturer Part": "FTSH-105-01-L-D-007",
+        "Manufacturer": "Samtec",
+        "DeviceName": "Cortex Debug 1.27 mm",
+        "FootprintName": "PinHeader_2x05_P1.27mm_Vertical",
+        "Device": "77ec36d08190801e",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "SWDIO_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "SWCLK_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "9": {
+          "name": "",
+          "number": "9",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "10": {
+          "name": "",
+          "number": "10",
+          "net": "RESET_TGT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_J1": {
+      "props": {
+        "Footprint": "2ac54c2993b5077f",
+        "Designator": "J1",
+        "Value": "TYPE-C-31-M-12",
+        "Name": "TYPE-C-31-M-12",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_J1",
+        "Channel ID": "$1I9",
+        "Supplier Part": "C165948",
+        "Manufacturer": "Korean Hroparts Elec",
+        "Supplier": "LCSC",
+        "Manufacturer Part": "TYPE-C-31-M-12",
+        "DeviceName": "TYPE-C-31-M-12",
+        "FootprintName": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+        "Device": "c009239edb4605c5",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "SH": {
+          "name": "",
+          "number": "SH",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B12": {
+          "name": "",
+          "number": "B12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B9": {
+          "name": "",
+          "number": "B9",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B8": {
+          "name": "",
+          "number": "B8",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B7": {
+          "name": "",
+          "number": "B7",
+          "net": "USB_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B6": {
+          "name": "",
+          "number": "B6",
+          "net": "USB_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B5": {
+          "name": "",
+          "number": "B5",
+          "net": "CC2",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B4": {
+          "name": "",
+          "number": "B4",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "B1": {
+          "name": "",
+          "number": "B1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A12": {
+          "name": "",
+          "number": "A12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A9": {
+          "name": "",
+          "number": "A9",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A8": {
+          "name": "",
+          "number": "A8",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A7": {
+          "name": "",
+          "number": "A7",
+          "net": "USB_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A6": {
+          "name": "",
+          "number": "A6",
+          "net": "USB_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A5": {
+          "name": "",
+          "number": "A5",
+          "net": "CC1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A4": {
+          "name": "",
+          "number": "A4",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "A1": {
+          "name": "",
+          "number": "A1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "": {
+          "name": "",
+          "number": "",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_Q1": {
+      "props": {
+        "Footprint": "23bec72eed0ed71f",
+        "Designator": "Q1",
+        "Value": "AO3400A",
+        "Name": "AO3400A",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_Q1",
+        "Channel ID": "$1I8",
+        "Manufacturer": "Alpha & Omega Semicon",
+        "Manufacturer Part": "AO3400A",
+        "Supplier Part": "C20917",
+        "Supplier": "LCSC",
+        "DeviceName": "AO3400A",
+        "FootprintName": "SOT-23",
+        "Device": "a9fa4c5ccf81a249",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "EN_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_U7": {
+      "props": {
+        "Footprint": "4e6e4a30fc43287f",
+        "Designator": "U7",
+        "Value": "SN74LVC1G07DBVR",
+        "Name": "SN74LVC1G07DBVR",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_U7",
+        "Channel ID": "$1I7",
+        "Supplier Part": "C7829",
+        "Supplier": "LCSC",
+        "Manufacturer Part": "SN74LVC1G07DBVR",
+        "Manufacturer": "Texas Instruments",
+        "DeviceName": "SN74LVC1G07DBVR",
+        "FootprintName": "SOT-23-5",
+        "Device": "acab770aa3be6e4f",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "RESET_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "RESET_OD",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_U6": {
+      "props": {
+        "Footprint": "4e6e4a30fc43287f",
+        "Designator": "U6",
+        "Value": "SN74LVC1G14DBVR",
+        "Name": "SN74LVC1G14DBVR",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_U6",
+        "Channel ID": "$1I6",
+        "Supplier Part": "C7835",
+        "Supplier": "LCSC",
+        "Manufacturer Part": "SN74LVC1G14DBVR",
+        "Manufacturer": "Texas Instruments",
+        "DeviceName": "SN74LVC1G14DBVR",
+        "FootprintName": "SOT-23-5",
+        "Device": "dc9b0b405f5e3a75",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "EN_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "XLAT_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_U5": {
+      "props": {
+        "Footprint": "076c64c0f8c1a93c",
+        "Designator": "U5",
+        "Value": "NLSX4373MUTAG",
+        "Name": "NLSX4373MUTAG",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_U5",
+        "Channel ID": "$1I5",
+        "Supplier Part": "C604194",
+        "Supplier": "LCSC",
+        "Manufacturer Part": "NLSX4373MUTAG",
+        "Manufacturer": "onsemi",
+        "DeviceName": "NLSX4373MUTAG",
+        "FootprintName": "OnSemi_UDFN-8_1.2x1.8mm_P0.4mm",
+        "Device": "c7e515a5b94d48de",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "UART_TX_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "UART_RX_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "XLAT_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "UART_RX_XLAT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "UART_TX_XLAT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_U4": {
+      "props": {
+        "Footprint": "076c64c0f8c1a93c",
+        "Designator": "U4",
+        "Value": "NLSX4373MUTAG",
+        "Name": "NLSX4373MUTAG",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_U4",
+        "Channel ID": "$1I4",
+        "Supplier Part": "C604194",
+        "Supplier": "LCSC",
+        "Manufacturer Part": "NLSX4373MUTAG",
+        "Manufacturer": "onsemi",
+        "DeviceName": "NLSX4373MUTAG",
+        "FootprintName": "OnSemi_UDFN-8_1.2x1.8mm_P0.4mm",
+        "Device": "2a342f711b21d1cb",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "SWCLK_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "SWDIO_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "XLAT_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "SWDIO_XLAT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "SWCLK_XLAT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_U3": {
+      "props": {
+        "Footprint": "4e6e4a30fc43287f",
+        "Designator": "U3",
+        "Value": "AP2112K-3.3TRG1",
+        "Name": "AP2112K-3.3TRG1",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_U3",
+        "Channel ID": "$1I3",
+        "Manufacturer Part": "AP2112K-3.3TRG1",
+        "Supplier Part": "C51118",
+        "Manufacturer": "Diodes Incorporated",
+        "Supplier": "LCSC",
+        "DeviceName": "AP2112K-3.3TRG1",
+        "FootprintName": "SOT-23-5",
+        "Device": "f891b4ca750f3b69",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_U2": {
+      "props": {
+        "Footprint": "61f3eef6613fe372",
+        "Designator": "U2",
+        "Value": "W25Q32JVSSIQ",
+        "Name": "W25Q32JVSSIQ",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_U2",
+        "Channel ID": "$1I2",
+        "Supplier Part": "C179173",
+        "Supplier": "LCSC",
+        "Manufacturer Part": "W25Q32JVSSIQ",
+        "Manufacturer": "Winbond Elec",
+        "DeviceName": "W25Q32JVSSIQ",
+        "FootprintName": "SOIC-8_5.3x5.3mm_P1.27mm",
+        "Device": "00137c5e38ca278d",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "QSPI_CS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "QSPI_SD1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "QSPI_SD2",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "QSPI_SD0",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "QSPI_SCLK",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "QSPI_SD3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_U1": {
+      "props": {
+        "Footprint": "f4ef2aa80b23dcd6",
+        "Designator": "U1",
+        "Value": "RP2040",
+        "Name": "RP2040",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_U1",
+        "Channel ID": "$1I1",
+        "Supplier Part": "C2040",
+        "Supplier": "LCSC",
+        "Manufacturer": "Raspberry Pi",
+        "Manufacturer Part": "RP2040",
+        "DeviceName": "RP2040",
+        "FootprintName": "QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm",
+        "Device": "cc9d10c92145ec7d",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "RESET_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "SWCLK_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "SWDIO_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "UART_TX_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "UART_RX_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "9": {
+          "name": "",
+          "number": "9",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "10": {
+          "name": "",
+          "number": "10",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "11": {
+          "name": "",
+          "number": "11",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "12": {
+          "name": "",
+          "number": "12",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "13": {
+          "name": "",
+          "number": "13",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "14": {
+          "name": "",
+          "number": "14",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "15": {
+          "name": "",
+          "number": "15",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "16": {
+          "name": "",
+          "number": "16",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "17": {
+          "name": "",
+          "number": "17",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "18": {
+          "name": "",
+          "number": "18",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "19": {
+          "name": "",
+          "number": "19",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "20": {
+          "name": "",
+          "number": "20",
+          "net": "XIN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "21": {
+          "name": "",
+          "number": "21",
+          "net": "XOUT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "22": {
+          "name": "",
+          "number": "22",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "23": {
+          "name": "",
+          "number": "23",
+          "net": "1V1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "24": {
+          "name": "",
+          "number": "24",
+          "net": "MCU_SWCLK",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "25": {
+          "name": "",
+          "number": "25",
+          "net": "MCU_SWDIO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "26": {
+          "name": "",
+          "number": "26",
+          "net": "RUN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "27": {
+          "name": "",
+          "number": "27",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "28": {
+          "name": "",
+          "number": "28",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "29": {
+          "name": "",
+          "number": "29",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "30": {
+          "name": "",
+          "number": "30",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "31": {
+          "name": "",
+          "number": "31",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "32": {
+          "name": "",
+          "number": "32",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "33": {
+          "name": "",
+          "number": "33",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "34": {
+          "name": "",
+          "number": "34",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "35": {
+          "name": "",
+          "number": "35",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "36": {
+          "name": "",
+          "number": "36",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "37": {
+          "name": "",
+          "number": "37",
+          "net": "ACT_LED",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "38": {
+          "name": "",
+          "number": "38",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "39": {
+          "name": "",
+          "number": "39",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "40": {
+          "name": "",
+          "number": "40",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "41": {
+          "name": "",
+          "number": "41",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "42": {
+          "name": "",
+          "number": "42",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "43": {
+          "name": "",
+          "number": "43",
+          "net": "ADC_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "44": {
+          "name": "",
+          "number": "44",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "45": {
+          "name": "",
+          "number": "45",
+          "net": "1V1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "46": {
+          "name": "",
+          "number": "46",
+          "net": "USB_DM_PHY",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "47": {
+          "name": "",
+          "number": "47",
+          "net": "USB_DP_PHY",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "48": {
+          "name": "",
+          "number": "48",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "49": {
+          "name": "",
+          "number": "49",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "50": {
+          "name": "",
+          "number": "50",
+          "net": "1V1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "51": {
+          "name": "",
+          "number": "51",
+          "net": "QSPI_SD3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "52": {
+          "name": "",
+          "number": "52",
+          "net": "QSPI_SCLK",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "53": {
+          "name": "",
+          "number": "53",
+          "net": "QSPI_SD0",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "54": {
+          "name": "",
+          "number": "54",
+          "net": "QSPI_SD2",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "55": {
+          "name": "",
+          "number": "55",
+          "net": "QSPI_SD1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "56": {
+          "name": "",
+          "number": "56",
+          "net": "QSPI_CS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "57": {
+          "name": "",
+          "number": "57",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    }
+  },
+  "designRule": {
+    "trackPhysics": {
+      "trackWidth": {
+        "name": "trackWidth",
+        "isDefault": true,
+        "unit": "mm",
+        "strokeValue": {
+          "1": {
+            "default": 0.254,
+            "min": 0.127,
+            "max": 2.54
+          }
+        }
+      }
+    },
+    "netRule": {
+      "BOOT_SEL": {
+        "net": "BOOT_SEL",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "LED_A": {
+        "net": "LED_A",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "XDRV": {
+        "net": "XDRV",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "UART_RX_TGT": {
+        "net": "UART_RX_TGT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "UART_TX_TGT": {
+        "net": "UART_TX_TGT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "RESET_TGT": {
+        "net": "RESET_TGT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SWCLK_TGT": {
+        "net": "SWCLK_TGT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SWDIO_TGT": {
+        "net": "SWDIO_TGT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CC2": {
+        "net": "CC2",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CC1": {
+        "net": "CC1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "RESET_OD": {
+        "net": "RESET_OD",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "EN_N": {
+        "net": "EN_N",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "UART_TX_XLAT": {
+        "net": "UART_TX_XLAT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "UART_RX_XLAT": {
+        "net": "UART_RX_XLAT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VTREF": {
+        "net": "VTREF",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SWCLK_XLAT": {
+        "net": "SWCLK_XLAT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SWDIO_XLAT": {
+        "net": "SWDIO_XLAT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "XLAT_EN": {
+        "net": "XLAT_EN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VBUS": {
+        "net": "VBUS",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "QSPI_CS": {
+        "net": "QSPI_CS",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "QSPI_SD1": {
+        "net": "QSPI_SD1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "QSPI_SD2": {
+        "net": "QSPI_SD2",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "QSPI_SD0": {
+        "net": "QSPI_SD0",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "QSPI_SCLK": {
+        "net": "QSPI_SCLK",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "QSPI_SD3": {
+        "net": "QSPI_SD3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "ADC_3V3": {
+        "net": "ADC_3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "ACT_LED": {
+        "net": "ACT_LED",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "RUN": {
+        "net": "RUN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "MCU_SWDIO": {
+        "net": "MCU_SWDIO",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "MCU_SWCLK": {
+        "net": "MCU_SWCLK",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "1V1": {
+        "net": "1V1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "XOUT": {
+        "net": "XOUT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "XIN": {
+        "net": "XIN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "GND": {
+        "net": "GND",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "UART_RX_LOCAL": {
+        "net": "UART_RX_LOCAL",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "UART_TX_LOCAL": {
+        "net": "UART_TX_LOCAL",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SWDIO_LOCAL": {
+        "net": "SWDIO_LOCAL",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SWCLK_LOCAL": {
+        "net": "SWCLK_LOCAL",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "RESET_LOCAL": {
+        "net": "RESET_LOCAL",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "3V3": {
+        "net": "3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB_DP": {
+        "net": "USB_DP",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB_DM": {
+        "net": "USB_DM",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB_DP_PHY": {
+        "net": "USB_DP_PHY",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB_DM_PHY": {
+        "net": "USB_DM_PHY",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      }
+    }
+  },
+  "netClass": {},
+  "equalLengthNetGroup": {},
+  "differentialPair": {
+    "USB_PHY": {
+      "name": "USB_PHY",
+      "positiveNet": "USB_DP_PHY",
+      "negativeNet": "USB_DM_PHY"
+    }
+  },
+  "differentialPairGroups": {}
+}
