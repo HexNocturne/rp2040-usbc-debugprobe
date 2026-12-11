@@ -2,7 +2,7 @@
   "status": "passed",
   "boardReferences": 66,
   "unprintedReferences": [],
-  "minimumPrintedHeightMm": 1.0846,
+  "minimumPrintedHeightMm": 1.0388,
   "nominalEditorFontSizeMm": 1.57,
   "editorFontFamily": "default",
   "strokeWidthMm": 0.16,
@@ -12,7 +12,7 @@
   ],
   "minimumSilkscreenToExposedCopperMm": 0.1767,
   "minimumLabelToBoardEdgeMm": 0.3918,
-  "fabricationArchiveSha256": "b02472251f1e140cfcf9af102870b5049e649b32a9edbee9ecc121e22b41feac",
+  "fabricationArchiveSha256": "394617cddcb8e359d2cff5fa38afada7c3dc49a4fd6f64d6749feb5c8f49d708",
   "designators": {
     "C1": {
       "text": "C1",
@@ -1387,14 +1387,15 @@
     "pin:D5": {
       "text": "K",
       "positionMm": [
-        7.4135,
-        25.591
+        6.65,
+        21.8
       ],
       "rotationDeg": 0,
-      "measuredHeightMm": 1.0846,
+      "measuredHeightMm": 1.0388,
       "strokeMm": 0.16,
-      "exposedCopperClearanceMm": 0.1943,
-      "boardEdgeClearanceMm": 6.8008
+      "exposedCopperClearanceMm": 0.426,
+      "boardEdgeClearanceMm": 6.276,
+      "nominalEditorFontSizeMm": 1.5
     }
   },
   "additionalPin1Marks": [

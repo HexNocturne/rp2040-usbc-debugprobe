@@ -1549,8 +1549,8 @@
   ],
   "cam": {
     "sha256": {
-      "board.zip": "ea4b384bbbc4dfea0c2d0d9498f7721af1d81d8b33fba8c86516d335c1de023c",
-      "board.356": "886b2b9e3092c1344992616d49614b1598d07202d1fc35f067eaa127b2983acd"
+      "board.zip": "ba2cd7d1d2f3cd24b0c9a41a862f05d0126aa7d9dde53d7e766c0935ba8e9455",
+      "board.356": "07b96150c311c2ee1edcee78ae84a917af195e4890192ad5fa02e60129e73d54"
     },
     "ipcElectricalPoints": 391,
     "layerOrder": [

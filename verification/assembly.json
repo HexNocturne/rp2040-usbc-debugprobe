@@ -245,7 +245,7 @@
   "sha256": {
     "BOM.tsv": "92b0d8ff6e91be0ab699884b6a6e3ac269579385ded13e38bee6cf905e7f2bd8",
     "CPL.tsv": "ce79360aa3a4ad47eb34f6410a546a9805aec8159b64bd06bc2d588ff840a266",
-    "gerber.zip": "77f676393d44592c4462a9060abdcb05f8cab1a131bb2d6bd530f88d6f4cc942",
-    "board.356": "f87abc39f31285c6ec9502224a8a5e3ccad1b45041c4386980e9d8a8680997cf"
+    "gerber.zip": "44068daabafbfc6ba5f0501e4e79cc14dad8a97b706b5fadfd6287c6263b00a3",
+    "board.356": "a654e8c8cb780bc3338c5a498befaa15ff8dbd722aaef64066962dbcb69f56e2"
   }
 }

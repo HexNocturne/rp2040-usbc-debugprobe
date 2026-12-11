@@ -1,0 +1,3822 @@
+{
+  "status": "passed",
+  "documentUuid": "937692c7cd3d7cfb",
+  "gerberSha256": "394617cddcb8e359d2cff5fa38afada7c3dc49a4fd6f64d6749feb5c8f49d708",
+  "nativeCplSha256": "ce79360aa3a4ad47eb34f6410a546a9805aec8159b64bd06bc2d588ff840a266",
+  "placements": {
+    "C1": {
+      "side": "top",
+      "positionMm": [
+        19.1,
+        18.2
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C10": {
+      "side": "top",
+      "positionMm": [
+        19.15,
+        21.8
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C11": {
+      "side": "top",
+      "positionMm": [
+        4.0,
+        7.0
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C12": {
+      "side": "top",
+      "positionMm": [
+        5.1,
+        12.0
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C13": {
+      "side": "top",
+      "positionMm": [
+        11.25,
+        15.3
+      ],
+      "rotationDeg": -90,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C14": {
+      "side": "top",
+      "positionMm": [
+        10.0,
+        25.9
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C15": {
+      "side": "top",
+      "positionMm": [
+        16.4,
+        15.35
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C16": {
+      "side": "top",
+      "positionMm": [
+        8.7,
+        15.0
+      ],
+      "rotationDeg": -90,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C17": {
+      "side": "top",
+      "positionMm": [
+        18.15,
+        27.1
+      ],
+      "rotationDeg": 90,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C18": {
+      "side": "top",
+      "positionMm": [
+        14.05,
+        30.4
+      ],
+      "rotationDeg": 90,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C22": {
+      "side": "top",
+      "positionMm": [
+        12.02,
+        26.15
+      ],
+      "rotationDeg": 90,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C30": {
+      "side": "top",
+      "positionMm": [
+        25.45,
+        8.2
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C31": {
+      "side": "top",
+      "positionMm": [
+        21.35,
+        21.65
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C32": {
+      "side": "top",
+      "positionMm": [
+        26.42,
+        19.15
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C33": {
+      "side": "top",
+      "positionMm": [
+        9.3,
+        21.8
+      ],
+      "rotationDeg": 180,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C34": {
+      "side": "top",
+      "positionMm": [
+        21.35,
+        28.6
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C35": {
+      "side": "top",
+      "positionMm": [
+        27.0,
+        29.1
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C36": {
+      "side": "top",
+      "positionMm": [
+        34.6,
+        14.5
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C37": {
+      "side": "top",
+      "positionMm": [
+        20.95,
+        24.8
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C38": {
+      "side": "top",
+      "positionMm": [
+        27.1,
+        14.9
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C39": {
+      "side": "top",
+      "positionMm": [
+        26.4,
+        24.25
+      ],
+      "rotationDeg": 0,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C42": {
+      "side": "top",
+      "positionMm": [
+        9.3,
+        18.3
+      ],
+      "rotationDeg": 180,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C48": {
+      "side": "top",
+      "positionMm": [
+        14.23,
+        15.93
+      ],
+      "rotationDeg": -90,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "C49": {
+      "side": "top",
+      "positionMm": [
+        14.65,
+        14.25
+      ],
+      "rotationDeg": 90,
+      "footprint": "C_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · C0402_L1.0-W0.5-H0.5 · SHA-256 11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d"
+    },
+    "D1": {
+      "side": "top",
+      "positionMm": [
+        13.0,
+        10.13
+      ],
+      "rotationDeg": 90,
+      "footprint": "SOT-323_SC-70",
+      "bodySource": "JLCEDA SKU-linked 3D asset · SC-70-3_L2.0-W1.3-P0.65-LS2.1-BR · SHA-256 73beade71eff28ba394af7c68d7caeb482e72dc1fc1871e6e406cd63bc11c811"
+    },
+    "D2": {
+      "side": "top",
+      "positionMm": [
+        38.5,
+        20.5
+      ],
+      "rotationDeg": 0,
+      "footprint": "SOT-323_SC-70",
+      "bodySource": "JLCEDA SKU-linked 3D asset · SC-70-3_L2.0-W1.3-P0.65-LS2.1-BR · SHA-256 73beade71eff28ba394af7c68d7caeb482e72dc1fc1871e6e406cd63bc11c811"
+    },
+    "D3": {
+      "side": "top",
+      "positionMm": [
+        38.5,
+        25.6
+      ],
+      "rotationDeg": 0,
+      "footprint": "SOT-323_SC-70",
+      "bodySource": "JLCEDA SKU-linked 3D asset · SC-70-3_L2.0-W1.3-P0.65-LS2.1-BR · SHA-256 73beade71eff28ba394af7c68d7caeb482e72dc1fc1871e6e406cd63bc11c811"
+    },
+    "D4": {
+      "side": "top",
+      "positionMm": [
+        38.5,
+        13.7
+      ],
+      "rotationDeg": 0,
+      "footprint": "SOT-323_SC-70",
+      "bodySource": "JLCEDA SKU-linked 3D asset · SC-70-3_L2.0-W1.3-P0.65-LS2.1-BR · SHA-256 73beade71eff28ba394af7c68d7caeb482e72dc1fc1871e6e406cd63bc11c811"
+    },
+    "D5": {
+      "side": "top",
+      "positionMm": [
+        7.2,
+        24.35
+      ],
+      "rotationDeg": 0,
+      "footprint": "LED_0603_1608Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · LED0603_L1.6-W0.8-H0.6 · SHA-256 e959f51a996557b35dfdc8163c3dd2e5c23bcdf36116fe1b471d9cf1d8fe07e8"
+    },
+    "J1": {
+      "side": "top",
+      "positionMm": [
+        13.0,
+        3.85
+      ],
+      "rotationDeg": 0,
+      "footprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "bodySource": "JLCEDA SKU-linked 3D asset · USB-C_SMD-TYPE-C-31-M-12_1 · SHA-256 9d7e957178f20137fdd5d62ae84281fe3b5bb3a44262f348d8e129b0a4182320"
+    },
+    "J2": {
+      "side": "top",
+      "positionMm": [
+        44.0,
+        19.0
+      ],
+      "rotationDeg": 0,
+      "footprint": "PinHeader_2x05_P1.27mm_Vertical",
+      "bodySource": "9-contact keyed footprint approximation · J2"
+    },
+    "J3": {
+      "side": "top",
+      "positionMm": [
+        50.0,
+        25.0
+      ],
+      "rotationDeg": 0,
+      "footprint": "PinHeader_1x07_P2.54mm_Vertical",
+      "bodySource": "KiCad footprint-associated STEP approximation · PinHeader_1x07_P2.54mm_Vertical · SHA-256 e2494ee514c349bfd27fc085f05e73e35a61d73b2303a72b707c562b1f6b7dc6"
+    },
+    "J4": {
+      "side": "top",
+      "positionMm": [
+        5.0,
+        21.0
+      ],
+      "rotationDeg": 0,
+      "footprint": "PinHeader_1x03_P2.54mm_Vertical",
+      "bodySource": "KiCad footprint-associated STEP approximation · PinHeader_1x03_P2.54mm_Vertical · SHA-256 b91b4ac5acf1a0d28a676703db972d17b8f11ef26a85b58d60786a69246b921b"
+    },
+    "Q1": {
+      "side": "top",
+      "positionMm": [
+        28.6,
+        12.0
+      ],
+      "rotationDeg": 0,
+      "footprint": "SOT-23",
+      "bodySource": "JLCEDA SKU-linked 3D asset · SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95 · SHA-256 b579ed36991ffc8657e2b5bba0fd00fea2f2aa889925092ca9c543ce88ba8199"
+    },
+    "R1": {
+      "side": "top",
+      "positionMm": [
+        10.6,
+        9.55
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R10": {
+      "side": "top",
+      "positionMm": [
+        8.9,
+        16.3
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R11": {
+      "side": "top",
+      "positionMm": [
+        28.0,
+        20.2
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R12": {
+      "side": "top",
+      "positionMm": [
+        28.0,
+        21.7
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R13": {
+      "side": "top",
+      "positionMm": [
+        28.0,
+        25.0
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R14": {
+      "side": "top",
+      "positionMm": [
+        28.0,
+        26.5
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R15": {
+      "side": "top",
+      "positionMm": [
+        28.8,
+        16.0
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R16": {
+      "side": "top",
+      "positionMm": [
+        40.0,
+        11.5
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R17": {
+      "side": "top",
+      "positionMm": [
+        31.1,
+        17.6
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R18": {
+      "side": "top",
+      "positionMm": [
+        21.2,
+        17.2
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R19": {
+      "side": "top",
+      "positionMm": [
+        34.1,
+        10.8
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R2": {
+      "side": "top",
+      "positionMm": [
+        15.2,
+        9.25
+      ],
+      "rotationDeg": 180,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R20": {
+      "side": "top",
+      "positionMm": [
+        26.39,
+        23.1
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R21": {
+      "side": "top",
+      "positionMm": [
+        20.8,
+        19.85
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R3": {
+      "side": "top",
+      "positionMm": [
+        12.54,
+        14.4
+      ],
+      "rotationDeg": 90,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R4": {
+      "side": "top",
+      "positionMm": [
+        13.46,
+        14.4
+      ],
+      "rotationDeg": 90,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R5": {
+      "side": "top",
+      "positionMm": [
+        13.95,
+        27.8
+      ],
+      "rotationDeg": 90,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R6": {
+      "side": "top",
+      "positionMm": [
+        18.3,
+        5.35
+      ],
+      "rotationDeg": 90,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R7": {
+      "side": "top",
+      "positionMm": [
+        19.0,
+        9.4
+      ],
+      "rotationDeg": 90,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R8": {
+      "side": "top",
+      "positionMm": [
+        8.1,
+        22.9
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "R9": {
+      "side": "top",
+      "positionMm": [
+        6.0,
+        25.99
+      ],
+      "rotationDeg": 0,
+      "footprint": "R_0402_1005Metric",
+      "bodySource": "JLCEDA SKU-linked 3D asset · R0402_L1.0-W0.5-H0.4 · SHA-256 658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4"
+    },
+    "SW1": {
+      "side": "top",
+      "positionMm": [
+        26.5,
+        4.0
+      ],
+      "rotationDeg": 0,
+      "footprint": "SW_SPST_SKQG_WithoutStem",
+      "bodySource": "KiCad footprint-associated STEP approximation · SW_SPST_SKQG_WithoutStem · SHA-256 e329816af343852e41e6bb9e631173939cf0fa27aec26a8282704d24951ef77a"
+    },
+    "SW2": {
+      "side": "top",
+      "positionMm": [
+        8.6,
+        29.4
+      ],
+      "rotationDeg": 0,
+      "footprint": "SW_SPST_SKQG_WithoutStem",
+      "bodySource": "KiCad footprint-associated STEP approximation · SW_SPST_SKQG_WithoutStem · SHA-256 e329816af343852e41e6bb9e631173939cf0fa27aec26a8282704d24951ef77a"
+    },
+    "U1": {
+      "side": "top",
+      "positionMm": [
+        14.2,
+        20.8
+      ],
+      "rotationDeg": 180,
+      "footprint": "QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm",
+      "bodySource": "JLCEDA SKU-linked 3D asset · LQFN-56_L7.0-W7.0-P0.4-EP · SHA-256 a3a668d5b1ab3b8962838676908b1a52503a1374525738f51d09eef15bbcd39e"
+    },
+    "U2": {
+      "side": "top",
+      "positionMm": [
+        22.0,
+        11.0
+      ],
+      "rotationDeg": 90,
+      "footprint": "SOIC-8_5.3x5.3mm_P1.27mm",
+      "bodySource": "JLCEDA SKU-linked 3D asset · SOIC-8_L5.3-W5.3-H1.9-LS7.9-P1.27 · SHA-256 d4b38ace1c41e2db92b9549d5e4f24ddb55b3b667d90422128f25738b2533c28"
+    },
+    "U3": {
+      "side": "top",
+      "positionMm": [
+        5.7,
+        9.7
+      ],
+      "rotationDeg": 90,
+      "footprint": "SOT-23-5",
+      "bodySource": "JLCEDA SKU-linked 3D asset · SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL · SHA-256 eb127b906ef40edef8f59c34b5c4180cf650cbf0613ebcce87fef61d5d032de0"
+    },
+    "U4": {
+      "side": "top",
+      "positionMm": [
+        23.7,
+        19.8
+      ],
+      "rotationDeg": 0,
+      "footprint": "SOT-363_SC-70-6",
+      "bodySource": "JLCEDA SKU-linked 3D asset · SC-70-6_L2.0-W1.3-P0.65-LS2.1-BL · SHA-256 4dc3dc76dd328e58d1efb7453863e331bf28b304684546a2ee62acf406005ff9"
+    },
+    "U5": {
+      "side": "top",
+      "positionMm": [
+        24.15,
+        27.35
+      ],
+      "rotationDeg": 0,
+      "footprint": "VSSOP-8_2.3x2mm_P0.5mm",
+      "bodySource": "JLCEDA SKU-linked 3D asset · VSSOP-8_L2.3-W2.0-P0.50-LS3.1-BL · SHA-256 e3d8803fe7ef906948fe67f85f87b1589eac6b175d30b63bd52c10fd7674645a"
+    },
+    "U6": {
+      "side": "top",
+      "positionMm": [
+        32.6,
+        13.0
+      ],
+      "rotationDeg": 0,
+      "footprint": "SOT-23-5",
+      "bodySource": "JLCEDA SKU-linked 3D asset · SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95 · SHA-256 d6cac869b152ff708dc4b3dfc70c9710cb1d3c1e492c59d8ce65d3e3a8340e78"
+    },
+    "U7": {
+      "side": "top",
+      "positionMm": [
+        25.0,
+        17.0
+      ],
+      "rotationDeg": 0,
+      "footprint": "SOT-23-5",
+      "bodySource": "JLCEDA SKU-linked 3D asset · SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95 · SHA-256 d6cac869b152ff708dc4b3dfc70c9710cb1d3c1e492c59d8ce65d3e3a8340e78"
+    },
+    "U8": {
+      "side": "top",
+      "positionMm": [
+        23.7,
+        23.7
+      ],
+      "rotationDeg": 0,
+      "footprint": "SOT-363_SC-70-6",
+      "bodySource": "JLCEDA SKU-linked 3D asset · SC-70-6_L2.1-W1.3-P0.65-LS2.1-BR · SHA-256 4e97d1641ae5a612792ff555dca0961077a11ed18b76b839d635f59974a4a6ab"
+    },
+    "Y1": {
+      "side": "top",
+      "positionMm": [
+        16.03,
+        28.14
+      ],
+      "rotationDeg": 90,
+      "footprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+      "bodySource": "JLCEDA SKU-linked 3D asset · CRYSTAL-SMD_4P-L3.2-W2.5-BL · SHA-256 4b75001f08c9e627eb8c88ca2c599b8b278cbe76d399495cfd15b2fc366c45a7"
+    }
+  },
+  "excludedReferences": [],
+  "coverage": {
+    "top": {
+      "modeledPlacements": 66,
+      "checkedDesignators": 66,
+      "checkedMarks": 18
+    },
+    "bottom": {
+      "modeledPlacements": 0,
+      "checkedDesignators": 0,
+      "checkedMarks": 0
+    }
+  },
+  "designators": {
+    "C1": [
+      {
+        "labelId": "7b7a2288fdf9b459",
+        "side": "top",
+        "positionMm": [
+          19.4,
+          16.8
+        ],
+        "occluders": []
+      }
+    ],
+    "C10": [
+      {
+        "labelId": "867e4808736786ba",
+        "side": "top",
+        "positionMm": [
+          19.4,
+          25.0
+        ],
+        "occluders": []
+      }
+    ],
+    "C11": [
+      {
+        "labelId": "1459d80489696836",
+        "side": "top",
+        "positionMm": [
+          4.0,
+          5.8
+        ],
+        "occluders": []
+      }
+    ],
+    "C12": [
+      {
+        "labelId": "afbe778791c21cd6",
+        "side": "top",
+        "positionMm": [
+          3.2,
+          13.0
+        ],
+        "occluders": []
+      }
+    ],
+    "C13": [
+      {
+        "labelId": "d3a146d1e15c5dcd",
+        "side": "top",
+        "positionMm": [
+          10.2,
+          14.4
+        ],
+        "occluders": []
+      }
+    ],
+    "C14": [
+      {
+        "labelId": "675ca598330adad8",
+        "side": "top",
+        "positionMm": [
+          4.4,
+          24.4
+        ],
+        "occluders": []
+      }
+    ],
+    "C15": [
+      {
+        "labelId": "8f3f4a3245c77eaa",
+        "side": "top",
+        "positionMm": [
+          17.2,
+          12.8
+        ],
+        "occluders": []
+      }
+    ],
+    "C16": [
+      {
+        "labelId": "3921898ad872f00d",
+        "side": "top",
+        "positionMm": [
+          8.2,
+          12.8
+        ],
+        "occluders": []
+      }
+    ],
+    "C17": [
+      {
+        "labelId": "b0c61489cfbe827f",
+        "side": "top",
+        "positionMm": [
+          18.4,
+          29.4
+        ],
+        "occluders": []
+      }
+    ],
+    "C18": [
+      {
+        "labelId": "59e6b4e006af6f5a",
+        "side": "top",
+        "positionMm": [
+          14.2,
+          32.0
+        ],
+        "occluders": []
+      }
+    ],
+    "C22": [
+      {
+        "labelId": "39d91fed832a6b2e",
+        "side": "top",
+        "positionMm": [
+          15.2,
+          25.4
+        ],
+        "occluders": []
+      }
+    ],
+    "C30": [
+      {
+        "labelId": "6cf230bce11a7977",
+        "side": "top",
+        "positionMm": [
+          28.0,
+          8.0
+        ],
+        "occluders": []
+      }
+    ],
+    "C31": [
+      {
+        "labelId": "d409a4625038292a",
+        "side": "top",
+        "positionMm": [
+          19.6,
+          23.0
+        ],
+        "occluders": []
+      }
+    ],
+    "C32": [
+      {
+        "labelId": "552ae58cb12bc224",
+        "side": "top",
+        "positionMm": [
+          28.6,
+          18.0
+        ],
+        "occluders": []
+      }
+    ],
+    "C33": [
+      {
+        "labelId": "5091c77ffc2231a1",
+        "side": "top",
+        "positionMm": [
+          7.8,
+          20.6
+        ],
+        "occluders": []
+      }
+    ],
+    "C34": [
+      {
+        "labelId": "e62c8091b0ffc670",
+        "side": "top",
+        "positionMm": [
+          22.0,
+          29.8
+        ],
+        "occluders": []
+      }
+    ],
+    "C35": [
+      {
+        "labelId": "90088ba4567f6fed",
+        "side": "top",
+        "positionMm": [
+          29.4,
+          29.2
+        ],
+        "occluders": []
+      }
+    ],
+    "C36": [
+      {
+        "labelId": "9c488223d06c9a80",
+        "side": "top",
+        "positionMm": [
+          34.6,
+          15.6
+        ],
+        "occluders": []
+      }
+    ],
+    "C37": [
+      {
+        "labelId": "b9e2905e091099c6",
+        "side": "top",
+        "positionMm": [
+          19.8,
+          27.8
+        ],
+        "occluders": []
+      }
+    ],
+    "C38": [
+      {
+        "labelId": "37894474f0d3786b",
+        "side": "top",
+        "positionMm": [
+          26.0,
+          11.8
+        ],
+        "occluders": []
+      }
+    ],
+    "C39": [
+      {
+        "labelId": "2f658bd77b101f20",
+        "side": "top",
+        "positionMm": [
+          29.8,
+          23.8
+        ],
+        "occluders": []
+      }
+    ],
+    "C42": [
+      {
+        "labelId": "dc89f324e5ce3209",
+        "side": "top",
+        "positionMm": [
+          7.4,
+          17.6
+        ],
+        "occluders": []
+      }
+    ],
+    "C48": [
+      {
+        "labelId": "7039fe3d597ca401",
+        "side": "top",
+        "positionMm": [
+          15.8,
+          13.2
+        ],
+        "occluders": []
+      }
+    ],
+    "C49": [
+      {
+        "labelId": "ddf8883f738656d6",
+        "side": "top",
+        "positionMm": [
+          13.6,
+          12.6
+        ],
+        "occluders": []
+      }
+    ],
+    "D1": [
+      {
+        "labelId": "39ac7be124088861",
+        "side": "top",
+        "positionMm": [
+          11.0,
+          10.8
+        ],
+        "occluders": []
+      }
+    ],
+    "D2": [
+      {
+        "labelId": "9a821873dbf350ab",
+        "side": "top",
+        "positionMm": [
+          40.4,
+          19.2
+        ],
+        "occluders": []
+      }
+    ],
+    "D3": [
+      {
+        "labelId": "158255857a12c3fc",
+        "side": "top",
+        "positionMm": [
+          38.4,
+          27.2
+        ],
+        "occluders": []
+      }
+    ],
+    "D4": [
+      {
+        "labelId": "e67719714b8d7bbc",
+        "side": "top",
+        "positionMm": [
+          40.4,
+          14.8
+        ],
+        "occluders": []
+      }
+    ],
+    "D5": [
+      {
+        "labelId": "dd1fd395980498f5",
+        "side": "top",
+        "positionMm": [
+          6.2,
+          23.0
+        ],
+        "occluders": []
+      }
+    ],
+    "J1": [
+      {
+        "labelId": "42d7674c83f3a514",
+        "side": "top",
+        "positionMm": [
+          7.8,
+          5.0
+        ],
+        "occluders": []
+      }
+    ],
+    "J2": [
+      {
+        "labelId": "a5a54e26bc5ada0f",
+        "side": "top",
+        "positionMm": [
+          47.4,
+          16.2
+        ],
+        "occluders": []
+      }
+    ],
+    "J3": [
+      {
+        "labelId": "96ea1c4e48e4856c",
+        "side": "top",
+        "positionMm": [
+          47.6,
+          17.6
+        ],
+        "occluders": []
+      }
+    ],
+    "J4": [
+      {
+        "labelId": "ab066531d53416cd",
+        "side": "top",
+        "positionMm": [
+          2.6,
+          18.4
+        ],
+        "occluders": []
+      }
+    ],
+    "Q1": [
+      {
+        "labelId": "c1d83fa5f3b3de8d",
+        "side": "top",
+        "positionMm": [
+          30.0,
+          9.8
+        ],
+        "occluders": []
+      }
+    ],
+    "R1": [
+      {
+        "labelId": "b58bcdb8746beaff",
+        "side": "top",
+        "positionMm": [
+          9.4,
+          10.6
+        ],
+        "occluders": []
+      }
+    ],
+    "R10": [
+      {
+        "labelId": "5b40cb933c4c0523",
+        "side": "top",
+        "positionMm": [
+          7.4,
+          14.8
+        ],
+        "occluders": []
+      }
+    ],
+    "R11": [
+      {
+        "labelId": "3fe200cda6802e45",
+        "side": "top",
+        "positionMm": [
+          30.4,
+          19.6
+        ],
+        "occluders": []
+      }
+    ],
+    "R12": [
+      {
+        "labelId": "753d420b7c8eddd5",
+        "side": "top",
+        "positionMm": [
+          30.2,
+          21.0
+        ],
+        "occluders": []
+      }
+    ],
+    "R13": [
+      {
+        "labelId": "858481c78e5e0e5d",
+        "side": "top",
+        "positionMm": [
+          31.2,
+          25.2
+        ],
+        "occluders": []
+      }
+    ],
+    "R14": [
+      {
+        "labelId": "226c1e425e331168",
+        "side": "top",
+        "positionMm": [
+          28.0,
+          27.6
+        ],
+        "occluders": []
+      }
+    ],
+    "R15": [
+      {
+        "labelId": "ebbd0c8d5fc6479a",
+        "side": "top",
+        "positionMm": [
+          29.4,
+          14.8
+        ],
+        "occluders": []
+      }
+    ],
+    "R16": [
+      {
+        "labelId": "c1a34fd63b970333",
+        "side": "top",
+        "positionMm": [
+          41.2,
+          12.6
+        ],
+        "occluders": []
+      }
+    ],
+    "R17": [
+      {
+        "labelId": "f4fe3615e6b5cbd5",
+        "side": "top",
+        "positionMm": [
+          31.0,
+          16.4
+        ],
+        "occluders": []
+      }
+    ],
+    "R18": [
+      {
+        "labelId": "45d6af25a1d9f704",
+        "side": "top",
+        "positionMm": [
+          18.6,
+          14.0
+        ],
+        "occluders": []
+      }
+    ],
+    "R19": [
+      {
+        "labelId": "512c88766dd8d265",
+        "side": "top",
+        "positionMm": [
+          34.4,
+          9.6
+        ],
+        "occluders": []
+      }
+    ],
+    "R2": [
+      {
+        "labelId": "97fcf72558d65460",
+        "side": "top",
+        "positionMm": [
+          15.6,
+          10.4
+        ],
+        "occluders": []
+      }
+    ],
+    "R20": [
+      {
+        "labelId": "447c740da1239867",
+        "side": "top",
+        "positionMm": [
+          30.4,
+          22.4
+        ],
+        "occluders": []
+      }
+    ],
+    "R21": [
+      {
+        "labelId": "393e18a8e35e865d",
+        "side": "top",
+        "positionMm": [
+          23.6,
+          21.6
+        ],
+        "occluders": []
+      }
+    ],
+    "R3": [
+      {
+        "labelId": "01de68fb3184cb72",
+        "side": "top",
+        "positionMm": [
+          12.8,
+          16.0
+        ],
+        "occluders": []
+      }
+    ],
+    "R4": [
+      {
+        "labelId": "ffbdad00fce2d1c1",
+        "side": "top",
+        "positionMm": [
+          11.0,
+          12.4
+        ],
+        "occluders": []
+      }
+    ],
+    "R5": [
+      {
+        "labelId": "d8adf2f18d068bb3",
+        "side": "top",
+        "positionMm": [
+          12.4,
+          28.8
+        ],
+        "occluders": []
+      }
+    ],
+    "R6": [
+      {
+        "labelId": "b2fc55b6f8e471c3",
+        "side": "top",
+        "positionMm": [
+          19.8,
+          4.2
+        ],
+        "occluders": []
+      }
+    ],
+    "R7": [
+      {
+        "labelId": "d9c1319ac7ffac89",
+        "side": "top",
+        "positionMm": [
+          17.6,
+          10.8
+        ],
+        "occluders": []
+      }
+    ],
+    "R8": [
+      {
+        "labelId": "9440ec1a809b666b",
+        "side": "top",
+        "positionMm": [
+          9.4,
+          24.4
+        ],
+        "occluders": []
+      }
+    ],
+    "R9": [
+      {
+        "labelId": "3ac78e50edbea55f",
+        "side": "top",
+        "positionMm": [
+          4.0,
+          26.0
+        ],
+        "occluders": []
+      }
+    ],
+    "SW1": [
+      {
+        "labelId": "5716e88170a06754",
+        "side": "top",
+        "positionMm": [
+          30.6,
+          4.0
+        ],
+        "occluders": []
+      }
+    ],
+    "SW2": [
+      {
+        "labelId": "ad91e1aec1a26d5f",
+        "side": "top",
+        "positionMm": [
+          2.8,
+          30.8
+        ],
+        "occluders": []
+      }
+    ],
+    "U1": [
+      {
+        "labelId": "6a1dcb2994b6b033",
+        "side": "top",
+        "positionMm": [
+          17.8,
+          25.2
+        ],
+        "occluders": []
+      }
+    ],
+    "U2": [
+      {
+        "labelId": "d0dc499b51dfa6a6",
+        "side": "top",
+        "positionMm": [
+          21.2,
+          5.6
+        ],
+        "occluders": []
+      }
+    ],
+    "U3": [
+      {
+        "labelId": "1874d59a8571474b",
+        "side": "top",
+        "positionMm": [
+          3.2,
+          9.8
+        ],
+        "occluders": []
+      }
+    ],
+    "U4": [
+      {
+        "labelId": "a72cccdff348066b",
+        "side": "top",
+        "positionMm": [
+          26.0,
+          21.4
+        ],
+        "occluders": []
+      }
+    ],
+    "U5": [
+      {
+        "labelId": "aebac8c7cf39116f",
+        "side": "top",
+        "positionMm": [
+          24.6,
+          29.0
+        ],
+        "occluders": []
+      }
+    ],
+    "U6": [
+      {
+        "labelId": "c253ebf2dc3eeb8d",
+        "side": "top",
+        "positionMm": [
+          32.2,
+          10.8
+        ],
+        "occluders": []
+      }
+    ],
+    "U7": [
+      {
+        "labelId": "a2a35ae36afd73d1",
+        "side": "top",
+        "positionMm": [
+          25.6,
+          14.4
+        ],
+        "occluders": []
+      }
+    ],
+    "U8": [
+      {
+        "labelId": "082213842e99adfb",
+        "side": "top",
+        "positionMm": [
+          25.2,
+          25.4
+        ],
+        "occluders": []
+      }
+    ],
+    "Y1": [
+      {
+        "labelId": "c41803fc9d56b528",
+        "side": "top",
+        "positionMm": [
+          16.4,
+          30.8
+        ],
+        "occluders": []
+      }
+    ]
+  },
+  "markers": {
+    "U1/pin-1": {
+      "kind": "pin1",
+      "reference": "U1",
+      "pin": "1",
+      "net": "3V3",
+      "source": "Rev B 封装首脚图与网表对照，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        18.1578,
+        17.3991
+      ],
+      "nativePinPositionMm": [
+        17.63776,
+        18.1991
+      ],
+      "labelId": "c66ffcfe5ccd8d2c",
+      "positionMm": [
+        18.1578,
+        17.3991
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "U2/pin-1": {
+      "kind": "pin1",
+      "reference": "U2",
+      "pin": "1",
+      "net": "QSPI_CS",
+      "source": "Rev B 封装首脚图与网表对照，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        19.2939,
+        6.7317
+      ],
+      "nativePinPositionMm": [
+        20.09394,
+        7.41172
+      ],
+      "labelId": "4bbe99dc74d6ec6e",
+      "positionMm": [
+        19.2939,
+        6.7317
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "U4/pin-1": {
+      "kind": "pin1",
+      "reference": "U4",
+      "pin": "1",
+      "net": "3V3",
+      "source": "Rev B 封装首脚图与网表对照，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        21.4409,
+        20.8495
+      ],
+      "nativePinPositionMm": [
+        22.60092,
+        20.44954
+      ],
+      "labelId": "399798295b99e2c3",
+      "positionMm": [
+        21.4409,
+        20.8495
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "U5/pin-1": {
+      "kind": "pin1",
+      "reference": "U5",
+      "pin": "1",
+      "net": "UART_RX_XLAT",
+      "source": "Rev B 封装首脚图与网表对照，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        22.6409,
+        28.74
+      ],
+      "nativePinPositionMm": [
+        22.60092,
+        28.10002
+      ],
+      "labelId": "a2665eb0a1db8337",
+      "positionMm": [
+        22.6409,
+        28.74
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "U8/pin-1": {
+      "kind": "pin1",
+      "reference": "U8",
+      "pin": "1",
+      "net": "3V3",
+      "source": "Rev B 封装首脚图与网表对照，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        22.6409,
+        25.111
+      ],
+      "nativePinPositionMm": [
+        22.60092,
+        24.35098
+      ],
+      "labelId": "6311da2ee4e84c85",
+      "positionMm": [
+        22.6409,
+        25.111
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "J2/pin-1": {
+      "kind": "pin1",
+      "reference": "J2",
+      "pin": "1",
+      "net": "VTREF",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        41.9,
+        19.05
+      ],
+      "nativePinPositionMm": [
+        44.00042,
+        18.9992
+      ],
+      "labelId": "580f08f0251bb974",
+      "positionMm": [
+        41.9,
+        19.05
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "J2/caption": {
+      "kind": "interface",
+      "reference": "J2",
+      "pin": "1",
+      "net": "VTREF",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        43.0,
+        22.1
+      ],
+      "nativePinPositionMm": [
+        44.00042,
+        18.9992
+      ],
+      "labelId": "a2ffd1e73fc42603",
+      "positionMm": [
+        43.0,
+        22.1
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "J3/caption": {
+      "kind": "interface",
+      "reference": "J3",
+      "pin": "1",
+      "net": "VTREF",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        50.2,
+        27.45
+      ],
+      "nativePinPositionMm": [
+        49.9999,
+        25.00122
+      ],
+      "labelId": "111088574bd6ac2a",
+      "positionMm": [
+        50.2,
+        27.45
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "J3/vref": {
+      "kind": "interface",
+      "reference": "J3",
+      "pin": "1",
+      "net": "VTREF",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        46.5,
+        24.95
+      ],
+      "nativePinPositionMm": [
+        49.9999,
+        25.00122
+      ],
+      "labelId": "f1fbdc6aa179c69d",
+      "positionMm": [
+        46.5,
+        24.95
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "J3/gnd": {
+      "kind": "interface",
+      "reference": "J3",
+      "pin": "2",
+      "net": "GND",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        52.65,
+        22.76
+      ],
+      "nativePinPositionMm": [
+        49.9999,
+        22.46122
+      ],
+      "labelId": "0bec6e69a018c92c",
+      "positionMm": [
+        52.65,
+        22.76
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "J3/dio": {
+      "kind": "interface",
+      "reference": "J3",
+      "pin": "3",
+      "net": "SWDIO_TGT",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        52.65,
+        20.02
+      ],
+      "nativePinPositionMm": [
+        49.9999,
+        19.92122
+      ],
+      "labelId": "efa4484d4c64930b",
+      "positionMm": [
+        52.65,
+        20.02
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "J3/clk": {
+      "kind": "interface",
+      "reference": "J3",
+      "pin": "4",
+      "net": "SWCLK_TGT",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        52.65,
+        17.28
+      ],
+      "nativePinPositionMm": [
+        49.9999,
+        17.38122
+      ],
+      "labelId": "812f225ae0dbc2fc",
+      "positionMm": [
+        52.65,
+        17.28
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "J3/tx": {
+      "kind": "interface",
+      "reference": "J3",
+      "pin": "5",
+      "net": "UART_TX_TGT",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        52.65,
+        14.94
+      ],
+      "nativePinPositionMm": [
+        49.9999,
+        14.84122
+      ],
+      "labelId": "f11a2dd3d0d1c085",
+      "positionMm": [
+        52.65,
+        14.94
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "J3/rx": {
+      "kind": "interface",
+      "reference": "J3",
+      "pin": "6",
+      "net": "UART_RX_TGT",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        52.65,
+        12.4
+      ],
+      "nativePinPositionMm": [
+        49.9999,
+        12.30122
+      ],
+      "labelId": "0a7dffe974f176fd",
+      "positionMm": [
+        52.65,
+        12.4
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "J3/rst": {
+      "kind": "interface",
+      "reference": "J3",
+      "pin": "7",
+      "net": "RESET_TGT",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        47.1,
+        9.71
+      ],
+      "nativePinPositionMm": [
+        49.9999,
+        9.76122
+      ],
+      "labelId": "42e24325cd04e136",
+      "positionMm": [
+        47.1,
+        9.71
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "SW1/caption": {
+      "kind": "interface",
+      "reference": "SW1",
+      "pin": "1",
+      "net": "BOOT_SEL",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        27.0,
+        9.4
+      ],
+      "nativePinPositionMm": [
+        29.60116,
+        5.84962
+      ],
+      "labelId": "0af8a9adbef7b272",
+      "positionMm": [
+        27.0,
+        9.4
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "SW2/caption": {
+      "kind": "interface",
+      "reference": "SW2",
+      "pin": "1",
+      "net": "RUN",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        3.3,
+        29.4
+      ],
+      "nativePinPositionMm": [
+        11.69924,
+        31.24962
+      ],
+      "labelId": "fb24d6e0b919f231",
+      "positionMm": [
+        3.3,
+        29.4
+      ],
+      "observedSide": "top",
+      "occluders": []
+    },
+    "D5/cathode": {
+      "kind": "polarity",
+      "reference": "D5",
+      "pin": "1",
+      "net": "GND",
+      "source": "Rev B 原理图与接口表，丝印排版定位",
+      "side": "top",
+      "targetPositionMm": [
+        6.65,
+        21.8
+      ],
+      "nativePinPositionMm": [
+        6.4135,
+        24.35098
+      ],
+      "labelId": "eb044d167f106304",
+      "positionMm": [
+        6.65,
+        21.8
+      ],
+      "observedSide": "top",
+      "occluders": []
+    }
+  },
+  "issues": [],
+  "productionSilkscreen": {
+    "status": "passed",
+    "documentUuid": "937692c7cd3d7cfb",
+    "gerberSha256": "394617cddcb8e359d2cff5fa38afada7c3dc49a4fd6f64d6749feb5c8f49d708",
+    "limits": {
+      "heightMm": 1.0,
+      "strokeMm": 0.15,
+      "copperClearanceMm": 0.15
+    },
+    "requiredReferences": 66,
+    "excludedReferences": [],
+    "measuredReferences": 66,
+    "references": {
+      "C1": {
+        "componentPositionsMm": [
+          [
+            19.099999899999997,
+            18.199999159999997
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "7b7a2288fdf9b459",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              19.399999299999998,
+              16.79999942
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              18.79182,
+              16.09199,
+              19.87638,
+              17.50675
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.38325
+          }
+        ]
+      },
+      "C10": {
+        "componentPositionsMm": [
+          [
+            19.149999799999996,
+            21.799999579999998
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "867e4808736786ba",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              19.399999299999998,
+              25.0000008
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              18.79182,
+              23.79796,
+              19.87638,
+              26.20078
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.33788
+          }
+        ]
+      },
+      "C11": {
+        "componentPositionsMm": [
+          [
+            3.9999996199999996,
+            7.00000124
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "1459d80489696836",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              3.9999996199999996,
+              5.800001099999999
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              2.99608,
+              5.32362,
+              5.00266,
+              6.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.28182
+          }
+        ]
+      },
+      "C12": {
+        "componentPositionsMm": [
+          [
+            5.09999996,
+            11.99999886
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "afbe778791c21cd6",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              3.20000122,
+              12.9999994
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              1.99796,
+              12.52362,
+              4.40078,
+              13.60818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.24194
+          }
+        ]
+      },
+      "C13": {
+        "componentPositionsMm": [
+          [
+            11.25000036,
+            15.29999988
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "d3a146d1e15c5dcd",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              10.19999992,
+              14.399999139999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              9.59182,
+              13.19796,
+              10.67638,
+              15.60078
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.28555
+          }
+        ]
+      },
+      "C14": {
+        "componentPositionsMm": [
+          [
+            10.00000032,
+            25.899998999999998
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "675ca598330adad8",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              4.3999988199999995,
+              24.39999946
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              3.17637,
+              23.92362,
+              5.62237,
+              25.00818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.35263
+          }
+        ]
+      },
+      "C15": {
+        "componentPositionsMm": [
+          [
+            16.40000022,
+            15.34999978
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "8f3f4a3245c77eaa",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              17.20000116,
+              12.7999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              16.59182,
+              11.59796,
+              17.67638,
+              14.00078
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 1.05887
+          }
+        ]
+      },
+      "C16": {
+        "componentPositionsMm": [
+          [
+            8.70000038,
+            15.000000479999999
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "3921898ad872f00d",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              8.199998840000001,
+              12.7999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              7.01955,
+              12.32362,
+              9.37919,
+              13.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.83858
+          }
+        ]
+      },
+      "C17": {
+        "componentPositionsMm": [
+          [
+            18.14999926,
+            27.09999914
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "b0c61489cfbe827f",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              18.39999876,
+              29.39999962
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              17.79182,
+              28.19796,
+              18.87638,
+              30.60078
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.31182
+          }
+        ]
+      },
+      "C18": {
+        "componentPositionsMm": [
+          [
+            14.049999839999998,
+            30.40000016
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "59e6b4e006af6f5a",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              14.19999954,
+              31.999999499999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              12.99796,
+              31.52362,
+              15.40078,
+              32.60818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.37441
+          }
+        ]
+      },
+      "C22": {
+        "componentPositionsMm": [
+          [
+            12.01999882,
+            26.150001039999996
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "39d91fed832a6b2e",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              15.20000008,
+              25.4
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              13.79984,
+              24.92362,
+              16.5989,
+              26.00818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.19887
+          }
+        ]
+      },
+      "C30": {
+        "componentPositionsMm": [
+          [
+            25.449999899999998,
+            8.20000138
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "6cf230bce11a7977",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              27.99999988,
+              7.999999239999999
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              26.59984,
+              7.52362,
+              29.3989,
+              8.60818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.36537
+          }
+        ]
+      },
+      "C31": {
+        "componentPositionsMm": [
+          [
+            21.35000048,
+            21.64999988
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "d409a4625038292a",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              19.5999989,
+              22.999999719999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              18.39796,
+              22.52362,
+              20.80078,
+              23.60818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.32296
+          }
+        ]
+      },
+      "C32": {
+        "componentPositionsMm": [
+          [
+            26.4200005,
+            19.149999799999996
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "552ae58cb12bc224",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              28.60000122,
+              17.99999956
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              27.19984,
+              17.52362,
+              29.9989,
+              18.60818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.3211
+          }
+        ]
+      },
+      "C33": {
+        "componentPositionsMm": [
+          [
+            9.29999918,
+            21.799999579999998
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "5091c77ffc2231a1",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              7.799999639999999,
+              20.599999439999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              7.19182,
+              19.19984,
+              8.27638,
+              21.9989
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.25545
+          }
+        ]
+      },
+      "C34": {
+        "componentPositionsMm": [
+          [
+            21.35000048,
+            28.60000122
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "e62c8091b0ffc670",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              21.99999918,
+              29.79999882
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              20.57825,
+              29.32362,
+              23.42049,
+              30.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.41362
+          }
+        ]
+      },
+      "C35": {
+        "componentPositionsMm": [
+          [
+            26.99999934,
+            29.10000022
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "90088ba4567f6fed",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              29.39999962,
+              29.200000019999997
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              27.99984,
+              28.72362,
+              30.7989,
+              29.80818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.21769
+          }
+        ]
+      },
+      "C36": {
+        "componentPositionsMm": [
+          [
+            34.59999938,
+            14.499998939999998
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "9c488223d06c9a80",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              34.59999938,
+              15.599999279999999
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              33.22143,
+              15.12362,
+              35.97731,
+              16.20818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.35705
+          }
+        ]
+      },
+      "C37": {
+        "componentPositionsMm": [
+          [
+            20.94999874,
+            24.800001199999997
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "b9e2905e091099c6",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              19.800001039999998,
+              27.80000028
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              19.19182,
+              26.39984,
+              20.27638,
+              29.1989
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.31362
+          }
+        ]
+      },
+      "C38": {
+        "componentPositionsMm": [
+          [
+            27.09999914,
+            14.90000068
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "37894474f0d3786b",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              25.9999988,
+              11.799999259999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              25.39182,
+              10.39984,
+              26.47638,
+              13.1989
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.44862
+          }
+        ]
+      },
+      "C39": {
+        "componentPositionsMm": [
+          [
+            26.40000054,
+            24.249999759999998
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "2f658bd77b101f20",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              29.79999882,
+              23.80000066
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              28.42143,
+              23.32362,
+              31.17731,
+              24.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.28715
+          }
+        ]
+      },
+      "C42": {
+        "componentPositionsMm": [
+          [
+            9.29999918,
+            18.29999896
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "dc89f324e5ce3209",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              7.4000004399999995,
+              17.60000036
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              6.79182,
+              16.17825,
+              7.87638,
+              19.02049
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.24537
+          }
+        ]
+      },
+      "C48": {
+        "componentPositionsMm": [
+          [
+            14.22999948,
+            15.930001159999998
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "7039fe3d597ca401",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              15.799998879999999,
+              13.199998999999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              15.19182,
+              11.77825,
+              16.27638,
+              14.62049
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.28224
+          }
+        ]
+      },
+      "C49": {
+        "componentPositionsMm": [
+          [
+            14.65000118,
+            14.24999944
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "ddf8883f738656d6",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              13.600000739999999,
+              12.600000199999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              12.19984,
+              12.12362,
+              14.9989,
+              13.20818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.25687
+          }
+        ]
+      },
+      "D1": {
+        "componentPositionsMm": [
+          [
+            12.9999994,
+            10.130000059999999
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "39ac7be124088861",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              11.00000086,
+              10.80000126
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              10.31485,
+              10.32362,
+              11.68389,
+              11.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.47486
+          }
+        ]
+      },
+      "D2": {
+        "componentPositionsMm": [
+          [
+            38.4999992,
+            20.49999964
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "9a821873dbf350ab",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              40.40000048,
+              19.1999997
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              39.51673,
+              18.72362,
+              41.28201,
+              19.80818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.42238
+          }
+        ]
+      },
+      "D3": {
+        "componentPositionsMm": [
+          [
+            38.4999992,
+            25.5999996
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "158255857a12c3fc",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              38.3999994,
+              27.199998939999997
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              37.51673,
+              26.72362,
+              39.28201,
+              27.80818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.24862
+          }
+        ]
+      },
+      "D4": {
+        "componentPositionsMm": [
+          [
+            38.4999992,
+            13.70000054
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "e67719714b8d7bbc",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              40.40000048,
+              14.800000879999999
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              39.49514,
+              14.32362,
+              41.3036,
+              15.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.35172
+          }
+        ]
+      },
+      "D5": {
+        "componentPositionsMm": [
+          [
+            7.20000084,
+            24.349999559999997
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "dd1fd395980498f5",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              6.200000299999999,
+              22.999999719999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              5.31673,
+              22.52362,
+              7.08201,
+              23.60818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.20322
+          }
+        ]
+      },
+      "J1": {
+        "componentPositionsMm": [
+          [
+            12.9999994,
+            3.84999992
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "42d7674c83f3a514",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              7.799999639999999,
+              5.00000016
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              7.20248,
+              4.52362,
+              8.39626,
+              5.60818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.41275
+          }
+        ]
+      },
+      "J2": {
+        "componentPositionsMm": [
+          [
+            44.000000899999996,
+            19.0000001
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "a5a54e26bc5ada0f",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              47.39999918,
+              16.20000062
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              46.60436,
+              15.72362,
+              48.19438,
+              16.80818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.8768
+          }
+        ]
+      },
+      "J3": {
+        "componentPositionsMm": [
+          [
+            49.99999906,
+            25.0000008
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "96ea1c4e48e4856c",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              47.59999877999999,
+              17.60000036
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              46.80436,
+              17.12362,
+              48.39438,
+              18.20818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.75791
+          }
+        ]
+      },
+      "J4": {
+        "componentPositionsMm": [
+          [
+            5.00000016,
+            21.000001179999998
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "ab066531d53416cd",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              2.59999988,
+              18.39999876
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              1.78277,
+              17.92362,
+              3.41597,
+              19.00818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.74075
+          }
+        ]
+      },
+      "Q1": {
+        "componentPositionsMm": [
+          [
+            28.60000122,
+            11.99999886
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "c1d83fa5f3b3de8d",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              30.000000959999998,
+              9.800000719999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.17346,
+            "inkBoundsMm": [
+              29.2704,
+              9.23472,
+              30.72834,
+              10.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 1.152
+          }
+        ]
+      },
+      "R1": {
+        "componentPositionsMm": [
+          [
+            10.59999912,
+            9.55000122
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "b58bcdb8746beaff",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              9.39999898,
+              10.59999912
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              8.71485,
+              10.12362,
+              10.08389,
+              11.20818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.25362
+          }
+        ]
+      },
+      "R10": {
+        "componentPositionsMm": [
+          [
+            8.899999980000002,
+            16.30000042
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "5b40cb933c4c0523",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              7.4000004399999995,
+              14.800000879999999
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              6.79182,
+              13.62082,
+              7.87638,
+              15.97792
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.39633
+          }
+        ]
+      },
+      "R11": {
+        "componentPositionsMm": [
+          [
+            27.99999988,
+            20.20000024
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "3fe200cda6802e45",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              30.40000016,
+              19.5999989
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              29.41894,
+              19.12362,
+              31.3798,
+              20.20818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.58814
+          }
+        ]
+      },
+      "R12": {
+        "componentPositionsMm": [
+          [
+            27.99999988,
+            21.69999978
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "753d420b7c8eddd5",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              30.20000056,
+              21.000001179999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              29.02082,
+              20.52362,
+              31.37792,
+              21.60818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.20439
+          }
+        ]
+      },
+      "R13": {
+        "componentPositionsMm": [
+          [
+            27.99999988,
+            25.0000008
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "858481c78e5e0e5d",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              31.2000011,
+              25.200000399999997
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              30.02082,
+              24.72362,
+              32.37792,
+              25.80818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 1.19002
+          }
+        ]
+      },
+      "R14": {
+        "componentPositionsMm": [
+          [
+            27.99999988,
+            26.50000034
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "226c1e425e331168",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              27.99999988,
+              27.600000679999997
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              26.79923,
+              27.12362,
+              29.19951,
+              28.20818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.25282
+          }
+        ]
+      },
+      "R15": {
+        "componentPositionsMm": [
+          [
+            28.80000082,
+            16.00000102
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "ebbd0c8d5fc6479a",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              29.39999962,
+              14.800000879999999
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              28.22082,
+              14.32362,
+              30.57792,
+              15.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.27182
+          }
+        ]
+      },
+      "R16": {
+        "componentPositionsMm": [
+          [
+            40.00000128,
+            11.499999859999999
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "c1a34fd63b970333",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              41.199998879999995,
+              12.600000199999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              40.04241,
+              12.12362,
+              42.35633,
+              13.20818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.27813
+          }
+        ]
+      },
+      "R17": {
+        "componentPositionsMm": [
+          [
+            31.09999876,
+            17.60000036
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "f4fe3615e6b5cbd5",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              30.999998960000003,
+              16.40000022
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              29.82082,
+              15.92362,
+              32.17792,
+              17.00818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.20597
+          }
+        ]
+      },
+      "R18": {
+        "componentPositionsMm": [
+          [
+            21.20000078,
+            17.20000116
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "45d6af25a1d9f704",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              18.600000899999998,
+              13.99999994
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              17.99182,
+              12.82082,
+              19.07638,
+              15.17792
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.69362
+          }
+        ]
+      },
+      "R19": {
+        "componentPositionsMm": [
+          [
+            34.10000038,
+            10.79999872
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "512c88766dd8d265",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              34.399999779999995,
+              9.60000112
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              33.24241,
+              9.12362,
+              35.55633,
+              10.20818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.27182
+          }
+        ]
+      },
+      "R2": {
+        "componentPositionsMm": [
+          [
+            15.20000008,
+            9.24999928
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "97fcf72558d65460",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              15.599999279999999,
+              10.39999952
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              14.71673,
+              9.92362,
+              16.48201,
+              11.00818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.35362
+          }
+        ]
+      },
+      "R20": {
+        "componentPositionsMm": [
+          [
+            26.39000056,
+            23.09999952
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "447c740da1239867",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              30.40000016,
+              22.40000092
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              29.0227,
+              21.92362,
+              31.77604,
+              23.00818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.25783
+          }
+        ]
+      },
+      "R21": {
+        "componentPositionsMm": [
+          [
+            20.79999904,
+            19.850000939999997
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "393e18a8e35e865d",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              23.60000106,
+              21.599999979999996
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              22.42082,
+              21.12362,
+              24.77792,
+              22.20818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.26002
+          }
+        ]
+      },
+      "R3": {
+        "componentPositionsMm": [
+          [
+            12.54000032,
+            14.399999139999998
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "01de68fb3184cb72",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              12.7999998,
+              16.00000102
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              11.91673,
+              15.52362,
+              13.68201,
+              16.60818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.26602
+          }
+        ]
+      },
+      "R4": {
+        "componentPositionsMm": [
+          [
+            13.460001019999998,
+            14.399999139999998
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "ffbdad00fce2d1c1",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              11.00000086,
+              12.400000599999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              10.09514,
+              11.92362,
+              11.9036,
+              13.00818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.9012
+          }
+        ]
+      },
+      "R5": {
+        "componentPositionsMm": [
+          [
+            13.950000039999999,
+            27.80000028
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "d8adf2f18d068bb3",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              12.400000599999998,
+              28.80000082
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              11.51673,
+              28.32362,
+              13.28201,
+              29.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.22362
+          }
+        ]
+      },
+      "R6": {
+        "componentPositionsMm": [
+          [
+            18.29999896,
+            5.349999459999999
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "b2fc55b6f8e471c3",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              19.800001039999998,
+              4.199999219999999
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              18.93832,
+              3.72362,
+              20.66042,
+              4.80818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.31832
+          }
+        ]
+      },
+      "R7": {
+        "componentPositionsMm": [
+          [
+            19.0000001,
+            9.39999898
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "d9c1319ac7ffac89",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              17.60000036,
+              10.80000126
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              16.71673,
+              10.32362,
+              18.48201,
+              11.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.70882
+          }
+        ]
+      },
+      "R8": {
+        "componentPositionsMm": [
+          [
+            8.09999904,
+            22.899999919999996
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "9440ec1a809b666b",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              9.39999898,
+              24.39999946
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              8.79182,
+              23.51673,
+              9.87638,
+              25.28201
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.29759
+          }
+        ]
+      },
+      "R9": {
+        "componentPositionsMm": [
+          [
+            6.000000699999999,
+            25.98999882
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "3ac78e50edbea55f",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              3.9999996199999996,
+              25.9999988
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              3.13832,
+              25.52362,
+              4.86042,
+              26.60818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.35958
+          }
+        ]
+      },
+      "SW1": {
+        "componentPositionsMm": [
+          [
+            26.50000034,
+            3.9999996199999996
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "5716e88170a06754",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              30.59999976,
+              3.9999996199999996
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              29.28874,
+              3.52362,
+              31.91,
+              4.60818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.69182
+          }
+        ]
+      },
+      "SW2": {
+        "componentPositionsMm": [
+          [
+            8.60000058,
+            29.39999962
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "ad91e1aec1a26d5f",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              2.79999948,
+              30.79999936
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              1.29062,
+              30.32362,
+              4.30812,
+              31.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.33506
+          }
+        ]
+      },
+      "U1": {
+        "componentPositionsMm": [
+          [
+            14.19999954,
+            20.79999904
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "6a1dcb2994b6b033",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              17.799999960000005,
+              25.200000399999997
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              17.11485,
+              24.72362,
+              18.48389,
+              25.80818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.36908
+          }
+        ]
+      },
+      "U2": {
+        "componentPositionsMm": [
+          [
+            21.99999918,
+            11.00000086
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "d0dc499b51dfa6a6",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              21.20000078,
+              5.59999896
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              20.31673,
+              5.12362,
+              22.08201,
+              6.20818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.39663
+          }
+        ]
+      },
+      "U3": {
+        "componentPositionsMm": [
+          [
+            5.7000013,
+            9.70000092
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "1874d59a8571474b",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              3.20000122,
+              9.800000719999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              2.31673,
+              9.32362,
+              4.08201,
+              10.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.41117
+          }
+        ]
+      },
+      "U4": {
+        "componentPositionsMm": [
+          [
+            23.70000086,
+            19.800001039999998
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "a72cccdff348066b",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              25.9999988,
+              21.40000038
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              25.09514,
+              20.92362,
+              26.9036,
+              22.00818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.32879
+          }
+        ]
+      },
+      "U5": {
+        "componentPositionsMm": [
+          [
+            24.149999960000002,
+            27.35000118
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "aebac8c7cf39116f",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              24.599999060000002,
+              29.000000419999996
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              23.71673,
+              28.52362,
+              25.48201,
+              29.60818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.31179
+          }
+        ]
+      },
+      "U6": {
+        "componentPositionsMm": [
+          [
+            32.60000084,
+            12.9999994
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "c253ebf2dc3eeb8d",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              32.1999991,
+              10.80000126
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              31.33832,
+              10.32362,
+              33.06042,
+              11.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.25958
+          }
+        ]
+      },
+      "U7": {
+        "componentPositionsMm": [
+          [
+            25.0000008,
+            16.999999019999997
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "a2a35ae36afd73d1",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              25.5999996,
+              14.399999139999998
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              24.99182,
+              13.51673,
+              26.07638,
+              15.28201
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.25372
+          }
+        ]
+      },
+      "U8": {
+        "componentPositionsMm": [
+          [
+            23.70000086,
+            23.70000086
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "082213842e99adfb",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              25.200000399999997,
+              25.4
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              24.31673,
+              24.92362,
+              26.08201,
+              26.00818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.36013
+          }
+        ]
+      },
+      "Y1": {
+        "componentPositionsMm": [
+          [
+            16.03000096,
+            28.1399996
+          ]
+        ],
+        "labels": [
+          {
+            "labelId": "c41803fc9d56b528",
+            "source": "text",
+            "side": "top",
+            "positionMm": [
+              16.40000022,
+              30.79999936
+            ],
+            "status": "measured",
+            "printedHeightMm": 1.08456,
+            "inkBoundsMm": [
+              15.6704,
+              30.32362,
+              17.12834,
+              31.40818
+            ],
+            "strokeMethod": "gerber-stroke-aperture",
+            "strokeWidthMm": 0.16,
+            "exposedCopperClearanceMm": 0.38362
+          }
+        ]
+      }
+    },
+    "issues": []
+  }
+}
