@@ -12,7 +12,7 @@
   ],
   "minimumSilkscreenToExposedCopperMm": 0.1767,
   "minimumLabelToBoardEdgeMm": 0.3918,
-  "fabricationArchiveSha256": "394617cddcb8e359d2cff5fa38afada7c3dc49a4fd6f64d6749feb5c8f49d708",
+  "fabricationArchiveSha256": "c050f7d9854c648b6d77268b973de6893c5b89024c33e327050148a2a609725c",
   "designators": {
     "C1": {
       "text": "C1",

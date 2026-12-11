@@ -1,0 +1,1358 @@
+{
+  "status": "passed",
+  "edaVersion": "4.1.128",
+  "baselineCommit": "f1a134deb0d4c78aebb72081d6bb350eb328c9bd",
+  "observedAtAsiaShanghai": "2026-12-11",
+  "method": "LCEDA Pro native schematic/PCB netlists, system library exact C-code queries, native assembly and production exports",
+  "cause": {
+    "displayAndIdentity": "Local PCB was standardized to catalog devices while schematic retained project device references and its engineering Value. Some catalog entries use Name formulas and omit Value. Localized manufacturer aliases caused additional strict export differences.",
+    "electrical": "The two formerly published series-resistor codes describe 270 Ω and 220 Ω. Verified replacement catalog codes match the intended 27 Ω and 22 Ω within 1%.",
+    "preservation": "Aligned project device instances on both documents while retaining original symbol/pad mappings and manufacturing artwork. Retained matching catalog attributes and model references on the project device entries."
+  },
+  "referenceDifferences": [
+    {
+      "reference": "C1",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C10",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C11",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C12",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C13",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C14",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C15",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C16",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C17",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "15pF C0G",
+          "nativePcbBefore": "15pF",
+          "nativePcbAfter": "15pF C0G"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C18",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "15pF C0G",
+          "nativePcbBefore": "15pF",
+          "nativePcbAfter": "15pF C0G"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C22",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C30",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C31",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C32",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C33",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C34",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C35",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C36",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C37",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C38",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C39",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C42",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C48",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "C49",
+      "fields": {
+        "Manufacturer": {
+          "designSelectionBefore": "Samsung Electro-Mechanics",
+          "nativePcbBefore": "SAMSUNG(三星)",
+          "nativePcbAfter": "SAMSUNG(三星)"
+        }
+      }
+    },
+    {
+      "reference": "D1",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "TPD2E2U06QDCKRQ1",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "TPD2E2U06QDCKRQ1"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Texas Instruments",
+          "nativePcbBefore": "TI(德州仪器)",
+          "nativePcbAfter": "TI(德州仪器)"
+        }
+      }
+    },
+    {
+      "reference": "D2",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "TPD2E2U06QDCKRQ1",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "TPD2E2U06QDCKRQ1"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Texas Instruments",
+          "nativePcbBefore": "TI(德州仪器)",
+          "nativePcbAfter": "TI(德州仪器)"
+        }
+      }
+    },
+    {
+      "reference": "D3",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "TPD2E2U06QDCKRQ1",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "TPD2E2U06QDCKRQ1"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Texas Instruments",
+          "nativePcbBefore": "TI(德州仪器)",
+          "nativePcbAfter": "TI(德州仪器)"
+        }
+      }
+    },
+    {
+      "reference": "D4",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "TPD2E2U06QDCKRQ1",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "TPD2E2U06QDCKRQ1"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Texas Instruments",
+          "nativePcbBefore": "TI(德州仪器)",
+          "nativePcbAfter": "TI(德州仪器)"
+        }
+      }
+    },
+    {
+      "reference": "D5",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "Red LED",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "Red LED"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Hubei KENTO Elec",
+          "nativePcbBefore": "KENTO",
+          "nativePcbAfter": "KENTO"
+        }
+      }
+    },
+    {
+      "reference": "J1",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "TYPE-C-31-M-12",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "TYPE-C-31-M-12"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Korean Hroparts Elec",
+          "nativePcbBefore": "韩国韩荣",
+          "nativePcbAfter": "韩国韩荣"
+        }
+      }
+    },
+    {
+      "reference": "Q1",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "AO3400A",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "AO3400A"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Alpha & Omega Semicon",
+          "nativePcbBefore": "AOS",
+          "nativePcbAfter": "AOS"
+        }
+      }
+    },
+    {
+      "reference": "R1",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "5.1k 1%",
+          "nativePcbBefore": "5.1kΩ",
+          "nativePcbAfter": "5.1k 1%"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R2",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "5.1k 1%",
+          "nativePcbBefore": "5.1kΩ",
+          "nativePcbAfter": "5.1k 1%"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R3",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "27R 1%",
+          "nativePcbBefore": "270Ω",
+          "nativePcbAfter": "27R 1%"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        },
+        "Manufacturer Part": {
+          "designSelectionBefore": "0402WGF2700TCE",
+          "nativePcbBefore": "0402WGF2700TCE",
+          "nativePcbAfter": "0402WGF270JTCE"
+        },
+        "Supplier Part": {
+          "designSelectionBefore": "C25099",
+          "nativePcbBefore": "C25099",
+          "nativePcbAfter": "C25100"
+        }
+      }
+    },
+    {
+      "reference": "R4",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "27R 1%",
+          "nativePcbBefore": "270Ω",
+          "nativePcbAfter": "27R 1%"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        },
+        "Manufacturer Part": {
+          "designSelectionBefore": "0402WGF2700TCE",
+          "nativePcbBefore": "0402WGF2700TCE",
+          "nativePcbAfter": "0402WGF270JTCE"
+        },
+        "Supplier Part": {
+          "designSelectionBefore": "C25099",
+          "nativePcbBefore": "C25099",
+          "nativePcbAfter": "C25100"
+        }
+      }
+    },
+    {
+      "reference": "R5",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "1k",
+          "nativePcbBefore": "1kΩ",
+          "nativePcbAfter": "1k"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R6",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "1k",
+          "nativePcbBefore": "1kΩ",
+          "nativePcbAfter": "1k"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R7",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "10k",
+          "nativePcbBefore": "10kΩ",
+          "nativePcbAfter": "10k"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R8",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "10k",
+          "nativePcbBefore": "10kΩ",
+          "nativePcbAfter": "10k"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R9",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "1k",
+          "nativePcbBefore": "1kΩ",
+          "nativePcbAfter": "1k"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R10",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "1R",
+          "nativePcbBefore": "1Ω",
+          "nativePcbAfter": "1R"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R11",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "22R 1%",
+          "nativePcbBefore": "220Ω",
+          "nativePcbAfter": "22R 1%"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        },
+        "Manufacturer Part": {
+          "designSelectionBefore": "0402WGF2200TCE",
+          "nativePcbBefore": "0402WGF2200TCE",
+          "nativePcbAfter": "0402WGF220JTCE"
+        },
+        "Supplier Part": {
+          "designSelectionBefore": "C25091",
+          "nativePcbBefore": "C25091",
+          "nativePcbAfter": "C25092"
+        }
+      }
+    },
+    {
+      "reference": "R12",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "22R 1%",
+          "nativePcbBefore": "220Ω",
+          "nativePcbAfter": "22R 1%"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        },
+        "Manufacturer Part": {
+          "designSelectionBefore": "0402WGF2200TCE",
+          "nativePcbBefore": "0402WGF2200TCE",
+          "nativePcbAfter": "0402WGF220JTCE"
+        },
+        "Supplier Part": {
+          "designSelectionBefore": "C25091",
+          "nativePcbBefore": "C25091",
+          "nativePcbAfter": "C25092"
+        }
+      }
+    },
+    {
+      "reference": "R13",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "22R 1%",
+          "nativePcbBefore": "220Ω",
+          "nativePcbAfter": "22R 1%"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        },
+        "Manufacturer Part": {
+          "designSelectionBefore": "0402WGF2200TCE",
+          "nativePcbBefore": "0402WGF2200TCE",
+          "nativePcbAfter": "0402WGF220JTCE"
+        },
+        "Supplier Part": {
+          "designSelectionBefore": "C25091",
+          "nativePcbBefore": "C25091",
+          "nativePcbAfter": "C25092"
+        }
+      }
+    },
+    {
+      "reference": "R14",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "22R 1%",
+          "nativePcbBefore": "220Ω",
+          "nativePcbAfter": "22R 1%"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        },
+        "Manufacturer Part": {
+          "designSelectionBefore": "0402WGF2200TCE",
+          "nativePcbBefore": "0402WGF2200TCE",
+          "nativePcbAfter": "0402WGF220JTCE"
+        },
+        "Supplier Part": {
+          "designSelectionBefore": "C25091",
+          "nativePcbBefore": "C25091",
+          "nativePcbAfter": "C25092"
+        }
+      }
+    },
+    {
+      "reference": "R15",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "22R 1%",
+          "nativePcbBefore": "220Ω",
+          "nativePcbAfter": "22R 1%"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        },
+        "Manufacturer Part": {
+          "designSelectionBefore": "0402WGF2200TCE",
+          "nativePcbBefore": "0402WGF2200TCE",
+          "nativePcbAfter": "0402WGF220JTCE"
+        },
+        "Supplier Part": {
+          "designSelectionBefore": "C25091",
+          "nativePcbBefore": "C25091",
+          "nativePcbAfter": "C25092"
+        }
+      }
+    },
+    {
+      "reference": "R16",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "47k",
+          "nativePcbBefore": "47kΩ",
+          "nativePcbAfter": "47k"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R17",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "47k",
+          "nativePcbBefore": "47kΩ",
+          "nativePcbAfter": "47k"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R18",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "47k",
+          "nativePcbBefore": "47kΩ",
+          "nativePcbAfter": "47k"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R19",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "100k",
+          "nativePcbBefore": "100kΩ",
+          "nativePcbAfter": "100k"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R20",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "100k",
+          "nativePcbBefore": "100kΩ",
+          "nativePcbAfter": "100k"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "R21",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "100k",
+          "nativePcbBefore": "100kΩ",
+          "nativePcbAfter": "100k"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "UNI-ROYAL(Uniroyal Elec)",
+          "nativePcbBefore": "UNI-ROYAL(厚声)",
+          "nativePcbAfter": "UNI-ROYAL(厚声)"
+        }
+      }
+    },
+    {
+      "reference": "SW1",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "BOOTSEL",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "BOOTSEL"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "ALPSALPINE",
+          "nativePcbBefore": "ALPSALPINE(阿尔卑斯阿尔派)",
+          "nativePcbAfter": "ALPSALPINE(阿尔卑斯阿尔派)"
+        }
+      }
+    },
+    {
+      "reference": "SW2",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "RESET",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "RESET"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "ALPSALPINE",
+          "nativePcbBefore": "ALPSALPINE(阿尔卑斯阿尔派)",
+          "nativePcbAfter": "ALPSALPINE(阿尔卑斯阿尔派)"
+        }
+      }
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "RP2040",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "RP2040"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Raspberry Pi",
+          "nativePcbBefore": "Raspberry Pi(树莓派)",
+          "nativePcbAfter": "Raspberry Pi(树莓派)"
+        }
+      }
+    },
+    {
+      "reference": "U2",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "W25Q32JVSSIQ",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "W25Q32JVSSIQ"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Winbond Elec",
+          "nativePcbBefore": "Winbond(华邦)",
+          "nativePcbAfter": "Winbond(华邦)"
+        }
+      }
+    },
+    {
+      "reference": "U3",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "AP2112K-3.3TRG1",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "AP2112K-3.3TRG1"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Diodes Incorporated",
+          "nativePcbBefore": "DIODES(美台)",
+          "nativePcbAfter": "DIODES(美台)"
+        }
+      }
+    },
+    {
+      "reference": "U4",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "TXU0101DCKR",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "TXU0101DCKR"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Texas Instruments",
+          "nativePcbBefore": "TI(德州仪器)",
+          "nativePcbAfter": "TI(德州仪器)"
+        }
+      }
+    },
+    {
+      "reference": "U5",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "TXU0202DCUR",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "TXU0202DCUR"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Texas Instruments",
+          "nativePcbBefore": "TI(德州仪器)",
+          "nativePcbAfter": "TI(德州仪器)"
+        }
+      }
+    },
+    {
+      "reference": "U6",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "SN74LVC1G14DBVR",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "SN74LVC1G14DBVR"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Texas Instruments",
+          "nativePcbBefore": "TI(德州仪器)",
+          "nativePcbAfter": "TI(德州仪器)"
+        }
+      }
+    },
+    {
+      "reference": "U7",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "SN74LVC1G07DBVR",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "SN74LVC1G07DBVR"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Texas Instruments",
+          "nativePcbBefore": "TI(德州仪器)",
+          "nativePcbAfter": "TI(德州仪器)"
+        }
+      }
+    },
+    {
+      "reference": "U8",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "SN74LXC1T45DCKR",
+          "nativePcbBefore": null,
+          "nativePcbAfter": "SN74LXC1T45DCKR"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Texas Instruments",
+          "nativePcbBefore": "TI(德州仪器)",
+          "nativePcbAfter": "TI(德州仪器)"
+        }
+      }
+    },
+    {
+      "reference": "Y1",
+      "fields": {
+        "Value": {
+          "designSelectionBefore": "12MHz 10pF",
+          "nativePcbBefore": "12MHz",
+          "nativePcbAfter": "12MHz 10pF"
+        },
+        "Manufacturer": {
+          "designSelectionBefore": "Abracon LLC",
+          "nativePcbBefore": "ABRACON",
+          "nativePcbAfter": "ABRACON"
+        }
+      }
+    }
+  ],
+  "catalogSnapshots": {
+    "C115351": {
+      "mpn": "SKQGABE010",
+      "description": "电路结构:单刀单掷;按钮形状:圆形按钮;安装方式:立贴;开关长度:5.2mm;开关宽度:5.2mm;开关高度:1.5mm;触点电流:50mA;额定电压:12V;带灯:-;工作寿命:-;",
+      "footprint": "SMD-4P,5.2x5.2mm",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "355c7d57833949649856eeb20ce0c529"
+    },
+    "C11702": {
+      "mpn": "0402WGF1001TCE",
+      "description": "电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+      "footprint": "0402",
+      "tolerance": "±1%",
+      "catalogValue": "1kΩ",
+      "smtLibraryClass": "Basic Part",
+      "deviceUuid": "65abbad5fa864933b552e0f016ece0db"
+    },
+    "C1525": {
+      "mpn": "CL05B104KO5NNNC",
+      "description": "容值:100nF;精度:±10%;额定电压:16V;温度系数:X7R;",
+      "footprint": "0402",
+      "tolerance": "±10%",
+      "catalogValue": "100nF",
+      "smtLibraryClass": "Basic Part",
+      "deviceUuid": "87bb635d0b2f489a9f60e7cd225beb3c"
+    },
+    "C165948": {
+      "mpn": "TYPE-C-31-M-12",
+      "description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;",
+      "footprint": "SMD",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "74d31c19993b4b9581f3175a7da4b280"
+    },
+    "C179173": {
+      "mpn": "W25Q32JVSSIQ",
+      "description": "接口类型:SPI;存储容量:32Mbit;时钟频率(fc):133MHz;",
+      "footprint": "SOIC-8-208mil",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "6366d68ae9864c9e8c5a0ca98549dfd3"
+    },
+    "C2040": {
+      "mpn": "RP2040",
+      "description": "CPU内核:ARM Cortex-M0+;CPU最大主频:133MHz;CPU位数:32 Bit;",
+      "footprint": "LQFN-56(7x7)",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "84e15e94bb2c4b85b698932bc4bc03ee"
+    },
+    "C20625731": {
+      "mpn": "ABM8-272-T3",
+      "description": "晶振类型:贴片晶振;频率:12MHz;常温频差:±30ppm;负载电容:10pF;频率稳定度:±30ppm;",
+      "footprint": "SMD3225-4P",
+      "tolerance": null,
+      "catalogValue": "12MHz",
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "eb5d3247e38b4710b1850437c694ff61"
+    },
+    "C20917": {
+      "mpn": "AO3400A",
+      "description": "数量:1个N沟道;漏源电压(Vdss):30V;连续漏极电流(Id):5.7A;导通电阻(RDS(on)):48mΩ@2.5V;耗散功率(Pd):1.4W;阈值电压(Vgs(th)):1.45V;",
+      "footprint": "SOT-23",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Basic Part",
+      "deviceUuid": "2b6cc05daeb34c16b9e00706a375fc9f"
+    },
+    "C2286": {
+      "mpn": "KT-0603R",
+      "description": "灯头类型:1.6mmx0.8mm方形灯头;发光颜色:红色;正向压降(Vf):1.8V~2.4V;功率:40mW;正向电流:20mA;波长:615nm~630nm;二极管配置:独立二极管;透镜颜色:无色透明透镜;色温:-;发光强度:300mcd;发光角度:120°;载带方式:-;工作温度:-40℃~+85℃;",
+      "footprint": "0603",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Basic Part",
+      "deviceUuid": "044668f4d8a64015bfbf32f95a0f5c4c"
+    },
+    "C23733": {
+      "mpn": "CL05A475MP5NRNC",
+      "description": "容值:4.7uF;精度:±20%;额定电压:10V;温度系数:X5R;",
+      "footprint": "0402",
+      "tolerance": "±20%",
+      "catalogValue": "4.7uF",
+      "smtLibraryClass": "Basic Part",
+      "deviceUuid": "653936b2266047f3aaef045cb8add38a"
+    },
+    "C25086": {
+      "mpn": "0402WGF100KTCE",
+      "description": "电阻类型:厚膜电阻;阻值:1Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±200ppm/℃;",
+      "footprint": "0402",
+      "tolerance": "±1%",
+      "catalogValue": "1Ω",
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "c8b9228f213c4dba8340c5754ebd81fd"
+    },
+    "C25091": {
+      "mpn": "0402WGF2200TCE",
+      "description": "电阻类型:厚膜电阻;阻值:220Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+      "footprint": "0402",
+      "tolerance": "±1%",
+      "catalogValue": "220Ω",
+      "smtLibraryClass": "Basic Part",
+      "deviceUuid": "44da39fe681c44fea6ca0a9f5c26ee72"
+    },
+    "C25099": {
+      "mpn": "0402WGF2700TCE",
+      "description": "电阻类型:厚膜电阻;阻值:270Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+      "footprint": "0402",
+      "tolerance": "±1%",
+      "catalogValue": "270Ω",
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "b310be279c0d4e2c9813665597813db1"
+    },
+    "C25741": {
+      "mpn": "0402WGF1003TCE",
+      "description": "电阻类型:厚膜电阻;阻值:100kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+      "footprint": "0402",
+      "tolerance": "±1%",
+      "catalogValue": "100kΩ",
+      "smtLibraryClass": "Basic Part",
+      "deviceUuid": "acc294b6661948399f609b41c77ed19f"
+    },
+    "C25744": {
+      "mpn": "0402WGF1002TCE",
+      "description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+      "footprint": "0402",
+      "tolerance": "±1%",
+      "catalogValue": "10kΩ",
+      "smtLibraryClass": "Basic Part",
+      "deviceUuid": "c3b9baa5ef2e4070a4c0f9e9cd04fe6e"
+    },
+    "C25792": {
+      "mpn": "0402WGF4702TCE",
+      "description": "电阻类型:厚膜电阻;阻值:47kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+      "footprint": "0402",
+      "tolerance": "±1%",
+      "catalogValue": "47kΩ",
+      "smtLibraryClass": "Basic Part",
+      "deviceUuid": "830e1d090cd9445d8b7067250d0a9aee"
+    },
+    "C25905": {
+      "mpn": "0402WGF5101TCE",
+      "description": "电阻类型:厚膜电阻;阻值:5.1kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+      "footprint": "0402",
+      "tolerance": "±1%",
+      "catalogValue": "5.1kΩ",
+      "smtLibraryClass": "Basic Part",
+      "deviceUuid": "ef1f93374e0c4079b48a2d1a3cec8f6b"
+    },
+    "C492402": {
+      "mpn": "PZ254V-11-03P",
+      "description": "插针结构:1x3P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:3P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:-;工作温度:-40℃~+105℃;颜色:黑色;",
+      "footprint": "插件,P=2.54mm",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "4b45ded2f14e4ffeb959d88a20f315ed"
+    },
+    "C492406": {
+      "mpn": "PZ254V-11-07P",
+      "description": "插针结构:1x7P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:7P;额定电流:3A;额定电压:250V;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:-;工作温度:-40℃~+105℃;颜色:黑色;",
+      "footprint": "插件,P=2.54mm",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "8d570f9cbbca4f9bb851774faa5678d3"
+    },
+    "C51118": {
+      "mpn": "AP2112K-3.3TRG1",
+      "description": "输出极性:正极;工作电压:6V;输出电压:3.3V;输出电流:600mA;电源纹波抑制比(PSRR):65dB@(1kHz);输出类型:固定;",
+      "footprint": "SOT-25-5",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "96423716b14e4b449901f431653f1108"
+    },
+    "C5186957": {
+      "mpn": "TXU0202DCUR",
+      "description": "数据速率:200Mbps;工作电压(VCCA):1.08V~5.5V;工作电压(VCCB):1.08V~5.5V;元件数:1;每个电路通道数:2;",
+      "footprint": "VSSOP-8",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "493798d782f842239c2500d2396f07aa"
+    },
+    "C5217868": {
+      "mpn": "TXU0101DCKR",
+      "description": "数据速率:200Mbps;工作电压(VCCA):1.08V~5.5V;工作电压(VCCB):1.08V~5.5V;元件数:1;每个电路通道数:1;",
+      "footprint": "SC-70-6",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "ae48ee8740de437a99b843fc192b1258"
+    },
+    "C5217888": {
+      "mpn": "SN74LXC1T45DCKR",
+      "description": "数据速率:420Mbps;工作电压(VCCA):1.1V~5.5V;工作电压(VCCB):1.1V~5.5V;元件数:1;每个电路通道数:1;",
+      "footprint": "SC-70-6",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "fb30d649df2e484a9e391e90a9235241"
+    },
+    "C52923": {
+      "mpn": "CL05A105KA5NQNC",
+      "description": "容值:1uF;精度:±10%;额定电压:25V;温度系数:X5R;",
+      "footprint": "0402",
+      "tolerance": "±10%",
+      "catalogValue": "1uF",
+      "smtLibraryClass": "Basic Part",
+      "deviceUuid": "992c7b7e1330424dbc2a0bbf52aedab3"
+    },
+    "C7279805": {
+      "mpn": "FTSH-105-01-L-D-007",
+      "description": "间距:1.27mm;行距:1.27mm;安装方式:直插;排数:双排;总PIN位数:10P;额定电流:3.4A;触头材质:磷青铜;触头镀层:锡;工作温度:-55℃~+125℃;颜色:黑色;",
+      "footprint": "插件,P=1.27mm",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "0465e3bc218a43899f9bd4faa5182feb"
+    },
+    "C7829": {
+      "mpn": "SN74LVC1G07DBVR",
+      "description": "输入类型:-;工作电压:1.65V~5.5V;元件数:1;每个元件位数:1;灌电流(IOL):32mA;拉电流(IOH):-;",
+      "footprint": "SOT-23-5",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "b9133377cf4d4260b6300ca289e85bb9"
+    },
+    "C7835": {
+      "mpn": "SN74LVC1G14DBVR",
+      "description": "输入类型:施密特触发器;工作电压:1.65V~5.5V;静态电流(Iq):10uA;通道数:1;传播延迟(tpd):6.5ns@2.5V,50pF;",
+      "footprint": "SOT-23-5",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "15084ec5c9c44128ab09f77ef64f472c"
+    },
+    "C86285": {
+      "mpn": "CL05C150JB5NNNC",
+      "description": "容值:15pF;精度:±5%;额定电压:50V;温度系数:C0G;",
+      "footprint": "0402",
+      "tolerance": "±5%",
+      "catalogValue": "15pF",
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "288e62bbbef24c9f82c4b3fcc6d46076"
+    },
+    "C915089": {
+      "mpn": "TPD2E2U06QDCKRQ1",
+      "description": "反向工作电压(Vrwm):5.5V;钳位电压:12.4V;峰值脉冲电流(Ipp):5.5A@8/20us;峰值脉冲功率(Ppp):75W@8/20us;击穿电压(VBR):8.5V;",
+      "footprint": "SC-70-3",
+      "tolerance": null,
+      "catalogValue": null,
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "22522cff3e6d48a6b111177b0c46a67d"
+    },
+    "C25100": {
+      "mpn": "0402WGF270JTCE",
+      "description": "电阻类型:厚膜电阻;阻值:27Ω;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+      "footprint": "0402",
+      "tolerance": "±1%",
+      "catalogValue": "27Ω",
+      "smtLibraryClass": "Extended Part",
+      "deviceUuid": "b2ae827e015943348473fb7a6302fed8"
+    },
+    "C25092": {
+      "mpn": "0402WGF220JTCE",
+      "description": "电阻类型:厚膜电阻;阻值:22Ω;精度:±1%;功率:62.5mW;最大工作电压:50V;温度系数:±100ppm/℃;",
+      "footprint": "0402",
+      "tolerance": "±1%",
+      "catalogValue": "22Ω",
+      "smtLibraryClass": "Basic Part",
+      "deviceUuid": "bd4e67c6befe45b9923cfcb7b71f94b2"
+    }
+  },
+  "correctedResistanceGroups": [
+    {
+      "references": [
+        "R3",
+        "R4"
+      ],
+      "oldCode": "C25099",
+      "newCode": "C25100",
+      "designOhms": 27,
+      "oldCatalogOhms": 270
+    },
+    {
+      "references": [
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15"
+      ],
+      "oldCode": "C25091",
+      "newCode": "C25092",
+      "designOhms": 22,
+      "oldCatalogOhms": 220
+    }
+  ],
+  "separateAssembly": {
+    "J1": {
+      "mount": "mixedMount",
+      "code": "C165948",
+      "mpn": "TYPE-C-31-M-12"
+    },
+    "J2": {
+      "mount": "throughHole",
+      "code": "C7279805",
+      "mpn": "FTSH-105-01-L-D-007"
+    },
+    "J3": {
+      "mount": "throughHole",
+      "code": "C492406",
+      "mpn": "PZ254V-11-07P"
+    },
+    "J4": {
+      "mount": "throughHole",
+      "code": "C492402",
+      "mpn": "PZ254V-11-03P"
+    }
+  },
+  "checks": {
+    "coldPcbDrcBefore": 1,
+    "coldPcbDrcAfter": 0,
+    "pcbPinComparison": {
+      "status": "passed",
+      "schematicRefs": 66,
+      "pcbRefs": 66,
+      "schematicPins": 251,
+      "pcbPins": 251,
+      "unnumberedNetlessEntries": {
+        "schematic": [],
+        "pcb": [
+          "J1"
+        ]
+      },
+      "errors": [],
+      "differences": []
+    },
+    "assemblyPlacements": 66,
+    "smtPlacements": 62,
+    "smtBomLines": 25,
+    "productionDfm": "passed",
+    "physicalCamMatchesWorkingDesignAndPublishedRelease": true,
+    "ipcMatchesWorkingDesignAndPublishedRelease": true,
+    "silkscreenMatchesBothSides": true,
+    "smtPlacementCoordinatesMatchPublished": true
+  },
+  "stockScope": "The native library identifies the catalog SKU and library class. JLC China SMT order eligibility and live stock were not verified.",
+  "schematicProcurementWarnings": [
+    {
+      "rule": "ATTRMATCHCODE",
+      "references": [
+        "U1",
+        "U2",
+        "U3",
+        "U4",
+        "U5",
+        "U6",
+        "U7",
+        "Q1",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "Y1",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "SW1",
+        "SW2",
+        "C1",
+        "C10",
+        "C22",
+        "C33",
+        "C42",
+        "C48",
+        "C49",
+        "C11",
+        "C12",
+        "C13"
+      ]
+    },
+    {
+      "rule": "ATTRMATCHCODE",
+      "references": [
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C30",
+        "C31",
+        "C32",
+        "C34",
+        "C35",
+        "C36",
+        "C38",
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R17",
+        "R18"
+      ]
+    },
+    {
+      "rule": "ATTRMATCHCODE",
+      "references": [
+        "R19",
+        "U8",
+        "C37",
+        "C39",
+        "R20",
+        "R21"
+      ]
+    }
+  ]
+}

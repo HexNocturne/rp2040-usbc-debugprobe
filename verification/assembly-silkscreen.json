@@ -1,8 +1,8 @@
 {
   "status": "passed",
   "documentUuid": "937692c7cd3d7cfb",
-  "gerberSha256": "394617cddcb8e359d2cff5fa38afada7c3dc49a4fd6f64d6749feb5c8f49d708",
-  "nativeCplSha256": "ce79360aa3a4ad47eb34f6410a546a9805aec8159b64bd06bc2d588ff840a266",
+  "gerberSha256": "c050f7d9854c648b6d77268b973de6893c5b89024c33e327050148a2a609725c",
+  "nativeCplSha256": "00c5ca92d276180e118ee4fab1b4229adc4a7f1b25991336206c031707e7114b",
   "placements": {
     "C1": {
       "side": "top",
@@ -1826,7 +1826,7 @@
   "productionSilkscreen": {
     "status": "passed",
     "documentUuid": "937692c7cd3d7cfb",
-    "gerberSha256": "394617cddcb8e359d2cff5fa38afada7c3dc49a4fd6f64d6749feb5c8f49d708",
+    "gerberSha256": "c050f7d9854c648b6d77268b973de6893c5b89024c33e327050148a2a609725c",
     "limits": {
       "heightMm": 1.0,
       "strokeMm": 0.15,

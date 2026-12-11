@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "parts": {
+    "J2": {
+      "Manufacturer Part": "FTSH-105-01-L-D-007",
+      "Manufacturer": "SAMTEC",
+      "Supplier Part": "C7279805",
+      "Supplier": "LCSC"
+    },
+    "J3": {
+      "Manufacturer Part": "PZ254V-11-07P",
+      "Manufacturer": "XFCN(兴飞)",
+      "Supplier Part": "C492406",
+      "Supplier": "LCSC"
+    },
+    "J4": {
+      "Manufacturer Part": "PZ254V-11-03P",
+      "Manufacturer": "XFCN(兴飞)",
+      "Supplier Part": "C492402",
+      "Supplier": "LCSC"
+    }
+  },
+  "nativeDrcDelta": {
+    "before": 1,
+    "after": 1,
+    "resolved": 0,
+    "new": 0
+  },
+  "pcbPins": {
+    "status": "passed",
+    "schematicRefs": 66,
+    "pcbRefs": 66,
+    "schematicPins": 251,
+    "pcbPins": 251,
+    "unnumberedNetlessEntries": {
+      "schematic": [],
+      "pcb": [
+        "J1"
+      ]
+    },
+    "errors": [],
+    "differences": []
+  },
+  "fabricationGeometryUnchanged": true,
+  "preexistingNativeDrc": [
+    {
+      "ruleName": "Import Changes",
+      "errorType": "Netlist Error",
+      "layerIds": [],
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "obj1": "",
+      "obj1Type": "Schematic Netlist",
+      "obj2Type": "PCB Netlist",
+      "explanation": "PCB and schematic netlist does not match. You can click on the rule name \"Import Changes\" to view the difference.",
+      "globalIndex": "err0"
+    }
+  ],
+  "nativeAssemblyPassed": true,
+  "productionDfmPassed": true,
+  "nativeBomReadback": {
+    "J2": {
+      "Footprint": "PinHeader_2x05_P1.27mm_Vertical",
+      "Value": "Cortex Debug 1.27 mm",
+      "Manufacturer": "SAMTEC",
+      "Manufacturer Part": "FTSH-105-01-L-D-007",
+      "Supplier": "LCSC",
+      "Supplier Part": "C7279805"
+    },
+    "J3": {
+      "Footprint": "PinHeader_1x07_P2.54mm_Vertical",
+      "Value": "Target 2.54 mm",
+      "Manufacturer": "XFCN(兴飞)",
+      "Manufacturer Part": "PZ254V-11-07P",
+      "Supplier": "LCSC",
+      "Supplier Part": "C492406"
+    },
+    "J4": {
+      "Footprint": "PinHeader_1x03_P2.54mm_Vertical",
+      "Value": "Probe SWD",
+      "Manufacturer": "XFCN(兴飞)",
+      "Manufacturer Part": "PZ254V-11-03P",
+      "Supplier": "LCSC",
+      "Supplier Part": "C492402"
+    }
+  },
+  "fullSmtOrder": {
+    "status": "passed",
+    "verification": "smt-order.json",
+    "standardization": "device-standardization.json"
+  },
+  "catalogGeometry": {
+    "J2": {
+      "code": "C7279805",
+      "physicalPinCount": 9,
+      "keyOmittedPin": "7",
+      "pitchMm": 1.27,
+      "nativeDrillMm": 0.65,
+      "catalogFootprintDrillMm": 0.7,
+      "maximumNumberedPadOffsetMm": 0.000254
+    },
+    "J3": {
+      "code": "C492406",
+      "physicalPinCount": 7,
+      "pitchMm": 2.54,
+      "nativeDrillMm": 1.0,
+      "manufacturerDrawingHoleMm": 1.02,
+      "catalogFootprintDrillMm": 1.1,
+      "maximumNumberedPadOffsetMm": 0.0
+    },
+    "J4": {
+      "code": "C492402",
+      "physicalPinCount": 3,
+      "pitchMm": 2.54,
+      "nativeDrillMm": 1.0,
+      "manufacturerDrawingHoleMm": 1.02,
+      "catalogFootprintDrillMm": 1.1,
+      "maximumNumberedPadOffsetMm": 0.0
+    }
+  },
+  "finalNativeDrc": {
+    "state": "passed",
+    "totalCount": 0,
+    "failedItems": 0,
+    "violations": [],
+    "checkedAt": 1796980410033
+  }
+}

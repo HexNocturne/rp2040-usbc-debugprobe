@@ -54,7 +54,9 @@ J2 与 J3 为同一组信号的两种接法，使用一根目标线缆。J4 是�
 - [嘉立创 EDA 原生工程](eda/DebugProbe.eprj3)、[原理图预览](previews/schematic.svg)、[顶层制造图](previews/top.svg)。
 - 顶层丝印覆盖 66 个元件位号，实装复核了 18 处首脚、极性和接口标记。D5 阴极 `K` 位于 Gerber 坐标 (6.650, 21.800) mm。移动器件时按报告复核独立丝印的位置和遮挡。[密集位号定位图](previews/component-locator.svg) · [逐位号 Gerber 测量](verification/silkscreen.json) · [实装丝印报告](verification/assembly-silkscreen.json) · [实装核验配置](acceptance/assembly-silkscreen.json)
 - [Gerber 与钻孔](fabrication/gerber.zip)、[IPC-D-356A](fabrication/board.356)、[贴片 BOM](assembly/BOM.csv)、[贴片 CPL](assembly/CPL.csv)和[另行装配清单](assembly/separate-process.csv)。CPL 坐标单位为 mm，保留 EDA 导出的朝向。J1 单独审核插座外壳镀槽和定位孔，J2–J4 走通孔装配。盘中孔按树脂填孔及铜盖镀询价，检查钢网开口。[嘉立创盘中孔工艺](https://jlcpcb.com/help/article/via-in-pad-pofv-guide)
-- [原生 DRC](verification/drc.json)、[生产 DFM](verification/dfm.json)、[逐脚接口检查](verification/interface.json)、[装配预检](verification/assembly.json)、[商城库存快照](assembly/stock.json)。原理图与 PCB 的逐脚对照、生产连通性和装配预检已通过。国际公开 SMT 目录的库存和可采购标记见快照，国内工单资格待实际下单页面核实。
+- [原生 DRC](verification/drc.json)、[生产 DFM](verification/dfm.json)、[逐脚接口检查](verification/interface.json)、[装配预检](verification/assembly.json)、[商城库存快照](assembly/stock.json)。原理图与 PCB 的逐脚对照、生产连通性和装配预检已通过。国际库库存快照对应此前选型。当前两款串阻的商城属性已核验，国内 SMT 库存和工单代贴资格待下单时确认。
+- 通孔排针采购编号为 J2 **C7279805**、J3 **C492406**、J4 **C492402**。J2 为第 7 针缺位的 Cortex 排针。三件列入另行装配清单。[连接器回填核验](verification/connector-catalog-backfill.json)
+- 器件标准化后按原理图设计值与商城规格重新对账。R3/R4 的 27 Ω 采用 **C25100**，R11–R15 的 22 Ω 采用 **C25092**。整板原生装配表共 66 个位号，SMT 下单文件包含 62 个贴装位号。以最终生产文件复验铜形、钻孔、连通性和双面丝印。[器件标准化对账](verification/device-standardization.json)
 - [叠层参考面检查](verification/plane-copper.json)用生产 Gerber 验证 L2 接地过孔及通孔焊盘连接同一地铜，L3 的 3V3 过孔连接同一供电铜。内层没有信号走线。
 - [USB 截面报告](verification/usb-impedance.json)按成品外层 35 µm 铜、L1 到 L2 介质 0.2104 mm、Dk 4.2 及 10 µm 阻焊计算。十个受控直线截面为 90.0–96.5 Ω。连接器翻转并接区仍有两段各约 0.74 mm 的局部估算超出 ±10%，弯折和换层用例保留为未覆盖。首板复核 USB 枚举和信号质量，阻抗随厂商实际叠层复核。
 

@@ -1,9 +1,9 @@
 {
   "inputsSha256": {
-    "BOM.csv": "156f72bff2a0967e5f7c6c26aeb233869ae64fa92c3fd3924d7bef618b484f8f",
-    "CPL.csv": "80adda87b31033e356f3f4a4b382886869f65467d8109171333379e30f7619c6",
-    "gerber.zip": "394617cddcb8e359d2cff5fa38afada7c3dc49a4fd6f64d6749feb5c8f49d708",
-    "board.356": "3b21b20b7e122e545125b1604a3bce7a26b0ad109f50da85aa3ce5f607208874"
+    "BOM.csv": "1609916554a31b018fad60b72ed9f2c23bdb02f12801e488890664c0d0daf0cf",
+    "CPL.csv": "fea0ffc37c24f7a907e203c00d1bd5e71c9f38e52ed6640aeca1775bcde5fd79",
+    "gerber.zip": "c050f7d9854c648b6d77268b973de6893c5b89024c33e327050148a2a609725c",
+    "board.356": "b83a7a26f658b37353a556a01b6e4925e665b8f6501a9026cdf199c67193c289"
   },
   "placedReferences": 66,
   "nativeIpcPadChecks": 258,
@@ -98,7 +98,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "R15": {
-      "code": "C25091",
+      "code": "C25092",
       "mount": "smd",
       "provider": "JLCEDA SKU-linked 3D asset",
       "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
@@ -120,7 +120,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "R14": {
-      "code": "C25091",
+      "code": "C25092",
       "mount": "smd",
       "provider": "JLCEDA SKU-linked 3D asset",
       "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
@@ -142,7 +142,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "R13": {
-      "code": "C25091",
+      "code": "C25092",
       "mount": "smd",
       "provider": "JLCEDA SKU-linked 3D asset",
       "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
@@ -164,7 +164,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "R12": {
-      "code": "C25091",
+      "code": "C25092",
       "mount": "smd",
       "provider": "JLCEDA SKU-linked 3D asset",
       "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
@@ -186,7 +186,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "R11": {
-      "code": "C25091",
+      "code": "C25092",
       "mount": "smd",
       "provider": "JLCEDA SKU-linked 3D asset",
       "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
@@ -340,7 +340,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "R4": {
-      "code": "C25099",
+      "code": "C25100",
       "mount": "smd",
       "provider": "JLCEDA SKU-linked 3D asset",
       "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
@@ -362,7 +362,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "R3": {
-      "code": "C25099",
+      "code": "C25100",
       "mount": "smd",
       "provider": "JLCEDA SKU-linked 3D asset",
       "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
@@ -1072,7 +1072,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "J4": {
-      "code": null,
+      "code": "C492402",
       "mount": "throughHole",
       "provider": "KiCad footprint-associated STEP approximation",
       "modelRotationDeg": 0,
@@ -1086,7 +1086,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "J3": {
-      "code": null,
+      "code": "C492406",
       "mount": "throughHole",
       "provider": "KiCad footprint-associated STEP approximation",
       "modelRotationDeg": 0,
@@ -1100,7 +1100,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "J2": {
-      "code": null,
+      "code": "C7279805",
       "mount": "throughHole",
       "provider": "9-contact keyed footprint approximation",
       "nativePadMatches": 9,

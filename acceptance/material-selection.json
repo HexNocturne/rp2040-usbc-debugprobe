@@ -1,7 +1,7 @@
 [
   {
     "mount": "smd",
-    "manufacturer": "Raspberry Pi",
+    "manufacturer": "Raspberry Pi(树莓派)",
     "mpn": "RP2040",
     "boardValue": "RP2040",
     "boardFootprint": "QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm",
@@ -12,7 +12,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Winbond Elec",
+    "manufacturer": "Winbond(华邦)",
     "mpn": "W25Q32JVSSIQ",
     "boardValue": "W25Q32JVSSIQ",
     "boardFootprint": "SOIC-8_5.3x5.3mm_P1.27mm",
@@ -23,7 +23,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Diodes Incorporated",
+    "manufacturer": "DIODES(美台)",
     "mpn": "AP2112K-3.3TRG1",
     "boardValue": "AP2112K-3.3TRG1",
     "boardFootprint": "SOT-23-5",
@@ -34,7 +34,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Texas Instruments",
+    "manufacturer": "TI(德州仪器)",
     "mpn": "SN74LVC1G14DBVR",
     "boardValue": "SN74LVC1G14DBVR",
     "boardFootprint": "SOT-23-5",
@@ -45,7 +45,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Texas Instruments",
+    "manufacturer": "TI(德州仪器)",
     "mpn": "SN74LVC1G07DBVR",
     "boardValue": "SN74LVC1G07DBVR",
     "boardFootprint": "SOT-23-5",
@@ -56,7 +56,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Alpha & Omega Semicon",
+    "manufacturer": "AOS",
     "mpn": "AO3400A",
     "boardValue": "AO3400A",
     "boardFootprint": "SOT-23",
@@ -67,7 +67,7 @@
   },
   {
     "mount": "mixedMount",
-    "manufacturer": "Korean Hroparts Elec",
+    "manufacturer": "韩国韩荣",
     "mpn": "TYPE-C-31-M-12",
     "boardValue": "TYPE-C-31-M-12",
     "boardFootprint": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
@@ -78,37 +78,40 @@
   },
   {
     "mount": "throughHole",
-    "manufacturer": "Samtec",
+    "manufacturer": "SAMTEC",
     "mpn": "FTSH-105-01-L-D-007",
     "boardValue": "Cortex Debug 1.27 mm",
     "boardFootprint": "PinHeader_2x05_P1.27mm_Vertical",
     "references": [
       "J2"
-    ]
+    ],
+    "code": "C7279805"
   },
   {
     "mount": "throughHole",
-    "manufacturer": "Generic",
-    "mpn": "1x07 2.54mm THT male",
+    "manufacturer": "XFCN(兴飞)",
+    "mpn": "PZ254V-11-07P",
     "boardValue": "Target 2.54 mm",
     "boardFootprint": "PinHeader_1x07_P2.54mm_Vertical",
     "references": [
       "J3"
-    ]
+    ],
+    "code": "C492406"
   },
   {
     "mount": "throughHole",
-    "manufacturer": "Generic",
-    "mpn": "1x03 2.54mm THT male",
+    "manufacturer": "XFCN(兴飞)",
+    "mpn": "PZ254V-11-03P",
     "boardValue": "Probe SWD",
     "boardFootprint": "PinHeader_1x03_P2.54mm_Vertical",
     "references": [
       "J4"
-    ]
+    ],
+    "code": "C492402"
   },
   {
     "mount": "smd",
-    "manufacturer": "Abracon LLC",
+    "manufacturer": "ABRACON",
     "mpn": "ABM8-272-T3",
     "boardValue": "12MHz 10pF",
     "boardFootprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
@@ -119,7 +122,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Texas Instruments",
+    "manufacturer": "TI(德州仪器)",
     "mpn": "TPD2E2U06QDCKRQ1",
     "boardValue": "TPD2E2U06QDCKRQ1",
     "boardFootprint": "SOT-323_SC-70",
@@ -133,7 +136,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Hubei KENTO Elec",
+    "manufacturer": "KENTO",
     "mpn": "KT-0603R",
     "boardValue": "Red LED",
     "boardFootprint": "LED_0603_1608Metric",
@@ -144,7 +147,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "ALPSALPINE",
+    "manufacturer": "ALPSALPINE(阿尔卑斯阿尔派)",
     "mpn": "SKQGABE010",
     "boardValue": "BOOTSEL",
     "boardFootprint": "SW_SPST_SKQG_WithoutStem",
@@ -155,7 +158,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "ALPSALPINE",
+    "manufacturer": "ALPSALPINE(阿尔卑斯阿尔派)",
     "mpn": "SKQGABE010",
     "boardValue": "RESET",
     "boardFootprint": "SW_SPST_SKQG_WithoutStem",
@@ -166,7 +169,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Samsung Electro-Mechanics",
+    "manufacturer": "SAMSUNG(三星)",
     "mpn": "CL05B104KO5NNNC",
     "boardValue": "100nF",
     "boardFootprint": "C_0402_1005Metric",
@@ -195,7 +198,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Samsung Electro-Mechanics",
+    "manufacturer": "SAMSUNG(三星)",
     "mpn": "CL05A475MP5NRNC",
     "boardValue": "4.7uF",
     "boardFootprint": "C_0402_1005Metric",
@@ -207,7 +210,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Samsung Electro-Mechanics",
+    "manufacturer": "SAMSUNG(三星)",
     "mpn": "CL05A105KA5NQNC",
     "boardValue": "1uF",
     "boardFootprint": "C_0402_1005Metric",
@@ -218,7 +221,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Samsung Electro-Mechanics",
+    "manufacturer": "SAMSUNG(三星)",
     "mpn": "CL05C150JB5NNNC",
     "boardValue": "15pF C0G",
     "boardFootprint": "C_0402_1005Metric",
@@ -230,7 +233,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "manufacturer": "UNI-ROYAL(厚声)",
     "mpn": "0402WGF5101TCE",
     "boardValue": "5.1k 1%",
     "boardFootprint": "R_0402_1005Metric",
@@ -242,11 +245,11 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-    "mpn": "0402WGF2700TCE",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0402WGF270JTCE",
     "boardValue": "27R 1%",
     "boardFootprint": "R_0402_1005Metric",
-    "code": "C25099",
+    "code": "C25100",
     "references": [
       "R3",
       "R4"
@@ -254,7 +257,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "manufacturer": "UNI-ROYAL(厚声)",
     "mpn": "0402WGF1001TCE",
     "boardValue": "1k",
     "boardFootprint": "R_0402_1005Metric",
@@ -267,7 +270,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "manufacturer": "UNI-ROYAL(厚声)",
     "mpn": "0402WGF1002TCE",
     "boardValue": "10k",
     "boardFootprint": "R_0402_1005Metric",
@@ -279,7 +282,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "manufacturer": "UNI-ROYAL(厚声)",
     "mpn": "0402WGF100KTCE",
     "boardValue": "1R",
     "boardFootprint": "R_0402_1005Metric",
@@ -290,11 +293,11 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-    "mpn": "0402WGF2200TCE",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0402WGF220JTCE",
     "boardValue": "22R 1%",
     "boardFootprint": "R_0402_1005Metric",
-    "code": "C25091",
+    "code": "C25092",
     "references": [
       "R11",
       "R12",
@@ -305,7 +308,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "manufacturer": "UNI-ROYAL(厚声)",
     "mpn": "0402WGF4702TCE",
     "boardValue": "47k",
     "boardFootprint": "R_0402_1005Metric",
@@ -318,7 +321,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+    "manufacturer": "UNI-ROYAL(厚声)",
     "mpn": "0402WGF1003TCE",
     "boardValue": "100k",
     "boardFootprint": "R_0402_1005Metric",
@@ -331,7 +334,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Texas Instruments",
+    "manufacturer": "TI(德州仪器)",
     "mpn": "TXU0101DCKR",
     "boardValue": "TXU0101DCKR",
     "boardFootprint": "SOT-363_SC-70-6",
@@ -342,7 +345,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Texas Instruments",
+    "manufacturer": "TI(德州仪器)",
     "mpn": "TXU0202DCUR",
     "boardValue": "TXU0202DCUR",
     "boardFootprint": "VSSOP-8_2.3x2mm_P0.5mm",
@@ -353,7 +356,7 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "Texas Instruments",
+    "manufacturer": "TI(德州仪器)",
     "mpn": "SN74LXC1T45DCKR",
     "boardValue": "SN74LXC1T45DCKR",
     "boardFootprint": "SOT-363_SC-70-6",
