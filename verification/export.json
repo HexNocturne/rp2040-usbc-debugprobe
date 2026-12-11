@@ -185,9 +185,9 @@
     "differences": []
   },
   "sha256": {
-    "gerber.zip": "f821b8e183ed3fb5481804719315ec6f98b68abda123a8306abd1ece66ac9a82",
-    "board.356": "445cc104ad1d15b3636e4b80779416d807f7e5b518f1eb09e18847471a24179b",
-    "pcb-netlist.json": "2eeefee9120ad676f63658b4b95a66000ba2f2b1057aebf2033a8614ab6ad0d5",
-    "schematic-netlist.json": "25a0444300ccb9c77d8febe054db41adcdddffdb4520839e2072814f7d0a0741"
+    "gerber.zip": "b02472251f1e140cfcf9af102870b5049e649b32a9edbee9ecc121e22b41feac",
+    "board.356": "94af221aee8d3fb3d275cb83d505dac67fe1d78399187eda6b00023ee6789b4b",
+    "pcb-netlist.json": "4b66a038e855c82dc26ade582612011f04d898253bc0da9c33eefc696d18dfb4",
+    "schematic-netlist.json": "7624a91727cc95b09e64b9b92a58502005cb0a3e861e318f7897bf04066c6a41"
   }
 }

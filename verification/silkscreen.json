@@ -1,0 +1,1592 @@
+{
+  "status": "passed",
+  "boardReferences": 66,
+  "unprintedReferences": [],
+  "minimumPrintedHeightMm": 1.0846,
+  "nominalEditorFontSizeMm": 1.57,
+  "editorFontFamily": "default",
+  "strokeWidthMm": 0.16,
+  "activeGerberApertureDiametersMm": [
+    0.16,
+    0.38
+  ],
+  "minimumSilkscreenToExposedCopperMm": 0.1767,
+  "minimumLabelToBoardEdgeMm": 0.3918,
+  "fabricationArchiveSha256": "b02472251f1e140cfcf9af102870b5049e649b32a9edbee9ecc121e22b41feac",
+  "designators": {
+    "C1": {
+      "text": "C1",
+      "positionMm": [
+        19.4,
+        16.8
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3833,
+      "boardEdgeClearanceMm": 15.432,
+      "componentOriginMm": [
+        19.1,
+        18.2
+      ],
+      "nativeAttributeId": "69d90ccd72429139ee1",
+      "nativeSilkscreenTextId": "7b7a2288fdf9b459"
+    },
+    "C10": {
+      "text": "C10",
+      "positionMm": [
+        19.4,
+        25.0
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3379,
+      "boardEdgeClearanceMm": 6.7992,
+      "componentOriginMm": [
+        19.15,
+        21.8
+      ],
+      "nativeAttributeId": "185c82ae2b80acebee1",
+      "nativeSilkscreenTextId": "867e4808736786ba"
+    },
+    "C11": {
+      "text": "C11",
+      "positionMm": [
+        4.0,
+        5.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2818,
+      "boardEdgeClearanceMm": 2.9961,
+      "componentOriginMm": [
+        4.0,
+        7.0
+      ],
+      "nativeAttributeId": "e0efc654ce77768fee1",
+      "nativeSilkscreenTextId": "1459d80489696836"
+    },
+    "C12": {
+      "text": "C12",
+      "positionMm": [
+        3.2,
+        13.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2419,
+      "boardEdgeClearanceMm": 1.998,
+      "componentOriginMm": [
+        5.1,
+        12.0
+      ],
+      "nativeAttributeId": "628b30a6125b3e3eee1",
+      "nativeSilkscreenTextId": "afbe778791c21cd6"
+    },
+    "C13": {
+      "text": "C13",
+      "positionMm": [
+        10.2,
+        14.4
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2855,
+      "boardEdgeClearanceMm": 9.5918,
+      "componentOriginMm": [
+        11.25,
+        15.3
+      ],
+      "nativeAttributeId": "17099ab844afdc5cee1",
+      "nativeSilkscreenTextId": "d3a146d1e15c5dcd"
+    },
+    "C14": {
+      "text": "C14",
+      "positionMm": [
+        4.4,
+        24.4
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3526,
+      "boardEdgeClearanceMm": 3.1764,
+      "componentOriginMm": [
+        10.0,
+        25.9
+      ],
+      "nativeAttributeId": "17ba31a021c6955dee1",
+      "nativeSilkscreenTextId": "675ca598330adad8"
+    },
+    "C15": {
+      "text": "C15",
+      "positionMm": [
+        17.2,
+        12.8
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 1.0589,
+      "boardEdgeClearanceMm": 10.938,
+      "componentOriginMm": [
+        16.4,
+        15.35
+      ],
+      "nativeAttributeId": "19a0816ad134e9d0ee1",
+      "nativeSilkscreenTextId": "8f3f4a3245c77eaa"
+    },
+    "C16": {
+      "text": "C16",
+      "positionMm": [
+        8.2,
+        12.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.8386,
+      "boardEdgeClearanceMm": 7.0195,
+      "componentOriginMm": [
+        8.7,
+        15.0
+      ],
+      "nativeAttributeId": "10778197d478c874ee1",
+      "nativeSilkscreenTextId": "3921898ad872f00d"
+    },
+    "C17": {
+      "text": "C17",
+      "positionMm": [
+        18.4,
+        29.4
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3118,
+      "boardEdgeClearanceMm": 2.3992,
+      "componentOriginMm": [
+        18.15,
+        27.1
+      ],
+      "nativeAttributeId": "1191083a2dee9247ee1",
+      "nativeSilkscreenTextId": "b0c61489cfbe827f"
+    },
+    "C18": {
+      "text": "C18",
+      "positionMm": [
+        14.2,
+        32.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3744,
+      "boardEdgeClearanceMm": 0.3918,
+      "componentOriginMm": [
+        14.05,
+        30.4
+      ],
+      "nativeAttributeId": "84503f37b54c3f5fee1",
+      "nativeSilkscreenTextId": "59e6b4e006af6f5a"
+    },
+    "C22": {
+      "text": "C22",
+      "positionMm": [
+        15.2,
+        25.4
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.1989,
+      "boardEdgeClearanceMm": 6.9918,
+      "componentOriginMm": [
+        12.02,
+        26.15
+      ],
+      "nativeAttributeId": "d554a005eaa68d81ee1",
+      "nativeSilkscreenTextId": "39d91fed832a6b2e"
+    },
+    "C30": {
+      "text": "C30",
+      "positionMm": [
+        28.0,
+        8.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3654,
+      "boardEdgeClearanceMm": 6.8636,
+      "componentOriginMm": [
+        25.45,
+        8.2
+      ],
+      "nativeAttributeId": "334af726f9e04258ee1",
+      "nativeSilkscreenTextId": "6cf230bce11a7977"
+    },
+    "C31": {
+      "text": "C31",
+      "positionMm": [
+        19.6,
+        23.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.323,
+      "boardEdgeClearanceMm": 9.3918,
+      "componentOriginMm": [
+        21.35,
+        21.65
+      ],
+      "nativeAttributeId": "e7c0247b8036de45ee1",
+      "nativeSilkscreenTextId": "d409a4625038292a"
+    },
+    "C32": {
+      "text": "C32",
+      "positionMm": [
+        28.6,
+        18.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3211,
+      "boardEdgeClearanceMm": 14.3918,
+      "componentOriginMm": [
+        26.42,
+        19.15
+      ],
+      "nativeAttributeId": "f272b2fdde3c2506ee1",
+      "nativeSilkscreenTextId": "552ae58cb12bc224"
+    },
+    "C33": {
+      "text": "C33",
+      "positionMm": [
+        7.8,
+        20.6
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2555,
+      "boardEdgeClearanceMm": 7.1918,
+      "componentOriginMm": [
+        9.3,
+        21.8
+      ],
+      "nativeAttributeId": "a14da2088d45b57bee1",
+      "nativeSilkscreenTextId": "5091c77ffc2231a1"
+    },
+    "C34": {
+      "text": "C34",
+      "positionMm": [
+        22.0,
+        29.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.4136,
+      "boardEdgeClearanceMm": 2.5918,
+      "componentOriginMm": [
+        21.35,
+        28.6
+      ],
+      "nativeAttributeId": "a6e03909ffcef861ee1",
+      "nativeSilkscreenTextId": "e62c8091b0ffc670"
+    },
+    "C35": {
+      "text": "C35",
+      "positionMm": [
+        29.4,
+        29.2
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2177,
+      "boardEdgeClearanceMm": 3.1918,
+      "componentOriginMm": [
+        27.0,
+        29.1
+      ],
+      "nativeAttributeId": "3dcf3110a94ed367ee1",
+      "nativeSilkscreenTextId": "90088ba4567f6fed"
+    },
+    "C36": {
+      "text": "C36",
+      "positionMm": [
+        34.6,
+        15.6
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3571,
+      "boardEdgeClearanceMm": 14.4636,
+      "componentOriginMm": [
+        34.6,
+        14.5
+      ],
+      "nativeAttributeId": "775b93369362bd69ee1",
+      "nativeSilkscreenTextId": "9c488223d06c9a80"
+    },
+    "C37": {
+      "text": "C37",
+      "positionMm": [
+        19.8,
+        27.8
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3136,
+      "boardEdgeClearanceMm": 3.8011,
+      "componentOriginMm": [
+        20.95,
+        24.8
+      ],
+      "nativeAttributeId": "a71b5d6cde169ddbee1",
+      "nativeSilkscreenTextId": "b9e2905e091099c6"
+    },
+    "C38": {
+      "text": "C38",
+      "positionMm": [
+        26.0,
+        11.8
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.4486,
+      "boardEdgeClearanceMm": 9.7398,
+      "componentOriginMm": [
+        27.1,
+        14.9
+      ],
+      "nativeAttributeId": "607e3c3a05371deeee1",
+      "nativeSilkscreenTextId": "37894474f0d3786b"
+    },
+    "C39": {
+      "text": "C39",
+      "positionMm": [
+        29.8,
+        23.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2872,
+      "boardEdgeClearanceMm": 8.5918,
+      "componentOriginMm": [
+        26.4,
+        24.25
+      ],
+      "nativeAttributeId": "b9869a6f5b3873efee1",
+      "nativeSilkscreenTextId": "2f658bd77b101f20"
+    },
+    "C42": {
+      "text": "C42",
+      "positionMm": [
+        7.4,
+        17.6
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2454,
+      "boardEdgeClearanceMm": 6.7918,
+      "componentOriginMm": [
+        9.3,
+        18.3
+      ],
+      "nativeAttributeId": "ce2d0ad5fa94f9daee1",
+      "nativeSilkscreenTextId": "dc89f324e5ce3209"
+    },
+    "C48": {
+      "text": "C48",
+      "positionMm": [
+        15.8,
+        13.2
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2822,
+      "boardEdgeClearanceMm": 11.1182,
+      "componentOriginMm": [
+        14.23,
+        15.93
+      ],
+      "nativeAttributeId": "b2ad334472acb9d5ee1",
+      "nativeSilkscreenTextId": "7039fe3d597ca401"
+    },
+    "C49": {
+      "text": "C49",
+      "positionMm": [
+        13.6,
+        12.6
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2569,
+      "boardEdgeClearanceMm": 11.4636,
+      "componentOriginMm": [
+        14.65,
+        14.25
+      ],
+      "nativeAttributeId": "d728a8b3f465b4b0ee1",
+      "nativeSilkscreenTextId": "ddf8883f738656d6"
+    },
+    "D1": {
+      "text": "D1",
+      "positionMm": [
+        11.0,
+        10.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.4749,
+      "boardEdgeClearanceMm": 9.6636,
+      "componentOriginMm": [
+        13.0,
+        10.13
+      ],
+      "nativeAttributeId": "c89bcc2a972bca45ee1",
+      "nativeSilkscreenTextId": "39ac7be124088861"
+    },
+    "D2": {
+      "text": "D2",
+      "positionMm": [
+        40.4,
+        19.2
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.4224,
+      "boardEdgeClearanceMm": 12.718,
+      "componentOriginMm": [
+        38.5,
+        20.5
+      ],
+      "nativeAttributeId": "f1ea352a43297856ee1",
+      "nativeSilkscreenTextId": "9a821873dbf350ab"
+    },
+    "D3": {
+      "text": "D3",
+      "positionMm": [
+        38.4,
+        27.2
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2486,
+      "boardEdgeClearanceMm": 5.1918,
+      "componentOriginMm": [
+        38.5,
+        25.6
+      ],
+      "nativeAttributeId": "0f5d050ce634c0ecee1",
+      "nativeSilkscreenTextId": "158255857a12c3fc"
+    },
+    "D4": {
+      "text": "D4",
+      "positionMm": [
+        40.4,
+        14.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3517,
+      "boardEdgeClearanceMm": 12.6964,
+      "componentOriginMm": [
+        38.5,
+        13.7
+      ],
+      "nativeAttributeId": "cac9aca6ef561133ee1",
+      "nativeSilkscreenTextId": "e67719714b8d7bbc"
+    },
+    "D5": {
+      "text": "D5",
+      "positionMm": [
+        6.2,
+        23.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2032,
+      "boardEdgeClearanceMm": 5.3167,
+      "componentOriginMm": [
+        7.2,
+        24.35
+      ],
+      "nativeAttributeId": "6ab998b52147c37bee1",
+      "nativeSilkscreenTextId": "dd1fd395980498f5"
+    },
+    "J1": {
+      "text": "J1",
+      "positionMm": [
+        7.8,
+        5.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.4127,
+      "boardEdgeClearanceMm": 3.8636,
+      "componentOriginMm": [
+        13.0,
+        3.85
+      ],
+      "nativeAttributeId": "bf36675d5307814cee1",
+      "nativeSilkscreenTextId": "42d7674c83f3a514"
+    },
+    "J2": {
+      "text": "J2",
+      "positionMm": [
+        47.4,
+        16.2
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.8768,
+      "boardEdgeClearanceMm": 5.8056,
+      "componentOriginMm": [
+        44.0,
+        19.0
+      ],
+      "nativeAttributeId": "49ccbe58a23d5e7eee1",
+      "nativeSilkscreenTextId": "a5a54e26bc5ada0f"
+    },
+    "J3": {
+      "text": "J3",
+      "positionMm": [
+        47.6,
+        17.6
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.7579,
+      "boardEdgeClearanceMm": 5.6056,
+      "componentOriginMm": [
+        50.0,
+        25.0
+      ],
+      "nativeAttributeId": "86de51913a3e729eee1",
+      "nativeSilkscreenTextId": "96ea1c4e48e4856c"
+    },
+    "J4": {
+      "text": "J4",
+      "positionMm": [
+        2.6,
+        18.4
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.7408,
+      "boardEdgeClearanceMm": 1.7828,
+      "componentOriginMm": [
+        5.0,
+        21.0
+      ],
+      "nativeAttributeId": "b0ea4ee52ebf829cee1",
+      "nativeSilkscreenTextId": "ab066531d53416cd"
+    },
+    "Q1": {
+      "text": "Q1",
+      "positionMm": [
+        30.0,
+        9.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.1735,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 1.152,
+      "boardEdgeClearanceMm": 8.5747,
+      "componentOriginMm": [
+        28.6,
+        12.0
+      ],
+      "nativeAttributeId": "b6c8a9d985f2f58aee1",
+      "nativeSilkscreenTextId": "c1d83fa5f3b3de8d"
+    },
+    "R1": {
+      "text": "R1",
+      "positionMm": [
+        9.4,
+        10.6
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2536,
+      "boardEdgeClearanceMm": 8.7148,
+      "componentOriginMm": [
+        10.6,
+        9.55
+      ],
+      "nativeAttributeId": "ff285c91ec1f7508ee1",
+      "nativeSilkscreenTextId": "b58bcdb8746beaff"
+    },
+    "R10": {
+      "text": "R10",
+      "positionMm": [
+        7.4,
+        14.8
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3963,
+      "boardEdgeClearanceMm": 6.7918,
+      "componentOriginMm": [
+        8.9,
+        16.3
+      ],
+      "nativeAttributeId": "cb8cf423270e4c91ee1",
+      "nativeSilkscreenTextId": "5b40cb933c4c0523"
+    },
+    "R11": {
+      "text": "R11",
+      "positionMm": [
+        30.4,
+        19.6
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.5881,
+      "boardEdgeClearanceMm": 12.7918,
+      "componentOriginMm": [
+        28.0,
+        20.2
+      ],
+      "nativeAttributeId": "b19681025f2cc22bee1",
+      "nativeSilkscreenTextId": "3fe200cda6802e45"
+    },
+    "R12": {
+      "text": "R12",
+      "positionMm": [
+        30.2,
+        21.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2044,
+      "boardEdgeClearanceMm": 11.3918,
+      "componentOriginMm": [
+        28.0,
+        21.7
+      ],
+      "nativeAttributeId": "20caa209a6ad23ebee1",
+      "nativeSilkscreenTextId": "753d420b7c8eddd5"
+    },
+    "R13": {
+      "text": "R13",
+      "positionMm": [
+        31.2,
+        25.2
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 1.19,
+      "boardEdgeClearanceMm": 7.1918,
+      "componentOriginMm": [
+        28.0,
+        25.0
+      ],
+      "nativeAttributeId": "3f38e1d289896f29ee1",
+      "nativeSilkscreenTextId": "858481c78e5e0e5d"
+    },
+    "R14": {
+      "text": "R14",
+      "positionMm": [
+        28.0,
+        27.6
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2528,
+      "boardEdgeClearanceMm": 4.7918,
+      "componentOriginMm": [
+        28.0,
+        26.5
+      ],
+      "nativeAttributeId": "cdd967129c51e357ee1",
+      "nativeSilkscreenTextId": "226c1e425e331168"
+    },
+    "R15": {
+      "text": "R15",
+      "positionMm": [
+        29.4,
+        14.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2718,
+      "boardEdgeClearanceMm": 13.6636,
+      "componentOriginMm": [
+        28.8,
+        16.0
+      ],
+      "nativeAttributeId": "927001e93ca6bf8bee1",
+      "nativeSilkscreenTextId": "ebbd0c8d5fc6479a"
+    },
+    "R16": {
+      "text": "R16",
+      "positionMm": [
+        41.2,
+        12.6
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2781,
+      "boardEdgeClearanceMm": 11.4636,
+      "componentOriginMm": [
+        40.0,
+        11.5
+      ],
+      "nativeAttributeId": "df96b47d449f831eee1",
+      "nativeSilkscreenTextId": "c1a34fd63b970333"
+    },
+    "R17": {
+      "text": "R17",
+      "positionMm": [
+        31.0,
+        16.4
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.206,
+      "boardEdgeClearanceMm": 15.2636,
+      "componentOriginMm": [
+        31.1,
+        17.6
+      ],
+      "nativeAttributeId": "658085ab527c8186ee1",
+      "nativeSilkscreenTextId": "f4fe3615e6b5cbd5"
+    },
+    "R18": {
+      "text": "R18",
+      "positionMm": [
+        18.6,
+        14.0
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.6936,
+      "boardEdgeClearanceMm": 12.1608,
+      "componentOriginMm": [
+        21.2,
+        17.2
+      ],
+      "nativeAttributeId": "6504d5770b7c2499ee1",
+      "nativeSilkscreenTextId": "45d6af25a1d9f704"
+    },
+    "R19": {
+      "text": "R19",
+      "positionMm": [
+        34.4,
+        9.6
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2718,
+      "boardEdgeClearanceMm": 8.4636,
+      "componentOriginMm": [
+        34.1,
+        10.8
+      ],
+      "nativeAttributeId": "1466a9e7c0d6b40eee1",
+      "nativeSilkscreenTextId": "512c88766dd8d265"
+    },
+    "R2": {
+      "text": "R2",
+      "positionMm": [
+        15.6,
+        10.4
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3536,
+      "boardEdgeClearanceMm": 9.2636,
+      "componentOriginMm": [
+        15.2,
+        9.25
+      ],
+      "nativeAttributeId": "46023fbdbf16edd8ee1",
+      "nativeSilkscreenTextId": "97fcf72558d65460"
+    },
+    "R20": {
+      "text": "R20",
+      "positionMm": [
+        30.4,
+        22.4
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2578,
+      "boardEdgeClearanceMm": 9.9918,
+      "componentOriginMm": [
+        26.39,
+        23.1
+      ],
+      "nativeAttributeId": "63d0f43b1e9cad8eee1",
+      "nativeSilkscreenTextId": "447c740da1239867"
+    },
+    "R21": {
+      "text": "R21",
+      "positionMm": [
+        23.6,
+        21.6
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.26,
+      "boardEdgeClearanceMm": 10.7918,
+      "componentOriginMm": [
+        20.8,
+        19.85
+      ],
+      "nativeAttributeId": "844807678de94088ee1",
+      "nativeSilkscreenTextId": "393e18a8e35e865d"
+    },
+    "R3": {
+      "text": "R3",
+      "positionMm": [
+        12.8,
+        16.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.266,
+      "boardEdgeClearanceMm": 11.9167,
+      "componentOriginMm": [
+        12.54,
+        14.4
+      ],
+      "nativeAttributeId": "ea5b84d9453f8b35ee1",
+      "nativeSilkscreenTextId": "01de68fb3184cb72"
+    },
+    "R4": {
+      "text": "R4",
+      "positionMm": [
+        11.0,
+        12.4
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.9012,
+      "boardEdgeClearanceMm": 10.0951,
+      "componentOriginMm": [
+        13.46,
+        14.4
+      ],
+      "nativeAttributeId": "188aca77fee41cc0ee1",
+      "nativeSilkscreenTextId": "ffbdad00fce2d1c1"
+    },
+    "R5": {
+      "text": "R5",
+      "positionMm": [
+        12.4,
+        28.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2236,
+      "boardEdgeClearanceMm": 3.5918,
+      "componentOriginMm": [
+        13.95,
+        27.8
+      ],
+      "nativeAttributeId": "29219d23f86b97e3ee1",
+      "nativeSilkscreenTextId": "d8adf2f18d068bb3"
+    },
+    "R6": {
+      "text": "R6",
+      "positionMm": [
+        19.8,
+        4.2
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3183,
+      "boardEdgeClearanceMm": 3.0636,
+      "componentOriginMm": [
+        18.3,
+        5.35
+      ],
+      "nativeAttributeId": "0d33223449161612ee1",
+      "nativeSilkscreenTextId": "b2fc55b6f8e471c3"
+    },
+    "R7": {
+      "text": "R7",
+      "positionMm": [
+        17.6,
+        10.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.7088,
+      "boardEdgeClearanceMm": 9.6636,
+      "componentOriginMm": [
+        19.0,
+        9.4
+      ],
+      "nativeAttributeId": "c77ba69b4892ed06ee1",
+      "nativeSilkscreenTextId": "d9c1319ac7ffac89"
+    },
+    "R8": {
+      "text": "R8",
+      "positionMm": [
+        9.4,
+        24.4
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2976,
+      "boardEdgeClearanceMm": 7.718,
+      "componentOriginMm": [
+        8.1,
+        22.9
+      ],
+      "nativeAttributeId": "94636fd0c74867f1ee1",
+      "nativeSilkscreenTextId": "9440ec1a809b666b"
+    },
+    "R9": {
+      "text": "R9",
+      "positionMm": [
+        4.0,
+        26.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3596,
+      "boardEdgeClearanceMm": 3.1383,
+      "componentOriginMm": [
+        6.0,
+        25.99
+      ],
+      "nativeAttributeId": "77bfc39bf2caf2b7ee1",
+      "nativeSilkscreenTextId": "3ac78e50edbea55f"
+    },
+    "SW1": {
+      "text": "SW1",
+      "positionMm": [
+        30.6,
+        4.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.6918,
+      "boardEdgeClearanceMm": 2.8636,
+      "componentOriginMm": [
+        26.5,
+        4.0
+      ],
+      "nativeAttributeId": "72882949f8c0bacbee1",
+      "nativeSilkscreenTextId": "5716e88170a06754"
+    },
+    "SW2": {
+      "text": "SW2",
+      "positionMm": [
+        2.8,
+        30.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3351,
+      "boardEdgeClearanceMm": 1.2906,
+      "componentOriginMm": [
+        8.6,
+        29.4
+      ],
+      "nativeAttributeId": "11b4ee4d6cebe3cfee1",
+      "nativeSilkscreenTextId": "ad91e1aec1a26d5f"
+    },
+    "U1": {
+      "text": "U1",
+      "positionMm": [
+        17.8,
+        25.2
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3691,
+      "boardEdgeClearanceMm": 7.1918,
+      "componentOriginMm": [
+        14.2,
+        20.8
+      ],
+      "nativeAttributeId": "b498b1b345ba23e3ee1",
+      "nativeSilkscreenTextId": "6a1dcb2994b6b033"
+    },
+    "U2": {
+      "text": "U2",
+      "positionMm": [
+        21.2,
+        5.6
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3966,
+      "boardEdgeClearanceMm": 4.4636,
+      "componentOriginMm": [
+        22.0,
+        11.0
+      ],
+      "nativeAttributeId": "5a8b12a8f750eb35ee1",
+      "nativeSilkscreenTextId": "d0dc499b51dfa6a6"
+    },
+    "U3": {
+      "text": "U3",
+      "positionMm": [
+        3.2,
+        9.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.4112,
+      "boardEdgeClearanceMm": 2.3167,
+      "componentOriginMm": [
+        5.7,
+        9.7
+      ],
+      "nativeAttributeId": "7243ae0c97823cc7ee1",
+      "nativeSilkscreenTextId": "1874d59a8571474b"
+    },
+    "U4": {
+      "text": "U4",
+      "positionMm": [
+        26.0,
+        21.4
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3288,
+      "boardEdgeClearanceMm": 10.9918,
+      "componentOriginMm": [
+        23.7,
+        19.8
+      ],
+      "nativeAttributeId": "4b1c0bf26e199a5bee1",
+      "nativeSilkscreenTextId": "a72cccdff348066b"
+    },
+    "U5": {
+      "text": "U5",
+      "positionMm": [
+        24.6,
+        29.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3118,
+      "boardEdgeClearanceMm": 3.3918,
+      "componentOriginMm": [
+        24.15,
+        27.35
+      ],
+      "nativeAttributeId": "035f65e4a2761591ee1",
+      "nativeSilkscreenTextId": "aebac8c7cf39116f"
+    },
+    "U6": {
+      "text": "U6",
+      "positionMm": [
+        32.2,
+        10.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2596,
+      "boardEdgeClearanceMm": 9.6636,
+      "componentOriginMm": [
+        32.6,
+        13.0
+      ],
+      "nativeAttributeId": "93f24a0d5897d32eee1",
+      "nativeSilkscreenTextId": "c253ebf2dc3eeb8d"
+    },
+    "U7": {
+      "text": "U7",
+      "positionMm": [
+        25.6,
+        14.4
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.2537,
+      "boardEdgeClearanceMm": 12.8567,
+      "componentOriginMm": [
+        25.0,
+        17.0
+      ],
+      "nativeAttributeId": "5f99367c0e06cfd3ee1",
+      "nativeSilkscreenTextId": "a2a35ae36afd73d1"
+    },
+    "U8": {
+      "text": "U8",
+      "positionMm": [
+        25.2,
+        25.4
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3601,
+      "boardEdgeClearanceMm": 6.9918,
+      "componentOriginMm": [
+        23.7,
+        23.7
+      ],
+      "nativeAttributeId": "6608710dad2f42aaee1",
+      "nativeSilkscreenTextId": "082213842e99adfb"
+    },
+    "Y1": {
+      "text": "Y1",
+      "positionMm": [
+        16.4,
+        30.8
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3836,
+      "boardEdgeClearanceMm": 1.5918,
+      "componentOriginMm": [
+        16.03,
+        28.14
+      ],
+      "nativeAttributeId": "22395efd5d95918dee1",
+      "nativeSilkscreenTextId": "c41803fc9d56b528"
+    }
+  },
+  "otherText": {
+    "legend:RP2040 DEBUG PROBE": {
+      "text": "RP2040 DEBUG PROBE",
+      "positionMm": [
+        35.9,
+        30.89
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 1.0122,
+      "boardEdgeClearanceMm": 1.5018
+    },
+    "legend:BOOT": {
+      "text": "BOOT",
+      "positionMm": [
+        27.0,
+        9.4
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.4137,
+      "boardEdgeClearanceMm": 8.2636
+    },
+    "legend:RESET": {
+      "text": "RESET",
+      "positionMm": [
+        3.3,
+        29.4
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.6918,
+      "boardEdgeClearanceMm": 0.9778
+    },
+    "legend:CORTEX SWD": {
+      "text": "CORTEX SWD",
+      "positionMm": [
+        43.0,
+        22.1
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.3679,
+      "boardEdgeClearanceMm": 5.988
+    },
+    "legend:1": {
+      "text": "1",
+      "positionMm": [
+        41.9,
+        19.05
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 1.3593,
+      "boardEdgeClearanceMm": 11.9101
+    },
+    "legend:TARGET": {
+      "text": "TARGET",
+      "positionMm": [
+        50.2,
+        27.45
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 1.1236,
+      "boardEdgeClearanceMm": 0.8974
+    },
+    "legend:GND": {
+      "text": "GND",
+      "positionMm": [
+        52.65,
+        22.76
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 1.1919,
+      "boardEdgeClearanceMm": 0.8736
+    },
+    "legend:TX": {
+      "text": "TX",
+      "positionMm": [
+        52.65,
+        14.94
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 1.0207,
+      "boardEdgeClearanceMm": 0.468
+    },
+    "legend:RX": {
+      "text": "RX",
+      "positionMm": [
+        52.65,
+        12.4
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.9167,
+      "boardEdgeClearanceMm": 0.468
+    },
+    "legend:RST": {
+      "text": "RST",
+      "positionMm": [
+        47.1,
+        9.71
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.7437,
+      "boardEdgeClearanceMm": 5.524
+    },
+    "legend:SWD": {
+      "text": "SWD",
+      "positionMm": [
+        3.6,
+        23.0
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.6736,
+      "boardEdgeClearanceMm": 2.0906
+    },
+    "legend:VREF": {
+      "text": "VREF",
+      "positionMm": [
+        46.5,
+        24.95
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.7787,
+      "boardEdgeClearanceMm": 5.6287
+    },
+    "legend:DIO": {
+      "text": "DIO",
+      "positionMm": [
+        52.65,
+        20.02
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 1.1925,
+      "boardEdgeClearanceMm": 0.8736
+    },
+    "legend:CLK": {
+      "text": "CLK",
+      "positionMm": [
+        52.65,
+        17.28
+      ],
+      "rotationDeg": 90,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 1.2193,
+      "boardEdgeClearanceMm": 0.8736
+    },
+    "legend:REV B": {
+      "text": "REV B",
+      "positionMm": [
+        43.6,
+        28.75
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 2.872,
+      "boardEdgeClearanceMm": 3.6418
+    },
+    "pin:D5": {
+      "text": "K",
+      "positionMm": [
+        7.4135,
+        25.591
+      ],
+      "rotationDeg": 0,
+      "measuredHeightMm": 1.0846,
+      "strokeMm": 0.16,
+      "exposedCopperClearanceMm": 0.1943,
+      "boardEdgeClearanceMm": 6.8008
+    }
+  },
+  "additionalPin1Marks": [
+    "U1",
+    "U2",
+    "U4",
+    "U5",
+    "U8"
+  ],
+  "leaderGuides": [
+    {
+      "ref": "R10",
+      "widthMm": 0.16,
+      "pointsMm": [
+        [
+          8.174999999999999,
+          13.95
+        ],
+        [
+          9.15,
+          13.95
+        ],
+        [
+          9.299999999999999,
+          14.25
+        ],
+        [
+          9.299999999999999,
+          15.674999999999999
+        ]
+      ]
+    },
+    {
+      "ref": "R3",
+      "widthMm": 0.16,
+      "pointsMm": [
+        [
+          11.924999999999999,
+          15.225
+        ],
+        [
+          11.924999999999999,
+          15.075
+        ]
+      ]
+    },
+    {
+      "ref": "C42",
+      "widthMm": 0.16,
+      "pointsMm": [
+        [
+          8.174999999999999,
+          18.75
+        ],
+        [
+          8.325,
+          18.75
+        ]
+      ]
+    },
+    {
+      "ref": "C48",
+      "widthMm": 0.16,
+      "pointsMm": [
+        [
+          15.299999999999999,
+          14.924999999999999
+        ],
+        [
+          15.0,
+          15.375
+        ]
+      ]
+    },
+    {
+      "ref": "C37",
+      "widthMm": 0.16,
+      "pointsMm": [
+        [
+          20.4,
+          26.099999999999998
+        ],
+        [
+          20.4,
+          25.575
+        ]
+      ]
+    },
+    {
+      "ref": "C38",
+      "widthMm": 0.16,
+      "pointsMm": [
+        [
+          26.55,
+          13.5
+        ],
+        [
+          26.55,
+          14.174999999999999
+        ]
+      ]
+    },
+    {
+      "ref": "R21",
+      "widthMm": 0.16,
+      "pointsMm": [
+        [
+          22.125,
+          22.275
+        ],
+        [
+          20.474999999999998,
+          22.275
+        ],
+        [
+          20.25,
+          21.825
+        ],
+        [
+          20.25,
+          20.625
+        ]
+      ]
+    },
+    {
+      "ref": "C39",
+      "widthMm": 0.16,
+      "pointsMm": [
+        [
+          28.125,
+          23.7
+        ],
+        [
+          27.3,
+          23.7
+        ]
+      ]
+    },
+    {
+      "ref": "C22",
+      "widthMm": 0.16,
+      "pointsMm": [
+        [
+          13.5,
+          26.175
+        ],
+        [
+          12.75,
+          26.175
+        ]
+      ]
+    },
+    {
+      "ref": "R20",
+      "widthMm": 0.16,
+      "pointsMm": [
+        [
+          28.724999999999998,
+          22.575
+        ],
+        [
+          27.3,
+          22.575
+        ]
+      ]
+    },
+    {
+      "ref": "R18",
+      "widthMm": 0.16,
+      "pointsMm": [
+        [
+          19.349999999999998,
+          15.375
+        ],
+        [
+          20.4,
+          16.2
+        ],
+        [
+          20.474999999999998,
+          16.5
+        ]
+      ]
+    }
+  ],
+  "designatorsBetweenSeveralFootprints": [
+    "D5",
+    "R5",
+    "C17",
+    "C31",
+    "R4",
+    "C10",
+    "C14"
+  ]
+}

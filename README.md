@@ -52,6 +52,7 @@ J2 与 J3 为同一组信号的两种接法，使用一根目标线缆。J4 是�
 
 - [实装顶视](previews/assembly-top.png)、[实装斜视](previews/assembly-oblique.png)、[实装底视](previews/assembly-bottom.png)及[逐位号模型和输入文件校验](previews/placement-models.json)。全板元件均在顶面，底视显示实际底层铜形、板孔及通孔件和连接器的焊端。装配工序见分工清单。
 - [嘉立创 EDA 原生工程](eda/DebugProbe.eprj3)、[原理图预览](previews/schematic.svg)、[顶层制造图](previews/top.svg)。
+- 顶层丝印覆盖 66 个元件位号，保留接口和按键文字，补上芯片首脚标记及 D5 阴极标记。密集区的橙色虚线仅显示在位号定位图。移动器件时按报告核对独立位号文字的位置。[密集位号定位图](previews/component-locator.svg) · [逐位号 Gerber 测量](verification/silkscreen.json)
 - [Gerber 与钻孔](fabrication/gerber.zip)、[IPC-D-356A](fabrication/board.356)、[贴片 BOM](assembly/BOM.csv)、[贴片 CPL](assembly/CPL.csv)和[另行装配清单](assembly/separate-process.csv)。CPL 坐标单位为 mm，保留 EDA 导出的朝向。J1 单独审核插座外壳镀槽和定位孔，J2–J4 走通孔装配。盘中孔按树脂填孔及铜盖镀询价，检查钢网开口。[嘉立创盘中孔工艺](https://jlcpcb.com/help/article/via-in-pad-pofv-guide)
 - [原生 DRC](verification/drc.json)、[生产 DFM](verification/dfm.json)、[逐脚接口检查](verification/interface.json)、[装配预检](verification/assembly.json)、[商城库存快照](assembly/stock.json)。原理图与 PCB 的逐脚对照、生产连通性和装配预检已通过。国际公开 SMT 目录的库存和可采购标记见快照，国内工单资格待实际下单页面核实。
 - [叠层参考面检查](verification/plane-copper.json)用生产 Gerber 验证 L2 接地过孔及通孔焊盘连接同一地铜，L3 的 3V3 过孔连接同一供电铜。内层没有信号走线。
