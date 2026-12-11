@@ -36,6 +36,7 @@ J2 与 J3 为同一组信号的两种接法，使用一根目标线缆。J4 是�
 
 - USB VBUS 经 3.3 V 稳压器供探针；VTREF 从目标取样并为转换器的目标侧供电，设计验证范围 1.8–5.0 V。三颗转换器均支持部分掉电隔离。U4 在探针启用后由 GPIO7 开启，U8 的 DIR 在复位时默认接收，U5 保留双电源使能。调试复位使用开漏输出。
 - USB-C CC1 和 CC2 各自使用 5.1 kΩ 下拉；数据线通过低电容 ESD 器件并在 MCU 侧串入 27 Ω。目标端 SWD、UART 和复位串入 22 Ω，在接口侧布置 ESD 防护。
+- D1–D4 统一使用 TI TPD2E2U06QDCKRQ1（C915089）。SC70-3 的 1、2 脚接信号，3 脚接地。工作电压为 5.5 V，每路典型电容为 1.5 pF，IEC 61000-4-2 接触放电额定 ±25 kV。沿用 Rev B 焊盘和布线。[TI 器件手册](https://www.ti.com/lit/ds/symlink/tpd2e2u06-q1.pdf)
 - L1 信号、L2 地、L3 电源、L4 信号。USB 标称差分阻抗为 90 Ω。叠层、参考面和布线截面以生产导出及阻抗报告为准，投产按厂方最终叠层和阻抗条复核。连接器翻转接点、ESD 扇出及芯片焊盘过渡需要首板实测。
 - U4 使用 TXU0101DCKR（C5217868）驱动 SWCLK，U8 使用 SN74LXC1T45DCKR（C5217888）转向 SWDIO，U5 使用 TXU0202DCUR（C5186957）转换两路 UART。J1 为 USB-C 混合安装，J2–J4 为通孔连接器。
 
@@ -49,7 +50,7 @@ J2 与 J3 为同一组信号的两种接法，使用一根目标线缆。J4 是�
 
 ## Rev B 交付与核验
 
-- [实装顶视](previews/assembly-top.png)、[实装斜视](previews/assembly-oblique.png)及[逐位号模型和输入文件校验](previews/placement-models.json)。全板元件均在顶面。预览同时显示 J1 与 J2–J4，实际装配工序见分工清单。
+- [实装顶视](previews/assembly-top.png)、[实装斜视](previews/assembly-oblique.png)、[实装底视](previews/assembly-bottom.png)及[逐位号模型和输入文件校验](previews/placement-models.json)。全板元件均在顶面，底视显示实际底层铜形、板孔及通孔件和连接器的焊端。装配工序见分工清单。
 - [嘉立创 EDA 原生工程](eda/DebugProbe.eprj3)、[原理图预览](previews/schematic.svg)、[顶层制造图](previews/top.svg)。
 - [Gerber 与钻孔](fabrication/gerber.zip)、[IPC-D-356A](fabrication/board.356)、[贴片 BOM](assembly/BOM.csv)、[贴片 CPL](assembly/CPL.csv)和[另行装配清单](assembly/separate-process.csv)。CPL 坐标单位为 mm，保留 EDA 导出的朝向。J1 单独审核插座外壳镀槽和定位孔，J2–J4 走通孔装配。盘中孔按树脂填孔及铜盖镀询价，检查钢网开口。[嘉立创盘中孔工艺](https://jlcpcb.com/help/article/via-in-pad-pofv-guide)
 - [原生 DRC](verification/drc.json)、[生产 DFM](verification/dfm.json)、[逐脚接口检查](verification/interface.json)、[装配预检](verification/assembly.json)、[商城库存快照](assembly/stock.json)。原理图与 PCB 的逐脚对照、生产连通性和装配预检已通过。国际公开 SMT 目录的库存和可采购标记见快照，国内工单资格待实际下单页面核实。

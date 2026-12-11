@@ -2,8 +2,8 @@
   "status": "passed",
   "targetPcb": "937692c7cd3d7cfb",
   "project": "project/DebugProbe.eprj3",
-  "references": 66,
-  "cCodeReferences": 63,
+  "references": 4,
+  "cCodeReferences": 4,
   "nativePinComparison": {
     "status": "passed",
     "schematicRefs": 66,
@@ -19,7 +19,7 @@
     "errors": [],
     "differences": []
   },
-  "baselineErcCount": 0,
+  "baselineErcCount": 3,
   "ercCount": 3,
   "otherErcCount": 0,
   "procurementErcWarnings": [
@@ -359,396 +359,47 @@
   ],
   "drcCount": 0,
   "pcbDesignDataUnchanged": true,
-  "approvedDisplayChanges": {},
-  "parts": {
-    "U1": {
-      "Manufacturer Part": "RP2040",
-      "Manufacturer": "Raspberry Pi",
-      "Supplier Part": "C2040",
-      "Supplier": "LCSC"
-    },
-    "U2": {
-      "Manufacturer Part": "W25Q32JVSSIQ",
-      "Manufacturer": "Winbond Elec",
-      "Supplier Part": "C179173",
-      "Supplier": "LCSC"
-    },
-    "U3": {
-      "Manufacturer Part": "AP2112K-3.3TRG1",
-      "Manufacturer": "Diodes Incorporated",
-      "Supplier Part": "C51118",
-      "Supplier": "LCSC"
-    },
-    "U6": {
-      "Manufacturer Part": "SN74LVC1G14DBVR",
-      "Manufacturer": "Texas Instruments",
-      "Supplier Part": "C7835",
-      "Supplier": "LCSC"
-    },
-    "U7": {
-      "Manufacturer Part": "SN74LVC1G07DBVR",
-      "Manufacturer": "Texas Instruments",
-      "Supplier Part": "C7829",
-      "Supplier": "LCSC"
-    },
-    "Q1": {
-      "Manufacturer Part": "AO3400A",
-      "Manufacturer": "Alpha & Omega Semicon",
-      "Supplier Part": "C20917",
-      "Supplier": "LCSC"
-    },
-    "J1": {
-      "Manufacturer Part": "TYPE-C-31-M-12",
-      "Manufacturer": "Korean Hroparts Elec",
-      "Supplier Part": "C165948",
-      "Supplier": "LCSC"
-    },
-    "J2": {
-      "Manufacturer Part": "FTSH-105-01-L-D-007",
-      "Manufacturer": "Samtec"
-    },
-    "J3": {
-      "Manufacturer Part": "1x07 2.54mm THT male",
-      "Manufacturer": "Generic"
-    },
-    "J4": {
-      "Manufacturer Part": "1x03 2.54mm THT male",
-      "Manufacturer": "Generic"
-    },
-    "Y1": {
-      "Manufacturer Part": "ABM8-272-T3",
-      "Manufacturer": "Abracon LLC",
-      "Supplier Part": "C20625731",
-      "Supplier": "LCSC"
-    },
+  "approvedDisplayChanges": {
     "D1": {
-      "Manufacturer Part": "TPD2E2U06DCKR",
+      "before": "TPD2E2U06DCKR",
+      "after": "TPD2E2U06QDCKRQ1"
+    },
+    "D2": {
+      "before": "TPD2E2U06DCKR",
+      "after": "TPD2E2U06QDCKRQ1"
+    },
+    "D3": {
+      "before": "TPD2E2U06DCKR",
+      "after": "TPD2E2U06QDCKRQ1"
+    },
+    "D4": {
+      "before": "TPD2E2U06DCKR",
+      "after": "TPD2E2U06QDCKRQ1"
+    }
+  },
+  "parts": {
+    "D1": {
+      "Manufacturer Part": "TPD2E2U06QDCKRQ1",
       "Manufacturer": "Texas Instruments",
-      "Supplier Part": "C1855726",
+      "Supplier Part": "C915089",
       "Supplier": "LCSC"
     },
     "D2": {
-      "Manufacturer Part": "TPD2E2U06DCKR",
+      "Manufacturer Part": "TPD2E2U06QDCKRQ1",
       "Manufacturer": "Texas Instruments",
-      "Supplier Part": "C1855726",
+      "Supplier Part": "C915089",
       "Supplier": "LCSC"
     },
     "D3": {
-      "Manufacturer Part": "TPD2E2U06DCKR",
+      "Manufacturer Part": "TPD2E2U06QDCKRQ1",
       "Manufacturer": "Texas Instruments",
-      "Supplier Part": "C1855726",
+      "Supplier Part": "C915089",
       "Supplier": "LCSC"
     },
     "D4": {
-      "Manufacturer Part": "TPD2E2U06DCKR",
+      "Manufacturer Part": "TPD2E2U06QDCKRQ1",
       "Manufacturer": "Texas Instruments",
-      "Supplier Part": "C1855726",
-      "Supplier": "LCSC"
-    },
-    "D5": {
-      "Manufacturer Part": "KT-0603R",
-      "Manufacturer": "Hubei KENTO Elec",
-      "Supplier Part": "C2286",
-      "Supplier": "LCSC"
-    },
-    "SW1": {
-      "Manufacturer Part": "SKQGABE010",
-      "Manufacturer": "ALPSALPINE",
-      "Supplier Part": "C115351",
-      "Supplier": "LCSC"
-    },
-    "SW2": {
-      "Manufacturer Part": "SKQGABE010",
-      "Manufacturer": "ALPSALPINE",
-      "Supplier Part": "C115351",
-      "Supplier": "LCSC"
-    },
-    "C1": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C10": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C22": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C33": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C42": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C48": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C49": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C14": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C15": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C16": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C30": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C31": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C32": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C34": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C35": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C36": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C38": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C37": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C39": {
-      "Manufacturer Part": "CL05B104KO5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C1525",
-      "Supplier": "LCSC"
-    },
-    "C11": {
-      "Manufacturer Part": "CL05A475MP5NRNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C23733",
-      "Supplier": "LCSC"
-    },
-    "C12": {
-      "Manufacturer Part": "CL05A475MP5NRNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C23733",
-      "Supplier": "LCSC"
-    },
-    "C13": {
-      "Manufacturer Part": "CL05A105KA5NQNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C52923",
-      "Supplier": "LCSC"
-    },
-    "C17": {
-      "Manufacturer Part": "CL05C150JB5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C86285",
-      "Supplier": "LCSC"
-    },
-    "C18": {
-      "Manufacturer Part": "CL05C150JB5NNNC",
-      "Manufacturer": "Samsung Electro-Mechanics",
-      "Supplier Part": "C86285",
-      "Supplier": "LCSC"
-    },
-    "R1": {
-      "Manufacturer Part": "0402WGF5101TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25905",
-      "Supplier": "LCSC"
-    },
-    "R2": {
-      "Manufacturer Part": "0402WGF5101TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25905",
-      "Supplier": "LCSC"
-    },
-    "R3": {
-      "Manufacturer Part": "0402WGF2700TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25099",
-      "Supplier": "LCSC"
-    },
-    "R4": {
-      "Manufacturer Part": "0402WGF2700TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25099",
-      "Supplier": "LCSC"
-    },
-    "R5": {
-      "Manufacturer Part": "0402WGF1001TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C11702",
-      "Supplier": "LCSC"
-    },
-    "R6": {
-      "Manufacturer Part": "0402WGF1001TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C11702",
-      "Supplier": "LCSC"
-    },
-    "R9": {
-      "Manufacturer Part": "0402WGF1001TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C11702",
-      "Supplier": "LCSC"
-    },
-    "R7": {
-      "Manufacturer Part": "0402WGF1002TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25744",
-      "Supplier": "LCSC"
-    },
-    "R8": {
-      "Manufacturer Part": "0402WGF1002TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25744",
-      "Supplier": "LCSC"
-    },
-    "R10": {
-      "Manufacturer Part": "0402WGF100KTCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25086",
-      "Supplier": "LCSC"
-    },
-    "R11": {
-      "Manufacturer Part": "0402WGF2200TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25091",
-      "Supplier": "LCSC"
-    },
-    "R12": {
-      "Manufacturer Part": "0402WGF2200TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25091",
-      "Supplier": "LCSC"
-    },
-    "R13": {
-      "Manufacturer Part": "0402WGF2200TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25091",
-      "Supplier": "LCSC"
-    },
-    "R14": {
-      "Manufacturer Part": "0402WGF2200TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25091",
-      "Supplier": "LCSC"
-    },
-    "R15": {
-      "Manufacturer Part": "0402WGF2200TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25091",
-      "Supplier": "LCSC"
-    },
-    "R16": {
-      "Manufacturer Part": "0402WGF4702TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25792",
-      "Supplier": "LCSC"
-    },
-    "R17": {
-      "Manufacturer Part": "0402WGF4702TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25792",
-      "Supplier": "LCSC"
-    },
-    "R18": {
-      "Manufacturer Part": "0402WGF4702TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25792",
-      "Supplier": "LCSC"
-    },
-    "R19": {
-      "Manufacturer Part": "0402WGF1003TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25741",
-      "Supplier": "LCSC"
-    },
-    "R20": {
-      "Manufacturer Part": "0402WGF1003TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25741",
-      "Supplier": "LCSC"
-    },
-    "R21": {
-      "Manufacturer Part": "0402WGF1003TCE",
-      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
-      "Supplier Part": "C25741",
-      "Supplier": "LCSC"
-    },
-    "U4": {
-      "Manufacturer Part": "TXU0101DCKR",
-      "Manufacturer": "Texas Instruments",
-      "Supplier Part": "C5217868",
-      "Supplier": "LCSC"
-    },
-    "U5": {
-      "Manufacturer Part": "TXU0202DCUR",
-      "Manufacturer": "Texas Instruments",
-      "Supplier Part": "C5186957",
-      "Supplier": "LCSC"
-    },
-    "U8": {
-      "Manufacturer Part": "SN74LXC1T45DCKR",
-      "Manufacturer": "Texas Instruments",
-      "Supplier Part": "C5217888",
+      "Supplier Part": "C915089",
       "Supplier": "LCSC"
     }
   }

@@ -120,10 +120,10 @@
   {
     "mount": "smd",
     "manufacturer": "Texas Instruments",
-    "mpn": "TPD2E2U06DCKR",
-    "boardValue": "TPD2E2U06DCKR",
+    "mpn": "TPD2E2U06QDCKRQ1",
+    "boardValue": "TPD2E2U06QDCKRQ1",
     "boardFootprint": "SOT-323_SC-70",
-    "code": "C1855726",
+    "code": "C915089",
     "references": [
       "D1",
       "D2",

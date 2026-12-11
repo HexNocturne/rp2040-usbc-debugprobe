@@ -1,9 +1,9 @@
 {
   "inputsSha256": {
-    "BOM.csv": "249a5b0019f8149d635eeef4cbe1f6b1af998c8b45781894d21e6a280b7ddf37",
-    "CPL.csv": "bdf47924a9bdb85e6064c1219a98b76e634df9d60119bb14cc590d6318428c14",
-    "gerber.zip": "1910ec8cc24cffb3d6289aa5b15744d2f41ebf1152c21eb6c30a84689df9e648",
-    "board.356": "f25bcb45cb8966c229eb3b4abeb32ffd0539ea92844d48201cfdc16debe28992"
+    "BOM.csv": "156f72bff2a0967e5f7c6c26aeb233869ae64fa92c3fd3924d7bef618b484f8f",
+    "CPL.csv": "80adda87b31033e356f3f4a4b382886869f65467d8109171333379e30f7619c6",
+    "gerber.zip": "f821b8e183ed3fb5481804719315ec6f98b68abda123a8306abd1ece66ac9a82",
+    "board.356": "445cc104ad1d15b3636e4b80779416d807f7e5b518f1eb09e18847471a24179b"
   },
   "placedReferences": 66,
   "nativeIpcPadChecks": 258,
@@ -962,13 +962,13 @@
       "maxIpcOffsetMm": 0.0
     },
     "D4": {
-      "code": "C1855726",
+      "code": "C915089",
       "mount": "smd",
       "provider": "JLCEDA SKU-linked 3D asset",
-      "source": "https://modules.easyeda.com/3dmodel/00b27d59cda749e29c8c8e513111fee3",
-      "catalogModel": "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL",
-      "sourceSha256": "c24d37ae061693e0de70fbeb9b6d1ee94d9f764beabc5f85764346747b1b1b77",
-      "angleDeg": 0.0,
+      "source": "https://modules.easyeda.com/3dmodel/19dc2871ee574059bf1d702d571be265",
+      "catalogModel": "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BR",
+      "sourceSha256": "73beade71eff28ba394af7c68d7caeb482e72dc1fc1871e6e406cd63bc11c811",
+      "angleDeg": 180.0,
       "nativePadMatches": 3,
       "padCenterFitRmsMm": 0.0587,
       "modelOffsetMm": [
@@ -984,13 +984,13 @@
       "maxIpcOffsetMm": 0.0
     },
     "D3": {
-      "code": "C1855726",
+      "code": "C915089",
       "mount": "smd",
       "provider": "JLCEDA SKU-linked 3D asset",
-      "source": "https://modules.easyeda.com/3dmodel/00b27d59cda749e29c8c8e513111fee3",
-      "catalogModel": "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL",
-      "sourceSha256": "c24d37ae061693e0de70fbeb9b6d1ee94d9f764beabc5f85764346747b1b1b77",
-      "angleDeg": 0.0,
+      "source": "https://modules.easyeda.com/3dmodel/19dc2871ee574059bf1d702d571be265",
+      "catalogModel": "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BR",
+      "sourceSha256": "73beade71eff28ba394af7c68d7caeb482e72dc1fc1871e6e406cd63bc11c811",
+      "angleDeg": 180.0,
       "nativePadMatches": 3,
       "padCenterFitRmsMm": 0.0587,
       "modelOffsetMm": [
@@ -1006,18 +1006,18 @@
       "maxIpcOffsetMm": 0.0
     },
     "D2": {
-      "code": "C1855726",
+      "code": "C915089",
       "mount": "smd",
       "provider": "JLCEDA SKU-linked 3D asset",
-      "source": "https://modules.easyeda.com/3dmodel/00b27d59cda749e29c8c8e513111fee3",
-      "catalogModel": "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL",
-      "sourceSha256": "c24d37ae061693e0de70fbeb9b6d1ee94d9f764beabc5f85764346747b1b1b77",
-      "angleDeg": 0.0,
+      "source": "https://modules.easyeda.com/3dmodel/19dc2871ee574059bf1d702d571be265",
+      "catalogModel": "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BR",
+      "sourceSha256": "73beade71eff28ba394af7c68d7caeb482e72dc1fc1871e6e406cd63bc11c811",
+      "angleDeg": 180.0,
       "nativePadMatches": 3,
       "padCenterFitRmsMm": 0.0587,
       "modelOffsetMm": [
         0.0208,
-        0.0004
+        0.0003
       ],
       "placementMm": [
         38.5,
@@ -1028,13 +1028,13 @@
       "maxIpcOffsetMm": 0.0
     },
     "D1": {
-      "code": "C1855726",
+      "code": "C915089",
       "mount": "smd",
       "provider": "JLCEDA SKU-linked 3D asset",
-      "source": "https://modules.easyeda.com/3dmodel/00b27d59cda749e29c8c8e513111fee3",
-      "catalogModel": "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL",
-      "sourceSha256": "c24d37ae061693e0de70fbeb9b6d1ee94d9f764beabc5f85764346747b1b1b77",
-      "angleDeg": 90.0,
+      "source": "https://modules.easyeda.com/3dmodel/19dc2871ee574059bf1d702d571be265",
+      "catalogModel": "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BR",
+      "sourceSha256": "73beade71eff28ba394af7c68d7caeb482e72dc1fc1871e6e406cd63bc11c811",
+      "angleDeg": 270.0,
       "nativePadMatches": 3,
       "padCenterFitRmsMm": 0.0587,
       "modelOffsetMm": [
