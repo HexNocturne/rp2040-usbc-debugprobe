@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "projectId": "3b60a61b7aa248ffcfa0695b75e6c57c373f6d2d4e1146264e4586f8838cc911",
+  "projectId": "4e053e21b78890c76619da87bf4202cb846083a4f7def1de15e1b8e7b961877a",
   "components": {
     "probe_R19": {
       "props": {
@@ -2536,170 +2536,6 @@
       },
       "altLibs": {}
     },
-    "probe_U5": {
-      "props": {
-        "Footprint": "076c64c0f8c1a93c",
-        "Designator": "U5",
-        "Value": "NLSX4373MUTAG",
-        "Name": "NLSX4373MUTAG",
-        "Add into BOM": "yes",
-        "Unique ID": "probe_U5",
-        "Channel ID": "$1I5",
-        "Supplier Part": "C604194",
-        "Supplier": "LCSC",
-        "Manufacturer Part": "NLSX4373MUTAG",
-        "Manufacturer": "onsemi",
-        "DeviceName": "NLSX4373MUTAG",
-        "FootprintName": "OnSemi_UDFN-8_1.2x1.8mm_P0.4mm",
-        "Device": "c7e515a5b94d48de",
-        "Group ID": "",
-        "Reuse Block": "",
-        "PCB Layer": "TopLayer",
-        "Convert to PCB": "yes"
-      },
-      "footprintAttrKeys": [],
-      "pinInfoMap": {
-        "1": {
-          "name": "",
-          "number": "1",
-          "net": "3V3",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "2": {
-          "name": "",
-          "number": "2",
-          "net": "UART_TX_LOCAL",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "3": {
-          "name": "",
-          "number": "3",
-          "net": "UART_RX_LOCAL",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "4": {
-          "name": "",
-          "number": "4",
-          "net": "XLAT_EN",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "5": {
-          "name": "",
-          "number": "5",
-          "net": "GND",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "6": {
-          "name": "",
-          "number": "6",
-          "net": "UART_RX_XLAT",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "7": {
-          "name": "",
-          "number": "7",
-          "net": "UART_TX_XLAT",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "8": {
-          "name": "",
-          "number": "8",
-          "net": "VTREF",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        }
-      },
-      "altLibs": {}
-    },
-    "probe_U4": {
-      "props": {
-        "Footprint": "076c64c0f8c1a93c",
-        "Designator": "U4",
-        "Value": "NLSX4373MUTAG",
-        "Name": "NLSX4373MUTAG",
-        "Add into BOM": "yes",
-        "Unique ID": "probe_U4",
-        "Channel ID": "$1I4",
-        "Supplier Part": "C604194",
-        "Supplier": "LCSC",
-        "Manufacturer Part": "NLSX4373MUTAG",
-        "Manufacturer": "onsemi",
-        "DeviceName": "NLSX4373MUTAG",
-        "FootprintName": "OnSemi_UDFN-8_1.2x1.8mm_P0.4mm",
-        "Device": "2a342f711b21d1cb",
-        "Group ID": "",
-        "Reuse Block": "",
-        "PCB Layer": "TopLayer",
-        "Convert to PCB": "yes"
-      },
-      "footprintAttrKeys": [],
-      "pinInfoMap": {
-        "1": {
-          "name": "",
-          "number": "1",
-          "net": "3V3",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "2": {
-          "name": "",
-          "number": "2",
-          "net": "SWCLK_LOCAL",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "3": {
-          "name": "",
-          "number": "3",
-          "net": "SWDIO_LOCAL",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "4": {
-          "name": "",
-          "number": "4",
-          "net": "XLAT_EN",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "5": {
-          "name": "",
-          "number": "5",
-          "net": "GND",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "6": {
-          "name": "",
-          "number": "6",
-          "net": "SWDIO_XLAT",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "7": {
-          "name": "",
-          "number": "7",
-          "net": "SWCLK_XLAT",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        },
-        "8": {
-          "name": "",
-          "number": "8",
-          "net": "VTREF",
-          "pinClass": "",
-          "pinDifferentialPairClass": ""
-        }
-      },
-      "altLibs": {}
-    },
     "probe_U3": {
       "props": {
         "Footprint": "4e6e4a30fc43287f",
@@ -2918,14 +2754,14 @@
         "8": {
           "name": "",
           "number": "8",
-          "net": "",
+          "net": "SWDIO_DIR",
           "pinClass": "",
           "pinDifferentialPairClass": ""
         },
         "9": {
           "name": "",
           "number": "9",
-          "net": "",
+          "net": "SWCLK_OE",
           "pinClass": "",
           "pinDifferentialPairClass": ""
         },
@@ -3267,6 +3103,384 @@
         }
       },
       "altLibs": {}
+    },
+    "probe_C37": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C37",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C37",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I63",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "4e60bbaefcae0612",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_C39": {
+      "props": {
+        "Footprint": "8cf8260ab6e10907",
+        "Designator": "C39",
+        "Value": "100nF",
+        "Name": "100nF",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_C39",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I64",
+        "Supplier Part": "C1525",
+        "Manufacturer Part": "CL05B104KO5NNNC",
+        "Supplier": "LCSC",
+        "Manufacturer": "Samsung Electro-Mechanics",
+        "DeviceName": "100nF",
+        "FootprintName": "C_0402_1005Metric",
+        "Device": "4475b362657d68d5",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R20": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R20",
+        "Value": "100k",
+        "Name": "100k",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R20",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I65",
+        "Manufacturer Part": "0402WGF1003TCE",
+        "Supplier Part": "C25741",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "100k",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "ba8423f05184aa87",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SWDIO_DIR",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_R21": {
+      "props": {
+        "Footprint": "15c1c4e2966bd33d",
+        "Designator": "R21",
+        "Value": "100k",
+        "Name": "100k",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_R21",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I66",
+        "Manufacturer Part": "0402WGF1003TCE",
+        "Supplier Part": "C25741",
+        "Supplier": "LCSC",
+        "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+        "DeviceName": "100k",
+        "FootprintName": "R_0402_1005Metric",
+        "Device": "a509c3e6d23bd3a2",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "SWCLK_OE",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_U4": {
+      "props": {
+        "Footprint": "6fa0038d1f823f73",
+        "Designator": "U4",
+        "Value": "TXU0101DCKR",
+        "Name": "TXU0101DCKR",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_U4",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I4",
+        "Supplier Part": "C5217868",
+        "Supplier": "LCSC",
+        "Manufacturer": "Texas Instruments",
+        "Manufacturer Part": "TXU0101DCKR",
+        "DeviceName": "TXU0101DCKR",
+        "FootprintName": "SOT-363_SC-70-6",
+        "Device": "db03648ebf316d1c",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "SWCLK_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "SWCLK_XLAT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "SWCLK_OE",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_U5": {
+      "props": {
+        "Footprint": "a7ba9ba2e6a40829",
+        "Designator": "U5",
+        "Value": "TXU0202DCUR",
+        "Name": "TXU0202DCUR",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_U5",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I5",
+        "Supplier Part": "C5186957",
+        "Supplier": "LCSC",
+        "Manufacturer": "Texas Instruments",
+        "Manufacturer Part": "TXU0202DCUR",
+        "DeviceName": "TXU0202DCUR",
+        "FootprintName": "VSSOP-8_2.3x2mm_P0.5mm",
+        "Device": "d7f398f65612d536",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "UART_RX_XLAT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "UART_RX_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "UART_TX_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "XLAT_EN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "UART_TX_XLAT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "probe_U8": {
+      "props": {
+        "Footprint": "6fa0038d1f823f73",
+        "Designator": "U8",
+        "Value": "SN74LXC1T45DCKR",
+        "Name": "SN74LXC1T45DCKR",
+        "Add into BOM": "yes",
+        "Unique ID": "probe_U8",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I62",
+        "Supplier Part": "C5217888",
+        "Supplier": "LCSC",
+        "Manufacturer Part": "SN74LXC1T45DCKR",
+        "Manufacturer": "Texas Instruments",
+        "DeviceName": "SN74LXC1T45DCKR",
+        "FootprintName": "SOT-363_SC-70-6",
+        "Device": "cd51942d3cf563df",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "SWDIO_LOCAL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "SWDIO_XLAT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "SWDIO_DIR",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "VTREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
     }
   },
   "designRule": {
@@ -3545,6 +3759,18 @@
       },
       "USB_DM_PHY": {
         "net": "USB_DM_PHY",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SWCLK_OE": {
+        "net": "SWCLK_OE",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SWDIO_DIR": {
+        "net": "SWDIO_DIR",
         "ruleMap": {
           "TrackPhysics": ""
         }

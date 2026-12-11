@@ -1,0 +1,308 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 6a9060a..b6a8c2e 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -2,6 +2,10 @@ cmake_minimum_required(VERSION 3.12)
+ 
+ # build for the Raspberry Pi Debug Probe by default
+ set(PICO_BOARD debug_probe CACHE STRING "Board type")
++option(PROBE_REVB "Build for the RP2040 USB-C DebugProbe Rev B" OFF)
++if(PROBE_REVB AND NOT PICO_BOARD STREQUAL "pico")
++    message(FATAL_ERROR "PROBE_REVB requires PICO_BOARD=pico")
++endif()
+ 
+ set(CMAKE_BUILD_TYPE RelWithDebInfo)
+ 
+@@ -43,6 +47,10 @@ target_include_directories(debugprobe PRIVATE
+ target_compile_options(debugprobe PRIVATE -Wall)
+ 
+ pico_generate_pio_header(debugprobe ${CMAKE_CURRENT_LIST_DIR}/src/probe.pio)
++if(PROBE_REVB)
++    pico_generate_pio_header(debugprobe ${CMAKE_CURRENT_LIST_DIR}/src/probe_revb.pio)
++    target_compile_definitions(debugprobe PRIVATE PROBE_REVB=1)
++endif()
+ pico_generate_pio_header(debugprobe ${CMAKE_CURRENT_LIST_DIR}/src/probe_oen.pio)
+ pico_generate_pio_header(debugprobe ${CMAKE_CURRENT_LIST_DIR}/src/autobaud.pio)
+ 
+@@ -65,7 +73,11 @@ target_compile_definitions (debugprobe PRIVATE
+     PICO_ENABLE_USB_RESET_VIA_VENDOR_INTERFACE=1
+ )
+ 
+-if (NOT PICO_BOARD STREQUAL "debug_probe")
++if (PROBE_REVB)
++    # Pico SDK stdio UART would claim GPIO1, the open-drain target reset.
++    pico_enable_stdio_uart(debugprobe 0)
++    set_target_properties(debugprobe PROPERTIES OUTPUT_NAME debugprobe_revb)
++elseif (NOT PICO_BOARD STREQUAL "debug_probe")
+     set_target_properties(debugprobe PROPERTIES
+         OUTPUT_NAME "debugprobe_on_${PICO_BOARD}"
+     )
+diff --git a/get-version.sh b/get-version.sh
+index 535d91f..82d73ce 100755
+--- a/get-version.sh
++++ b/get-version.sh
+@@ -1,7 +1,8 @@
+ #!/bin/sh
+-if command -v git &>/dev/null
++SOURCE_DIR=$(dirname "$0")
++if command -v git >/dev/null 2>&1
+ then
+-    VERSION=$(git describe --exact-match --tags 2> /dev/null || git rev-parse --short HEAD)   
++    VERSION=$(git -C "$SOURCE_DIR" describe --exact-match --tags 2>/dev/null || git -C "$SOURCE_DIR" rev-parse --short HEAD)   
+ else
+     VERSION="unknown"
+ fi
+diff --git a/include/board_pico_config.h b/include/board_pico_config.h
+index f732fb7..f04e0c6 100644
+--- a/include/board_pico_config.h
++++ b/include/board_pico_config.h
+@@ -45,6 +45,12 @@
+ 
+ #define PROBE_USB_CONNECTED_LED 25
+ 
++#ifdef PROBE_REVB
++#define PROBE_PIN_SWDIO_DIR 6
++#define PROBE_PIN_SWCLK_OE 7
++#define PROBE_PRODUCT_STRING "RP2040 USB-C DebugProbe Rev B (CMSIS-DAP)"
++#else
+ #define PROBE_PRODUCT_STRING "Debugprobe on Pico (CMSIS-DAP)"
++#endif
+ 
+ #endif
+diff --git a/src/main.c b/src/main.c
+index 03bf0cb..9c2f6a6 100644
+--- a/src/main.c
++++ b/src/main.c
+@@ -152,7 +152,9 @@ int main(void) {
+     usb_serial_init();
+     cdc_uart_init();
+     tusb_init();
++#ifndef PROBE_REVB
+     stdio_uart_init();
++#endif
+ 
+     DAP_Setup();
+ 
+diff --git a/src/probe.c b/src/probe.c
+index dbe0ea8..605f185 100644
+--- a/src/probe.c
++++ b/src/probe.c
+@@ -59,6 +59,11 @@ struct _probe {
+ static struct _probe probe;
+ 
+ void probe_set_swclk_freq(uint freq_khz) {
++#ifdef PROBE_REVB
++        // Keep the first hardware revision within its selected first-board timing range.
++        if (freq_khz > 1000)
++            freq_khz = 1000;
++#endif
+         uint clk_sys_freq_khz = clock_get_hz(clk_sys) / 1000;
+         probe_info("Set swclk freq %dKHz sysclk %dkHz\n", freq_khz, clk_sys_freq_khz);
+         // Round up (otherwise fast swclks get faster)
+@@ -101,7 +106,13 @@ static inline uint32_t fmt_probe_command(uint bit_count, bool out_en, probe_pio_
+         cmd == CMD_SKIP       ? probe.offset + probe_offset_get_next_cmd :
+         cmd == CMD_TURNAROUND ? probe.offset + probe_offset_turnaround_cmd :
+                                 probe.offset + probe_offset_read_cmd;
++#ifdef PROBE_REVB
++    // PIO consumes the direction for the branch, then again for OUT PINDIRS.
++    return ((bit_count - 1) & 0xff) | ((uint)out_en << 8) |
++           ((uint)out_en << 9) | (cmd_addr << 10);
++#else
+     return ((bit_count - 1) & 0xff) | ((uint)out_en << 8) | (cmd_addr << 9);
++#endif
+ }
+ 
+ void probe_write_bits(uint bit_count, uint32_t data_byte) {
+@@ -157,6 +168,9 @@ void probe_init() {
+         pio_sm_config sm_config = probe_program_get_default_config(offset);
+         probe_sm_init(&sm_config);
+         pio_sm_init(pio0, PROBE_SM, offset, &sm_config);
++#ifdef PROBE_REVB
++        probe_start_pins();
++#endif
+ 
+         // Set up divisor
+         probe_set_swclk_freq(1000);
+@@ -164,6 +178,9 @@ void probe_init() {
+         // Jump SM to command dispatch routine, and enable it
+         pio_sm_exec(pio0, PROBE_SM, offset + probe_offset_get_next_cmd);
+         pio_sm_set_enabled(pio0, PROBE_SM, 1);
++#ifdef PROBE_REVB
++        gpio_put(PROBE_PIN_SWCLK_OE, true);
++#endif
+         probe.initted = 1;
+     }
+ }
+@@ -172,6 +189,9 @@ void probe_deinit(void)
+ {
+   if (probe.initted) {
+     probe_read_mode();
++#ifdef PROBE_REVB
++    gpio_put(PROBE_PIN_SWCLK_OE, false);
++#endif
+     pio_sm_set_enabled(pio0, PROBE_SM, 0);
+     pio_remove_program(pio0, &probe_program, probe.offset);
+ 
+diff --git a/src/probe.h b/src/probe.h
+index 76c12c8..cfbd343 100644
+--- a/src/probe.h
++++ b/src/probe.h
+@@ -26,7 +26,9 @@
+ #ifndef PROBE_H_
+ #define PROBE_H_
+ 
+-#if defined(PROBE_IO_RAW) || defined(PROBE_IO_SWDI)
++#if defined(PROBE_REVB)
++#include "probe_revb.pio.h"
++#elif defined(PROBE_IO_RAW) || defined(PROBE_IO_SWDI)
+ #include "probe.pio.h"
+ #endif
+ 
+diff --git a/src/probe_config.c b/src/probe_config.c
+index 88c48f3..40dba71 100644
+--- a/src/probe_config.c
++++ b/src/probe_config.c
+@@ -21,6 +21,11 @@ void bi_decl_config()
+     bi_decl(bi_1pin_with_name(PROBE_PIN_SWDIO, "PROBE SWDIO"));
+ #endif
+ 
++#ifdef PROBE_REVB
++    bi_decl(bi_1pin_with_name(PROBE_PIN_SWDIO_DIR, "PROBE SWDIO DIR"));
++    bi_decl(bi_1pin_with_name(PROBE_PIN_SWCLK_OE, "PROBE SWCLK OE"));
++#endif
++
+ #ifdef PROBE_PIN_SWDI
+     bi_decl(bi_1pin_with_name(PROBE_PIN_SWDI, "PROBE SWDI"));
+ #endif
+diff --git a/src/probe_revb.pio b/src/probe_revb.pio
+new file mode 100644
+index 0000000..69d0fb3
+--- /dev/null
++++ b/src/probe_revb.pio
+@@ -0,0 +1,126 @@
++/*
++ * The MIT License (MIT)
++ *
++ * Copyright (c) 2021-2023 Raspberry Pi (Trading) Ltd.
++ *
++ * Permission is hereby granted, free of charge, to any person obtaining a copy
++ * of this software and associated documentation files (the "Software"), to deal
++ * in the Software without restriction, including without limitation the rights
++ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
++ * copies of the Software, and to permit persons to whom the Software is
++ * furnished to do so, subject to the following conditions:
++ *
++ * The above copyright notice and this permission notice shall be included in
++ * all copies or substantial portions of the Software.
++ *
++ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
++ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
++ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
++ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
++ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
++ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
++ * THE SOFTWARE.
++ *
++ */
++
++// Rev B uses a DIR-controlled translator with independent SWCLK output enable.
++// Command format: bits 7:0 = bit count - 1, 8:9 = duplicated write enable,
++// 14:10 = command address. SWCLK remains low during the direction guard time.
++.program probe
++.side_set 1 opt
++
++public turnaround_cmd:
++    pull                                   ; Consume the legacy dummy TX word
++turnaround_bitloop:
++    nop                       [1] side 0
++    jmp x-- turnaround_bitloop [1] side 1
++    jmp get_next_cmd
++
++public write_cmd:
++    pull
++write_bitloop:
++    out pins, 1               [1] side 0
++    jmp x-- write_bitloop     [1] side 1
++
++.wrap_target
++public get_next_cmd:
++    pull                          side 0
++    out x, 8
++    out y, 1
++    jmp !y receive
++    set pins, 1               [2]          ; Release translator A before RP2040 drives
++    out pindirs, 1
++    out pc, 5
++receive:
++    out pindirs, 1            [1]          ; Release RP2040 before translator drives A
++    set pins, 0               [2]
++    out pc, 5
++
++read_bitloop:
++    nop
++public read_cmd:
++    in pins, 1                [1] side 1
++    jmp x-- read_bitloop          side 0
++    push
++.wrap
++
++% c-sdk {
++
++static inline void probe_gpio_init()
++{
++#if defined(PROBE_PIN_RESET)
++    // Target reset pin: pull up, input to emulate open drain pin
++    gpio_pull_up(PROBE_PIN_RESET);
++    // gpio_init will leave the pin cleared and set as input
++    gpio_init(PROBE_PIN_RESET);
++#endif
++    // Funcsel pins
++    gpio_init(PROBE_PIN_SWCLK_OE);
++    gpio_put(PROBE_PIN_SWCLK_OE, false);
++    gpio_set_dir(PROBE_PIN_SWCLK_OE, GPIO_OUT);
++    pio_gpio_init(pio0, PROBE_PIN_SWDIO_DIR);
++    pio_gpio_init(pio0, PROBE_PIN_SWCLK);
++    pio_gpio_init(pio0, PROBE_PIN_SWDIO);
++    // Make sure SWDIO has a pullup on it. Idle state is high
++    gpio_pull_up(PROBE_PIN_SWDIO);
++}
++
++// DAP interface says all pins have to be High-Z when disabled
++static inline void probe_gpio_deinit()
++{
++#if defined(PROBE_PIN_RESET)
++	gpio_deinit(PROBE_PIN_RESET);
++	gpio_disable_pulls(PROBE_PIN_RESET);
++#endif
++    gpio_deinit(PROBE_PIN_SWCLK_OE);
++    gpio_deinit(PROBE_PIN_SWDIO_DIR);
++    gpio_deinit(PROBE_PIN_SWCLK);
++	gpio_disable_pulls(PROBE_PIN_SWCLK);
++	gpio_deinit(PROBE_PIN_SWDIO);
++	gpio_disable_pulls(PROBE_PIN_SWDIO);
++}
++
++static inline void probe_sm_init(pio_sm_config* sm_config) {
++
++    // Set SWCLK as a sideset pin
++    sm_config_set_sideset_pins(sm_config, PROBE_PIN_SWCLK);
++
++    // Set SWDIO offset
++    sm_config_set_out_pins(sm_config, PROBE_PIN_SWDIO, 1);
++    sm_config_set_set_pins(sm_config, PROBE_PIN_SWDIO_DIR, 1);
++    sm_config_set_in_pins(sm_config, PROBE_PIN_SWDIO);
++
++    // shift output right, autopull off, autopull threshold
++    sm_config_set_out_shift(sm_config, true, false, 0);
++    // shift input right as swd data is lsb first, autopush off
++    sm_config_set_in_shift(sm_config, true, false, 0);
++}
++
++static inline void probe_start_pins(void) {
++    const uint32_t outputs = (1u << PROBE_PIN_SWCLK) | (1u << PROBE_PIN_SWDIO_DIR);
++    const uint32_t swdio = 1u << PROBE_PIN_SWDIO;
++    pio_sm_set_pins_with_mask(pio0, PROBE_SM, swdio, outputs | swdio);
++    pio_sm_set_pindirs_with_mask(pio0, PROBE_SM, outputs, outputs | swdio);
++}
++
++%}

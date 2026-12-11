@@ -1,8 +1,8 @@
 {
   "documentUuid": "937692c7cd3d7cfb",
-  "boardComponents": 61,
-  "bomReferences": 61,
-  "placementReferences": 61,
+  "boardComponents": 66,
+  "bomReferences": 66,
+  "placementReferences": 66,
   "mechanicalAnchorsChecked": 3,
   "placementMount": {
     "smd": [
@@ -24,7 +24,9 @@
       "C34",
       "C35",
       "C36",
+      "C37",
       "C38",
+      "C39",
       "C42",
       "C48",
       "C49",
@@ -46,6 +48,8 @@
       "R18",
       "R19",
       "R2",
+      "R20",
+      "R21",
       "R3",
       "R4",
       "R5",
@@ -62,6 +66,7 @@
       "U5",
       "U6",
       "U7",
+      "U8",
       "Y1"
     ],
     "mixedMount": [
@@ -238,9 +243,9 @@
     "unit": "mil"
   },
   "sha256": {
-    "BOM.tsv": "3ca5de902ecb68306ca76bc4121e193aee40ac64d656af543bd4500f4d1e405f",
-    "CPL.tsv": "e9bcf007f1f157f530697dd8f6d84e9ba49e52a70a34101cf33ee18334384095",
-    "gerber.zip": "8818de53e5944483cea0ecb46e8ae9486d8ac65a305928bccbaa6824b7975e52",
-    "board.356": "43862459fc167c55b805eb06f6da7483827074ddb0f7c3cd7c11ba42ec76a5f7"
+    "BOM.tsv": "9660df0c62bbcb2509fe40db7637cb40d1359157f4bed447b84a60009442b841",
+    "CPL.tsv": "558fa11946439000b0c22bc3c718042890850f3754de0e6ae5d512b149b3cdf0",
+    "gerber.zip": "530c4d5f02975789ac8a8698ffb1deb974cb232e99fb02064e7fa98852a61056",
+    "board.356": "4adcc7786ad9b4f127d6f0286d3ea6d0ee5a172b79393561b6baf36f980605a8"
   }
 }

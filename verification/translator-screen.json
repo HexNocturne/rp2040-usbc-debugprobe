@@ -1,0 +1,122 @@
+{
+  "status": "passed",
+  "scope": "native pin identity plus datasheet static model and compiled PIO replay",
+  "nativeBindings": {
+    "U4": {
+      "mpn": "TXU0101DCKR",
+      "catalogPart": "C5217868",
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "SWCLK_LOCAL",
+        "4": "SWCLK_XLAT",
+        "5": "SWCLK_OE",
+        "6": "VTREF"
+      }
+    },
+    "U5": {
+      "mpn": "TXU0202DCUR",
+      "catalogPart": "C5186957",
+      "pins": {
+        "1": "UART_RX_XLAT",
+        "2": "GND",
+        "3": "3V3",
+        "4": "UART_RX_LOCAL",
+        "5": "UART_TX_LOCAL",
+        "6": "XLAT_EN",
+        "7": "VTREF",
+        "8": "UART_TX_XLAT"
+      }
+    },
+    "U8": {
+      "mpn": "SN74LXC1T45DCKR",
+      "catalogPart": "C5217888",
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "SWDIO_LOCAL",
+        "4": "SWDIO_XLAT",
+        "5": "SWDIO_DIR",
+        "6": "VTREF"
+      }
+    }
+  },
+  "staticCorners": [
+    {
+      "vtrefV": 1.8,
+      "minimumReceiverHighV": 1.6978,
+      "maximumReceiverLowV": 0.1022,
+      "highNoiseMarginV": 0.4378,
+      "lowNoiseMarginV": 0.4378
+    },
+    {
+      "vtrefV": 2.5,
+      "minimumReceiverHighV": 2.3978,
+      "maximumReceiverLowV": 0.1022,
+      "highNoiseMarginV": 0.6478,
+      "lowNoiseMarginV": 0.6478
+    },
+    {
+      "vtrefV": 3.3,
+      "minimumReceiverHighV": 3.1978,
+      "maximumReceiverLowV": 0.1022,
+      "highNoiseMarginV": 0.8878,
+      "lowNoiseMarginV": 0.8878
+    },
+    {
+      "vtrefV": 5.0,
+      "minimumReceiverHighV": 4.8978,
+      "maximumReceiverLowV": 0.1022,
+      "highNoiseMarginV": 1.3978,
+      "lowNoiseMarginV": 1.3978
+    }
+  ],
+  "staticAssumptions": {
+    "receivingLogic": "CMOS VIH <= 0.7*VDD and VIL >= 0.3*VDD",
+    "nominalProbeSupplyV": 3.3,
+    "maximumOutputDcLoadUa": 100,
+    "dampingResistorOhms": 22,
+    "datasheetMinimumVohBelowRailV": 0.1,
+    "datasheetMaximumVolV": 0.1
+  },
+  "isolation": {
+    "cases": [
+      {
+        "missingRail": "3V3",
+        "offCondition": "0 V",
+        "outputs": "high impedance at steady state"
+      },
+      {
+        "missingRail": "3V3",
+        "offCondition": "disconnected with companion rail active",
+        "outputs": "high impedance at steady state"
+      },
+      {
+        "missingRail": "VTREF",
+        "offCondition": "0 V",
+        "outputs": "high impedance at steady state"
+      },
+      {
+        "missingRail": "VTREF",
+        "offCondition": "disconnected with companion rail active",
+        "outputs": "high impedance at steady state"
+      }
+    ],
+    "railVoltageBelowV": 0.1,
+    "dataPortIoffMaxAbsUaAt85C": 2,
+    "transient": "U8 has a dynamic pull-down before high-Z. Ioff-float leakage table is conditioned on grounded data pins."
+  },
+  "turnaround": {
+    "scenarios": 16,
+    "hostReleaseBeforeDirNs": 512.0,
+    "dirBeforeHostDriveNs": 768.0,
+    "u8DisableATableMaxNs": 14,
+    "minimumU8AReleaseMarginNs": 754.0
+  },
+  "pendingBench": [
+    "target MCU and cable timing",
+    "USB/VTREF power order, hot plugging and supply ramps",
+    "board-level leakage and port levels with either side powered",
+    "Cortex SWD and UART at each VTREF"
+  ]
+}

@@ -10,25 +10,25 @@
       ".gbl"
     ],
     "viaDrills": {
-      "ipcVias": 128,
-      "verifiedVias": 128,
-      "spacingHoles": 128,
+      "ipcVias": 133,
+      "verifiedVias": 133,
+      "spacingHoles": 133,
       "excludedConflictingHits": 0,
       "minRequiredGapMm": 0.2,
       "ipcMatchToleranceMm": 0.003,
-      "uniqueRoundDrills": 149,
-      "viaSubsetHoles": 128
+      "uniqueRoundDrills": 154,
+      "viaSubsetHoles": 133
     },
-    "testPoints": 374,
-    "verifiedViaInPadProbes": 59,
+    "testPoints": 391,
+    "verifiedViaInPadProbes": 60,
     "ipcMechanicalHoles": 2,
-    "drillShapes": 281,
-    "testedNets": 44,
-    "copperIslands": 515
+    "drillShapes": 291,
+    "testedNets": 46,
+    "copperIslands": 530
   },
   "inputsSha256": {
-    "gerber.zip": "555b9f4fccff66a81b5e903c37b38ca68110afe2e4b19291ac6d3d60811144d5",
-    "board.356": "93cdee004897df10fa049777f312ae57c27c2515ade262ed13500d4e472d9792"
+    "gerber.zip": "1910ec8cc24cffb3d6289aa5b15744d2f41ebf1152c21eb6c30a84689df9e648",
+    "board.356": "f25bcb45cb8966c229eb3b4abeb32ffd0539ea92844d48201cfdc16debe28992"
   },
   "parserNotes": [
     "<unknown>:11 \"G90\": G90 header statement found after end of header",

@@ -2,14 +2,14 @@
   "status": "passed",
   "targetPcb": "937692c7cd3d7cfb",
   "project": "project/DebugProbe.eprj3",
-  "references": 61,
-  "cCodeReferences": 58,
+  "references": 66,
+  "cCodeReferences": 63,
   "nativePinComparison": {
     "status": "passed",
-    "schematicRefs": 61,
-    "pcbRefs": 61,
-    "schematicPins": 239,
-    "pcbPins": 239,
+    "schematicRefs": 66,
+    "pcbRefs": 66,
+    "schematicPins": 251,
+    "pcbPins": 251,
     "unnumberedNetlessEntries": {
       "schematic": [],
       "pcb": [
@@ -20,7 +20,7 @@
     "differences": []
   },
   "baselineErcCount": 0,
-  "ercCount": 2,
+  "ercCount": 3,
   "otherErcCount": 0,
   "procurementErcWarnings": [
     {
@@ -322,6 +322,37 @@
           "primitiveId": "1466a9e7c0d6b40e",
           "sheet": "ce02f414f5cd91b0",
           "name": "R19($1I61)"
+        },
+        {
+          "primitiveId": "aae3c20dcec6b983",
+          "sheet": "ce02f414f5cd91b0",
+          "name": "U8($1I62)"
+        },
+        {
+          "primitiveId": "b7b16fa5ac623424",
+          "sheet": "ce02f414f5cd91b0",
+          "name": "C37($1I63)"
+        }
+      ]
+    },
+    {
+      "type": "warn",
+      "rule": "ATTRMATCHCODE",
+      "primitives": [
+        {
+          "primitiveId": "8213f487a1a350ef",
+          "sheet": "ce02f414f5cd91b0",
+          "name": "C39($1I64)"
+        },
+        {
+          "primitiveId": "b094fc6e68cc9ca7",
+          "sheet": "ce02f414f5cd91b0",
+          "name": "R20($1I65)"
+        },
+        {
+          "primitiveId": "74651c43eb6da6cf",
+          "sheet": "ce02f414f5cd91b0",
+          "name": "R21($1I66)"
         }
       ]
     }
@@ -346,18 +377,6 @@
       "Manufacturer Part": "AP2112K-3.3TRG1",
       "Manufacturer": "Diodes Incorporated",
       "Supplier Part": "C51118",
-      "Supplier": "LCSC"
-    },
-    "U4": {
-      "Manufacturer Part": "NLSX4373MUTAG",
-      "Manufacturer": "onsemi",
-      "Supplier Part": "C604194",
-      "Supplier": "LCSC"
-    },
-    "U5": {
-      "Manufacturer Part": "NLSX4373MUTAG",
-      "Manufacturer": "onsemi",
-      "Supplier Part": "C604194",
       "Supplier": "LCSC"
     },
     "U6": {
@@ -546,6 +565,18 @@
       "Supplier Part": "C1525",
       "Supplier": "LCSC"
     },
+    "C37": {
+      "Manufacturer Part": "CL05B104KO5NNNC",
+      "Manufacturer": "Samsung Electro-Mechanics",
+      "Supplier Part": "C1525",
+      "Supplier": "LCSC"
+    },
+    "C39": {
+      "Manufacturer Part": "CL05B104KO5NNNC",
+      "Manufacturer": "Samsung Electro-Mechanics",
+      "Supplier Part": "C1525",
+      "Supplier": "LCSC"
+    },
     "C11": {
       "Manufacturer Part": "CL05A475MP5NRNC",
       "Manufacturer": "Samsung Electro-Mechanics",
@@ -688,6 +719,36 @@
       "Manufacturer Part": "0402WGF1003TCE",
       "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
       "Supplier Part": "C25741",
+      "Supplier": "LCSC"
+    },
+    "R20": {
+      "Manufacturer Part": "0402WGF1003TCE",
+      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "Supplier Part": "C25741",
+      "Supplier": "LCSC"
+    },
+    "R21": {
+      "Manufacturer Part": "0402WGF1003TCE",
+      "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+      "Supplier Part": "C25741",
+      "Supplier": "LCSC"
+    },
+    "U4": {
+      "Manufacturer Part": "TXU0101DCKR",
+      "Manufacturer": "Texas Instruments",
+      "Supplier Part": "C5217868",
+      "Supplier": "LCSC"
+    },
+    "U5": {
+      "Manufacturer Part": "TXU0202DCUR",
+      "Manufacturer": "Texas Instruments",
+      "Supplier Part": "C5186957",
+      "Supplier": "LCSC"
+    },
+    "U8": {
+      "Manufacturer Part": "SN74LXC1T45DCKR",
+      "Manufacturer": "Texas Instruments",
+      "Supplier Part": "C5217888",
       "Supplier": "LCSC"
     }
   }

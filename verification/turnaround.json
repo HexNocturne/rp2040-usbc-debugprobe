@@ -1,0 +1,135 @@
+{
+  "status": "passed",
+  "pioClockCycleNs": 256.0,
+  "simulatedSwclkMHz": 0.9765625,
+  "scenarios": [
+    {
+      "operation": "read-ok",
+      "turnaroundClocks": 1,
+      "sampledAck": 1,
+      "clockCycles": 54,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "write-ok",
+      "turnaroundClocks": 1,
+      "sampledAck": 1,
+      "clockCycles": 54,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "wait",
+      "turnaroundClocks": 1,
+      "sampledAck": 2,
+      "clockCycles": 21,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "fault",
+      "turnaroundClocks": 1,
+      "sampledAck": 4,
+      "clockCycles": 21,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "read-ok",
+      "turnaroundClocks": 2,
+      "sampledAck": 1,
+      "clockCycles": 56,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "write-ok",
+      "turnaroundClocks": 2,
+      "sampledAck": 1,
+      "clockCycles": 56,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "wait",
+      "turnaroundClocks": 2,
+      "sampledAck": 2,
+      "clockCycles": 23,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "fault",
+      "turnaroundClocks": 2,
+      "sampledAck": 4,
+      "clockCycles": 23,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "read-ok",
+      "turnaroundClocks": 3,
+      "sampledAck": 1,
+      "clockCycles": 58,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "write-ok",
+      "turnaroundClocks": 3,
+      "sampledAck": 1,
+      "clockCycles": 58,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "wait",
+      "turnaroundClocks": 3,
+      "sampledAck": 2,
+      "clockCycles": 25,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "fault",
+      "turnaroundClocks": 3,
+      "sampledAck": 4,
+      "clockCycles": 25,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "read-ok",
+      "turnaroundClocks": 4,
+      "sampledAck": 1,
+      "clockCycles": 60,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "write-ok",
+      "turnaroundClocks": 4,
+      "sampledAck": 1,
+      "clockCycles": 60,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "wait",
+      "turnaroundClocks": 4,
+      "sampledAck": 2,
+      "clockCycles": 27,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    },
+    {
+      "operation": "fault",
+      "turnaroundClocks": 4,
+      "sampledAck": 4,
+      "clockCycles": 27,
+      "minimumDirToHostDriveNs": 768.0,
+      "minimumHostReleaseToDirNs": 512.0
+    }
+  ]
+}

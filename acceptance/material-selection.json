@@ -34,18 +34,6 @@
   },
   {
     "mount": "smd",
-    "manufacturer": "onsemi",
-    "mpn": "NLSX4373MUTAG",
-    "boardValue": "NLSX4373MUTAG",
-    "boardFootprint": "OnSemi_UDFN-8_1.2x1.8mm_P0.4mm",
-    "code": "C604194",
-    "references": [
-      "U4",
-      "U5"
-    ]
-  },
-  {
-    "mount": "smd",
     "manufacturer": "Texas Instruments",
     "mpn": "SN74LVC1G14DBVR",
     "boardValue": "SN74LVC1G14DBVR",
@@ -200,7 +188,9 @@
       "C34",
       "C35",
       "C36",
-      "C38"
+      "C38",
+      "C37",
+      "C39"
     ]
   },
   {
@@ -334,7 +324,42 @@
     "boardFootprint": "R_0402_1005Metric",
     "code": "C25741",
     "references": [
-      "R19"
+      "R19",
+      "R20",
+      "R21"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Texas Instruments",
+    "mpn": "TXU0101DCKR",
+    "boardValue": "TXU0101DCKR",
+    "boardFootprint": "SOT-363_SC-70-6",
+    "code": "C5217868",
+    "references": [
+      "U4"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Texas Instruments",
+    "mpn": "TXU0202DCUR",
+    "boardValue": "TXU0202DCUR",
+    "boardFootprint": "VSSOP-8_2.3x2mm_P0.5mm",
+    "code": "C5186957",
+    "references": [
+      "U5"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "Texas Instruments",
+    "mpn": "SN74LXC1T45DCKR",
+    "boardValue": "SN74LXC1T45DCKR",
+    "boardFootprint": "SOT-363_SC-70-6",
+    "code": "C5217888",
+    "references": [
+      "U8"
     ]
   }
 ]

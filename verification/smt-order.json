@@ -4,19 +4,19 @@
   "units": "mm",
   "angle": "native EDA degrees",
   "baselineSha256": {
-    "BOM.tsv": "3ca5de902ecb68306ca76bc4121e193aee40ac64d656af543bd4500f4d1e405f",
-    "CPL.tsv": "e9bcf007f1f157f530697dd8f6d84e9ba49e52a70a34101cf33ee18334384095",
-    "gerber.zip": "8818de53e5944483cea0ecb46e8ae9486d8ac65a305928bccbaa6824b7975e52",
-    "board.356": "43862459fc167c55b805eb06f6da7483827074ddb0f7c3cd7c11ba42ec76a5f7"
+    "BOM.tsv": "9660df0c62bbcb2509fe40db7637cb40d1359157f4bed447b84a60009442b841",
+    "CPL.tsv": "558fa11946439000b0c22bc3c718042890850f3754de0e6ae5d512b149b3cdf0",
+    "gerber.zip": "530c4d5f02975789ac8a8698ffb1deb974cb232e99fb02064e7fa98852a61056",
+    "board.356": "4adcc7786ad9b4f127d6f0286d3ea6d0ee5a172b79393561b6baf36f980605a8"
   },
   "outputSha256": {
-    "BOM.csv": "37223da4593024cfb646dc68ac2c88857159130af5bf2a3a7bd41730af422656",
-    "CPL.csv": "f07d0910e05261257d890a08f68b083ecf77c9cfb910bd2850c8e172bbd545d2",
+    "BOM.csv": "249a5b0019f8149d635eeef4cbe1f6b1af998c8b45781894d21e6a280b7ddf37",
+    "CPL.csv": "bdf47924a9bdb85e6064c1219a98b76e634df9d60119bb14cc590d6318428c14",
     "separate-process.csv": "503568e76aca08a2bb857f770bff1de42587318ce562d19f915f4fee3268e590"
   },
-  "bomLines": 23,
-  "placementReferences": 57,
-  "cCodes": 23,
+  "bomLines": 25,
+  "placementReferences": 62,
+  "cCodes": 25,
   "separateReferences": {
     "J1": "mixedMount",
     "J2": "throughHole",

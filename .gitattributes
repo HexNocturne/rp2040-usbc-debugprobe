@@ -1,2 +1,4 @@
 # IPC-D-356A records retain fixed-width padding and original bytes.
 fabrication/board.356 -text whitespace=-blank-at-eol
+# A unified patch includes a single leading space on blank context lines.
+firmware/revb.patch whitespace=-blank-at-eol

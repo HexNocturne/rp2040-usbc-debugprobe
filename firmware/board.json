@@ -3,7 +3,28 @@
   "commit": "262f9625d75a2bad8d76cc228ee5e21ca3a64d3a",
   "config": "include/board_pico_config.h",
   "buildBoard": "pico",
-  "uf2": "debugprobe_on_pico.uf2",
-  "gpio": {"SWCLK": 2, "SWDIO": 3, "UART_TX": 4, "UART_RX": 5, "LED": 25, "RESET": 1},
-  "u1PackagePins": {"SWCLK": "4", "SWDIO": "5", "UART_TX": "6", "UART_RX": "7", "LED": "37", "RESET": "3"}
+  "uf2": "debugprobe_revb.uf2",
+  "gpio": {
+    "SWCLK": 2,
+    "SWDIO": 3,
+    "UART_TX": 4,
+    "UART_RX": 5,
+    "LED": 25,
+    "RESET": 1,
+    "SWDIO_DIR": 6,
+    "SWCLK_OE": 7
+  },
+  "u1PackagePins": {
+    "SWCLK": "4",
+    "SWDIO": "5",
+    "UART_TX": "6",
+    "UART_RX": "7",
+    "LED": "37",
+    "RESET": "3",
+    "SWDIO_DIR": "8",
+    "SWCLK_OE": "9"
+  },
+  "picoSdkCommit": "98a542c1a62fb549ffb5d66a3e5892b06276b670",
+  "maximumSwdClockHz": 1000000,
+  "patch": "revb.patch"
 }

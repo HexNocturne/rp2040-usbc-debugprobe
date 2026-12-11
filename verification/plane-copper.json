@@ -1,17 +1,17 @@
 {
   "L2": {
     "intendedNet": "GND",
-    "largestRegionMm2": 1576.879,
-    "otherCopperRegions": 84,
+    "largestRegionMm2": 1574.217,
+    "otherCopperRegions": 87,
     "largestOtherRegionMm2": 2.89,
-    "sameNetViasOnLargestRegion": 60,
+    "sameNetViasOnLargestRegion": 62,
     "sameNetThroughPadsOnLargestRegion": 9,
     "drillVoidsExcludedFromAreaCalculation": false
   },
   "L3": {
     "intendedNet": "3V3",
-    "largestRegionMm2": 1531.46,
-    "otherCopperRegions": 125,
+    "largestRegionMm2": 1526.529,
+    "otherCopperRegions": 130,
     "largestOtherRegionMm2": 2.89,
     "sameNetViasOnLargestRegion": 28,
     "sameNetThroughPadsOnLargestRegion": 0,

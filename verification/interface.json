@@ -2,8 +2,8 @@
   {
     "netlist": "schematic-netlist.json",
     "status": "passed",
-    "requiredComponents": 39,
-    "requiredPins": 157,
+    "requiredComponents": 46,
+    "requiredPins": 175,
     "requiredAbsentPins": 1,
     "exclusiveNets": [
       "CC1",
@@ -26,7 +26,13 @@
       "SWDIO_TGT",
       "UART_TX_TGT",
       "UART_RX_TGT",
-      "RESET_TGT"
+      "RESET_TGT",
+      "SWDIO_DIR",
+      "SWCLK_OE",
+      "SWCLK_XLAT",
+      "SWDIO_XLAT",
+      "UART_TX_XLAT",
+      "UART_RX_XLAT"
     ],
     "errors": [],
     "issues": []
@@ -34,8 +40,8 @@
   {
     "netlist": "pcb-netlist.json",
     "status": "passed",
-    "requiredComponents": 39,
-    "requiredPins": 157,
+    "requiredComponents": 46,
+    "requiredPins": 175,
     "requiredAbsentPins": 1,
     "exclusiveNets": [
       "CC1",
@@ -58,7 +64,13 @@
       "SWDIO_TGT",
       "UART_TX_TGT",
       "UART_RX_TGT",
-      "RESET_TGT"
+      "RESET_TGT",
+      "SWDIO_DIR",
+      "SWCLK_OE",
+      "SWCLK_XLAT",
+      "SWDIO_XLAT",
+      "UART_TX_XLAT",
+      "UART_RX_XLAT"
     ],
     "errors": [],
     "issues": []

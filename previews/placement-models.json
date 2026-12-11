@@ -1,0 +1,1432 @@
+{
+  "inputsSha256": {
+    "BOM.csv": "249a5b0019f8149d635eeef4cbe1f6b1af998c8b45781894d21e6a280b7ddf37",
+    "CPL.csv": "bdf47924a9bdb85e6064c1219a98b76e634df9d60119bb14cc590d6318428c14",
+    "gerber.zip": "1910ec8cc24cffb3d6289aa5b15744d2f41ebf1152c21eb6c30a84689df9e648",
+    "board.356": "f25bcb45cb8966c229eb3b4abeb32ffd0539ea92844d48201cfdc16debe28992"
+  },
+  "placedReferences": 66,
+  "nativeIpcPadChecks": 258,
+  "maxIpcOffsetMm": 0.0,
+  "placements": {
+    "R19": {
+      "code": "C25741",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0777,
+      "modelOffsetMm": [
+        -0.0005,
+        0.0001
+      ],
+      "placementMm": [
+        34.1,
+        10.8
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R18": {
+      "code": "C25792",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0765,
+      "modelOffsetMm": [
+        0.0001,
+        0.0009
+      ],
+      "placementMm": [
+        21.2,
+        17.2
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R17": {
+      "code": "C25792",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0777,
+      "modelOffsetMm": [
+        -0.0002,
+        -0.0003
+      ],
+      "placementMm": [
+        31.1,
+        17.6
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R16": {
+      "code": "C25792",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0777,
+      "modelOffsetMm": [
+        -0.0001,
+        0.0011
+      ],
+      "placementMm": [
+        40.0,
+        11.5
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R15": {
+      "code": "C25091",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0765,
+      "modelOffsetMm": [
+        -0.0002,
+        -0.0005
+      ],
+      "placementMm": [
+        28.8,
+        16.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R14": {
+      "code": "C25091",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0765,
+      "modelOffsetMm": [
+        -0.0003,
+        -0.0002
+      ],
+      "placementMm": [
+        28.0,
+        26.5
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R13": {
+      "code": "C25091",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0765,
+      "modelOffsetMm": [
+        -0.0003,
+        0.0012
+      ],
+      "placementMm": [
+        28.0,
+        25.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R12": {
+      "code": "C25091",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0765,
+      "modelOffsetMm": [
+        -0.0003,
+        -0.0008
+      ],
+      "placementMm": [
+        28.0,
+        21.7
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R11": {
+      "code": "C25091",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0765,
+      "modelOffsetMm": [
+        -0.0003,
+        0.0006
+      ],
+      "placementMm": [
+        28.0,
+        20.2
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R10": {
+      "code": "C25086",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0777,
+      "modelOffsetMm": [
+        0.0002,
+        -0.0008
+      ],
+      "placementMm": [
+        8.9,
+        16.3
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R9": {
+      "code": "C11702",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0777,
+      "modelOffsetMm": [
+        -0.0005,
+        -0.0007
+      ],
+      "placementMm": [
+        6.0,
+        25.99
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R8": {
+      "code": "C25744",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0777,
+      "modelOffsetMm": [
+        0.0001,
+        0.0006
+      ],
+      "placementMm": [
+        8.1,
+        22.9
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R7": {
+      "code": "C25744",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 90.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0777,
+      "modelOffsetMm": [
+        -0.0008,
+        0.0005
+      ],
+      "placementMm": [
+        19.0,
+        9.4
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R6": {
+      "code": "C11702",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 90.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0765,
+      "modelOffsetMm": [
+        0.0007,
+        0.0005
+      ],
+      "placementMm": [
+        18.3,
+        5.35
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R5": {
+      "code": "C11702",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 90.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0777,
+      "modelOffsetMm": [
+        -0.0003,
+        0.0003
+      ],
+      "placementMm": [
+        13.95,
+        27.8
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R4": {
+      "code": "C25099",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 90.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0765,
+      "modelOffsetMm": [
+        -0.0005,
+        0.0005
+      ],
+      "placementMm": [
+        13.46,
+        14.4
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R3": {
+      "code": "C25099",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 90.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0765,
+      "modelOffsetMm": [
+        -0.0,
+        0.0005
+      ],
+      "placementMm": [
+        12.54,
+        14.4
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R2": {
+      "code": "C25905",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 180.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0777,
+      "modelOffsetMm": [
+        -0.0006,
+        0.0007
+      ],
+      "placementMm": [
+        15.2,
+        9.25
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R1": {
+      "code": "C25905",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0777,
+      "modelOffsetMm": [
+        -0.0006,
+        0.0004
+      ],
+      "placementMm": [
+        10.6,
+        9.55
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C38": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        -0.0007,
+        -0.0004
+      ],
+      "placementMm": [
+        27.1,
+        14.9
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C36": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        -0.0001,
+        0.0009
+      ],
+      "placementMm": [
+        34.6,
+        14.5
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C35": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        0.0002,
+        0.0008
+      ],
+      "placementMm": [
+        27.0,
+        29.1
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C34": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0587,
+      "modelOffsetMm": [
+        -0.0,
+        0.0004
+      ],
+      "placementMm": [
+        21.35,
+        28.6
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C32": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        0.0011,
+        -0.0009
+      ],
+      "placementMm": [
+        26.42,
+        19.15
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C31": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0587,
+      "modelOffsetMm": [
+        -0.0,
+        0.001
+      ],
+      "placementMm": [
+        21.35,
+        21.65
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C30": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        0.0008,
+        -0.0009
+      ],
+      "placementMm": [
+        25.45,
+        8.2
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C18": {
+      "code": "C86285",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 90.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0587,
+      "modelOffsetMm": [
+        -0.0013,
+        -0.0
+      ],
+      "placementMm": [
+        14.05,
+        30.4
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C17": {
+      "code": "C86285",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 90.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        0.0008,
+        -0.0007
+      ],
+      "placementMm": [
+        18.15,
+        27.1
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C16": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 270.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0587,
+      "modelOffsetMm": [
+        -0.0005,
+        -0.0
+      ],
+      "placementMm": [
+        8.7,
+        15.0
+      ],
+      "boardRotationDeg": 270.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C15": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        0.0008,
+        -0.0008
+      ],
+      "placementMm": [
+        16.4,
+        15.35
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C14": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        -0.0,
+        0.0004
+      ],
+      "placementMm": [
+        10.0,
+        25.9
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C13": {
+      "code": "C52923",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 270.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        -0.0003,
+        0.001
+      ],
+      "placementMm": [
+        11.25,
+        15.3
+      ],
+      "boardRotationDeg": 270.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C12": {
+      "code": "C23733",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        0.0003,
+        -0.001
+      ],
+      "placementMm": [
+        5.1,
+        12.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C11": {
+      "code": "C23733",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        0.0005,
+        0.0002
+      ],
+      "placementMm": [
+        4.0,
+        7.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C49": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 90.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        0.0007,
+        -0.0006
+      ],
+      "placementMm": [
+        14.65,
+        14.25
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C48": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 270.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        -0.0009,
+        0.0009
+      ],
+      "placementMm": [
+        14.23,
+        15.93
+      ],
+      "boardRotationDeg": 270.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C42": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 180.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        -0.0011,
+        0.0007
+      ],
+      "placementMm": [
+        9.3,
+        18.3
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C33": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 180.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        -0.0011,
+        0.0008
+      ],
+      "placementMm": [
+        9.3,
+        21.8
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C22": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 90.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        -0.0007,
+        -0.0007
+      ],
+      "placementMm": [
+        12.02,
+        26.15
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C10": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        -0.0009,
+        0.0008
+      ],
+      "placementMm": [
+        19.15,
+        21.8
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C1": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        0.0008,
+        -0.0009
+      ],
+      "placementMm": [
+        19.1,
+        18.2
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "SW2": {
+      "code": "C115351",
+      "mount": "smd",
+      "provider": "KiCad footprint-associated STEP approximation",
+      "modelRotationDeg": 0,
+      "sourceSha256": "e329816af343852e41e6bb9e631173939cf0fa27aec26a8282704d24951ef77a",
+      "placementMm": [
+        8.6,
+        29.4
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 4,
+      "maxIpcOffsetMm": 0.0
+    },
+    "SW1": {
+      "code": "C115351",
+      "mount": "smd",
+      "provider": "KiCad footprint-associated STEP approximation",
+      "modelRotationDeg": 0,
+      "sourceSha256": "e329816af343852e41e6bb9e631173939cf0fa27aec26a8282704d24951ef77a",
+      "placementMm": [
+        26.5,
+        4.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 4,
+      "maxIpcOffsetMm": 0.0
+    },
+    "D5": {
+      "code": "C2286",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/0da0275bf7a84667bce8747a921fb9e3",
+      "catalogModel": "LED0603_L1.6-W0.8-H0.6",
+      "sourceSha256": "e959f51a996557b35dfdc8163c3dd2e5c23bcdf36116fe1b471d9cf1d8fe07e8",
+      "angleDeg": 180.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0373,
+      "modelOffsetMm": [
+        0.0009,
+        0.0009
+      ],
+      "placementMm": [
+        7.2,
+        24.35
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "D4": {
+      "code": "C1855726",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/00b27d59cda749e29c8c8e513111fee3",
+      "catalogModel": "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL",
+      "sourceSha256": "c24d37ae061693e0de70fbeb9b6d1ee94d9f764beabc5f85764346747b1b1b77",
+      "angleDeg": 0.0,
+      "nativePadMatches": 3,
+      "padCenterFitRmsMm": 0.0587,
+      "modelOffsetMm": [
+        0.0208,
+        0.0008
+      ],
+      "placementMm": [
+        38.5,
+        13.7
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 3,
+      "maxIpcOffsetMm": 0.0
+    },
+    "D3": {
+      "code": "C1855726",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/00b27d59cda749e29c8c8e513111fee3",
+      "catalogModel": "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL",
+      "sourceSha256": "c24d37ae061693e0de70fbeb9b6d1ee94d9f764beabc5f85764346747b1b1b77",
+      "angleDeg": 0.0,
+      "nativePadMatches": 3,
+      "padCenterFitRmsMm": 0.0587,
+      "modelOffsetMm": [
+        0.0208,
+        0.0007
+      ],
+      "placementMm": [
+        38.5,
+        25.6
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 3,
+      "maxIpcOffsetMm": 0.0
+    },
+    "D2": {
+      "code": "C1855726",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/00b27d59cda749e29c8c8e513111fee3",
+      "catalogModel": "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL",
+      "sourceSha256": "c24d37ae061693e0de70fbeb9b6d1ee94d9f764beabc5f85764346747b1b1b77",
+      "angleDeg": 0.0,
+      "nativePadMatches": 3,
+      "padCenterFitRmsMm": 0.0587,
+      "modelOffsetMm": [
+        0.0208,
+        0.0004
+      ],
+      "placementMm": [
+        38.5,
+        20.5
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 3,
+      "maxIpcOffsetMm": 0.0
+    },
+    "D1": {
+      "code": "C1855726",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/00b27d59cda749e29c8c8e513111fee3",
+      "catalogModel": "SC-70-3_L2.0-W1.3-P0.65-LS2.1-BL",
+      "sourceSha256": "c24d37ae061693e0de70fbeb9b6d1ee94d9f764beabc5f85764346747b1b1b77",
+      "angleDeg": 90.0,
+      "nativePadMatches": 3,
+      "padCenterFitRmsMm": 0.0587,
+      "modelOffsetMm": [
+        -0.0003,
+        0.0215
+      ],
+      "placementMm": [
+        13.0,
+        10.13
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 3,
+      "maxIpcOffsetMm": 0.0
+    },
+    "Y1": {
+      "code": "C20625731",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/02485e56ba8d4732a26526d2983fc729",
+      "catalogModel": "CRYSTAL-SMD_4P-L3.2-W2.5-BL",
+      "sourceSha256": "4b75001f08c9e627eb8c88ca2c599b8b278cbe76d399495cfd15b2fc366c45a7",
+      "angleDeg": 90.0,
+      "nativePadMatches": 4,
+      "padCenterFitRmsMm": 0.0009,
+      "modelOffsetMm": [
+        -0.0001,
+        0.0007
+      ],
+      "placementMm": [
+        16.03,
+        28.14
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 4,
+      "maxIpcOffsetMm": 0.0
+    },
+    "J4": {
+      "code": null,
+      "mount": "throughHole",
+      "provider": "KiCad footprint-associated STEP approximation",
+      "modelRotationDeg": 0,
+      "sourceSha256": "b91b4ac5acf1a0d28a676703db972d17b8f11ef26a85b58d60786a69246b921b",
+      "placementMm": [
+        5.0,
+        21.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 3,
+      "maxIpcOffsetMm": 0.0
+    },
+    "J3": {
+      "code": null,
+      "mount": "throughHole",
+      "provider": "KiCad footprint-associated STEP approximation",
+      "modelRotationDeg": 0,
+      "sourceSha256": "e2494ee514c349bfd27fc085f05e73e35a61d73b2303a72b707c562b1f6b7dc6",
+      "placementMm": [
+        50.0,
+        25.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 7,
+      "maxIpcOffsetMm": 0.0
+    },
+    "J2": {
+      "code": null,
+      "mount": "throughHole",
+      "provider": "9-contact keyed footprint approximation",
+      "nativePadMatches": 9,
+      "placementMm": [
+        44.0,
+        19.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 9,
+      "maxIpcOffsetMm": 0.0
+    },
+    "J1": {
+      "code": "C165948",
+      "mount": "mixedMount",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/617b05f9bba7410b96c001093d8189e4",
+      "catalogModel": "USB-C_SMD-TYPE-C-31-M-12_1",
+      "sourceSha256": "9d7e957178f20137fdd5d62ae84281fe3b5bb3a44262f348d8e129b0a4182320",
+      "angleDeg": 180.0,
+      "nativePadMatches": 8,
+      "padCenterFitRmsMm": 0.0007,
+      "modelOffsetMm": [
+        0.0001,
+        0.0969
+      ],
+      "placementMm": [
+        13.0,
+        3.85
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 20,
+      "maxIpcOffsetMm": 0.0
+    },
+    "Q1": {
+      "code": "C20917",
+      "mount": "smd",
+      "catalogPadOriginAdjustmentMm": [
+        861.5893,
+        -843.281
+      ],
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/d777607a152f4f3aac9bb0d0c14ed6fd",
+      "catalogModel": "SOT-23-3P_L2.9-W1.3-H1.0-LS2.4-P0.95",
+      "sourceSha256": "b579ed36991ffc8657e2b5bba0fd00fea2f2aa889925092ca9c543ce88ba8199",
+      "angleDeg": 0.0,
+      "nativePadMatches": 3,
+      "padCenterFitRmsMm": 0.0591,
+      "modelOffsetMm": [
+        0.0,
+        0.0
+      ],
+      "placementMm": [
+        28.6,
+        12.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 3,
+      "maxIpcOffsetMm": 0.0
+    },
+    "U7": {
+      "code": "C7829",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/460193f9bf2d42e58cf3c2f675b07dc6",
+      "catalogModel": "SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95",
+      "sourceSha256": "d6cac869b152ff708dc4b3dfc70c9710cb1d3c1e492c59d8ce65d3e3a8340e78",
+      "angleDeg": 0.0,
+      "nativePadMatches": 5,
+      "padCenterFitRmsMm": 0.1601,
+      "modelOffsetMm": [
+        0.0326,
+        0.0002
+      ],
+      "placementMm": [
+        25.0,
+        17.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 5,
+      "maxIpcOffsetMm": 0.0
+    },
+    "U6": {
+      "code": "C7835",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/460193f9bf2d42e58cf3c2f675b07dc6",
+      "catalogModel": "SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95",
+      "sourceSha256": "d6cac869b152ff708dc4b3dfc70c9710cb1d3c1e492c59d8ce65d3e3a8340e78",
+      "angleDeg": 0.0,
+      "nativePadMatches": 5,
+      "padCenterFitRmsMm": 0.1601,
+      "modelOffsetMm": [
+        0.0323,
+        -0.0003
+      ],
+      "placementMm": [
+        32.6,
+        13.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 5,
+      "maxIpcOffsetMm": 0.0
+    },
+    "U3": {
+      "code": "C51118",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/6d166d1d6c064b99aa79465714e989c1",
+      "catalogModel": "SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL",
+      "sourceSha256": "eb127b906ef40edef8f59c34b5c4180cf650cbf0613ebcce87fef61d5d032de0",
+      "angleDeg": 0.0,
+      "nativePadMatches": 5,
+      "padCenterFitRmsMm": 0.1588,
+      "modelOffsetMm": [
+        -0.0001,
+        0.0327
+      ],
+      "placementMm": [
+        5.7,
+        9.7
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 5,
+      "maxIpcOffsetMm": 0.0
+    },
+    "U2": {
+      "code": "C179173",
+      "mount": "smd",
+      "catalogPadOriginAdjustmentMm": [
+        1.6499,
+        -2.8453
+      ],
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/4652e19b90fa4dbb8662aa4cba61a532",
+      "catalogModel": "SOIC-8_L5.3-W5.3-H1.9-LS7.9-P1.27",
+      "sourceSha256": "d4b38ace1c41e2db92b9549d5e4f24ddb55b3b667d90422128f25738b2533c28",
+      "angleDeg": 0.0,
+      "nativePadMatches": 8,
+      "padCenterFitRmsMm": 0.0577,
+      "modelOffsetMm": [
+        0.0,
+        0.0
+      ],
+      "placementMm": [
+        22.0,
+        11.0
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 8,
+      "maxIpcOffsetMm": 0.0
+    },
+    "U1": {
+      "code": "C2040",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/76b360a9d4c54384a4e47d7e5af156df",
+      "catalogModel": "LQFN-56_L7.0-W7.0-P0.4-EP",
+      "sourceSha256": "a3a668d5b1ab3b8962838676908b1a52503a1374525738f51d09eef15bbcd39e",
+      "angleDeg": 180.0,
+      "nativePadMatches": 57,
+      "padCenterFitRmsMm": 0.0122,
+      "modelOffsetMm": [
+        -0.0001,
+        -0.0001
+      ],
+      "placementMm": [
+        14.2,
+        20.8
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 57,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C37": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        -0.0001,
+        0.0006
+      ],
+      "placementMm": [
+        20.95,
+        24.8
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C39": {
+      "code": "C1525",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/32fe2cf9314f444ca2785a33c2db7189",
+      "catalogModel": "C0402_L1.0-W0.5-H0.5",
+      "sourceSha256": "11ff3d0e00ddf06caa7ba9e7a4127aa407425d2dbeb9d33203f865f52a44590d",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0599,
+      "modelOffsetMm": [
+        0.0008,
+        -0.0006
+      ],
+      "placementMm": [
+        26.4,
+        24.25
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R20": {
+      "code": "C25741",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0777,
+      "modelOffsetMm": [
+        0.0006,
+        -0.0012
+      ],
+      "placementMm": [
+        26.39,
+        23.1
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R21": {
+      "code": "C25741",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/026a4a15ab5c4a92ac0e421d6d013717",
+      "catalogModel": "R0402_L1.0-W0.5-H0.4",
+      "sourceSha256": "658e8980a1ff78ad44b1f30b6de0c63023cfd0b883902f3c1333902984d7bfe4",
+      "angleDeg": 0.0,
+      "nativePadMatches": 2,
+      "padCenterFitRmsMm": 0.0777,
+      "modelOffsetMm": [
+        0.0001,
+        0.0001
+      ],
+      "placementMm": [
+        20.8,
+        19.85
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "U4": {
+      "code": "C5217868",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/190ec793c4fb4dd685e7d8ea6d5a8fd2",
+      "catalogModel": "SC-70-6_L2.0-W1.3-P0.65-LS2.1-BL",
+      "sourceSha256": "4dc3dc76dd328e58d1efb7453863e331bf28b304684546a2ee62acf406005ff9",
+      "angleDeg": 270.0,
+      "nativePadMatches": 6,
+      "padCenterFitRmsMm": 0.0003,
+      "modelOffsetMm": [
+        0.0007,
+        -0.0007
+      ],
+      "placementMm": [
+        23.7,
+        19.8
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 6,
+      "maxIpcOffsetMm": 0.0
+    },
+    "U5": {
+      "code": "C5186957",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/4ba1a5485b0b4bfe8267dec7566677a7",
+      "catalogModel": "VSSOP-8_L2.3-W2.0-P0.50-LS3.1-BL",
+      "sourceSha256": "e3d8803fe7ef906948fe67f85f87b1589eac6b175d30b63bd52c10fd7674645a",
+      "angleDeg": 270.0,
+      "nativePadMatches": 8,
+      "padCenterFitRmsMm": 0.1468,
+      "modelOffsetMm": [
+        0.0003,
+        -0.0006
+      ],
+      "placementMm": [
+        24.15,
+        27.35
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 8,
+      "maxIpcOffsetMm": 0.0
+    },
+    "U8": {
+      "code": "C5217888",
+      "mount": "smd",
+      "provider": "JLCEDA SKU-linked 3D asset",
+      "source": "https://modules.easyeda.com/3dmodel/ef9f85e00d0e4c7e95926b2b4c5550c1",
+      "catalogModel": "SC-70-6_L2.1-W1.3-P0.65-LS2.1-BR",
+      "sourceSha256": "4e97d1641ae5a612792ff555dca0961077a11ed18b76b839d635f59974a4a6ab",
+      "angleDeg": 180.0,
+      "nativePadMatches": 6,
+      "padCenterFitRmsMm": 0.1499,
+      "modelOffsetMm": [
+        0.0007,
+        0.0007
+      ],
+      "placementMm": [
+        23.7,
+        23.7
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 6,
+      "maxIpcOffsetMm": 0.0
+    }
+  }
+}

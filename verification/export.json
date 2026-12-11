@@ -171,10 +171,10 @@
   },
   "pinCheck": {
     "status": "passed",
-    "schematicRefs": 61,
-    "pcbRefs": 61,
-    "schematicPins": 239,
-    "pcbPins": 239,
+    "schematicRefs": 66,
+    "pcbRefs": 66,
+    "schematicPins": 251,
+    "pcbPins": 251,
     "unnumberedNetlessEntries": {
       "schematic": [],
       "pcb": [
@@ -185,9 +185,9 @@
     "differences": []
   },
   "sha256": {
-    "gerber.zip": "555b9f4fccff66a81b5e903c37b38ca68110afe2e4b19291ac6d3d60811144d5",
-    "board.356": "93cdee004897df10fa049777f312ae57c27c2515ade262ed13500d4e472d9792",
-    "pcb-netlist.json": "b09eb52143df00f4d06ec7a56cf919a4127672b86bf6b91f3d9fb3ef82a3d050",
-    "schematic-netlist.json": "34e4d538c996deba3af2fa5bd124394e181c933d658339183120a2748de4332c"
+    "gerber.zip": "1910ec8cc24cffb3d6289aa5b15744d2f41ebf1152c21eb6c30a84689df9e648",
+    "board.356": "f25bcb45cb8966c229eb3b4abeb32ffd0539ea92844d48201cfdc16debe28992",
+    "pcb-netlist.json": "6dd242af3432c6393e340e5c7dc1a6c1ae5249b802f13737b1facbd5e6d1a2b3",
+    "schematic-netlist.json": "16f73ed10895135c8ef042d0c2fd3faebd4de2e4cad79c298e15f3132ce9092f"
   }
 }
